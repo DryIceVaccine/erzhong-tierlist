@@ -98,22 +98,6 @@ window.TIER_DATA = {
           "image": "assets/c_e7cabf2932.jpg"
         },
         {
-          "id": "c_4e38f9f924",
-          "game": "原神",
-          "chapter": "5.8 序章–6.3「挪德卡莱篇」（空月之歌）",
-          "note": "2026 年口碑爆破，群像 + 长线填坑；6.3 月之四收尾，近 20 小时高密度叙事",
-          "tier": "T1",
-          "image": "assets/c_4e38f9f924.jpg"
-        },
-        {
-          "id": "c_447a0bc949",
-          "game": "崩坏：星穹铁道",
-          "chapter": "匹诺康尼篇 2.0–2.2",
-          "note": "钟表匠/星期日/知更鸟，「美梦」主题与演出完成度高；2.3 尾声有争议，可停 2.2",
-          "tier": "T1",
-          "image": "assets/c_447a0bc949.jpg"
-        },
-        {
           "id": "c_ceadab07bb",
           "game": "战双帕弥什",
           "chapter": "主线「湮灭残昼」",
@@ -246,14 +230,6 @@ window.TIER_DATA = {
           "note": "姬子线，系列最经典催泪章；前置 1–8 章",
           "tier": "T2",
           "image": "assets/c_f49326b42d.jpg"
-        },
-        {
-          "id": "c_9f64f53482",
-          "game": "崩坏3",
-          "chapter": "往世乐土篇（第29–31章）",
-          "note": "十三英杰长线群像，地位高但两极；建议连看",
-          "tier": "T2",
-          "image": "assets/c_9f64f53482.jpg"
         },
         {
           "id": "c_c2b5347269",
@@ -408,14 +384,6 @@ window.TIER_DATA = {
           "image": "assets/c_aff1dfb7aa.jpg"
         },
         {
-          "id": "c_80073d5c23",
-          "game": "无期迷途",
-          "chapter": "主线9–12章 +「刹雨」「繁花」+ 瑟琳审查",
-          "note": "狄斯城/暗潮线核心 block，妙梦之外的第二高峰",
-          "tier": "T2",
-          "image": "assets/c_80073d5c23.jpg"
-        },
-        {
           "id": "c_00aaf94d41",
           "game": "少女前线",
           "chapter": "活动「纵向应变」",
@@ -484,30 +452,6 @@ window.TIER_DATA = {
           "note": "爱国者/乌萨斯，主线经典；前置 1–6 章",
           "tier": "T3",
           "image": "assets/c_750d148bd4.jpg"
-        },
-        {
-          "id": "c_500eb0ed83",
-          "game": "明日方舟",
-          "chapter": "第9–14章（伦蒂尼姆篇）",
-          "note": "连续看体验尚可，单章割裂；对 19 世纪民族主义有认知会更爽",
-          "tier": "T3",
-          "image": "assets/c_500eb0ed83.jpg"
-        },
-        {
-          "id": "c_248d390b77",
-          "game": "原神",
-          "chapter": "3.0–3.1（须弥开篇）",
-          "note": "雨林/花神诞祭，世界观与草神线；为 3.2 铺垫",
-          "tier": "T3",
-          "image": "assets/c_248d390b77.jpg"
-        },
-        {
-          "id": "c_32c54e7116",
-          "game": "原神",
-          "chapter": "4.0–4.1（枫丹开篇）",
-          "note": "水下/歌剧院/芙宁娜初登场；为 4.2 铺垫",
-          "tier": "T3",
-          "image": "assets/c_32c54e7116.jpg"
         },
         {
           "id": "c_7323dab228",
@@ -678,28 +622,12 @@ window.TIER_DATA = {
           "image": "assets/c_93f0e4e70f.jpg"
         },
         {
-          "id": "c_1351830e48",
-          "game": "明日方舟：终末地",
-          "chapter": "1.2 + 北部禁区线",
-          "note": "剧情开始有爆点；「北部禁区」被认为对得起明日方舟四字",
-          "tier": "T3",
-          "image": "assets/c_1351830e48.jpg"
-        },
-        {
           "id": "c_5bceec6d7d",
           "game": "蓝色星原",
           "chapter": "第一章（夏露露村—灾陨者战）",
           "note": "前期慢热/跑腿，终章王道 JRPG 演出+音乐燃；适合日配一口气补",
           "tier": "T3",
           "image": "assets/c_5bceec6d7d.jpg"
-        },
-        {
-          "id": "c_29b843ec08",
-          "game": "坎公骑冠剑",
-          "chapter": "世界10–11（未来公主/贝丝篇）",
-          "note": "第一季情感高潮，早期剧情的黑马",
-          "tier": "T3",
-          "image": "assets/c_29b843ec08.jpg"
         },
         {
           "id": "c_500a534371",
@@ -732,14 +660,6 @@ window.TIER_DATA = {
           "image": "assets/c_cdac0b184a.jpg"
         },
         {
-          "id": "c_be5715efcf",
-          "game": "明日方舟",
-          "chapter": "第5–6章",
-          "note": "早期文笔稚嫩但故事成形；可配动画",
-          "tier": "T4",
-          "image": "assets/c_be5715efcf.jpg"
-        },
-        {
           "id": "c_099fb9899f",
           "game": "明日方舟",
           "chapter": "「照我以火」",
@@ -748,28 +668,12 @@ window.TIER_DATA = {
           "image": "assets/c_099fb9899f.jpg"
         },
         {
-          "id": "c_4b660c4b62",
-          "game": "原神",
-          "chapter": "5.0–5.3（纳塔开篇）",
-          "note": "火神/队长/纳塔群像，演出在线，主线争议较多",
-          "tier": "T4",
-          "image": "assets/c_4b660c4b62.jpg"
-        },
-        {
           "id": "c_53e39bca04",
           "game": "星穹铁道",
           "chapter": "1.0（雅利洛-VI）",
           "note": "王道开局，野火/可可利亚演出经典",
           "tier": "T4",
           "image": "assets/c_53e39bca04.jpg"
-        },
-        {
-          "id": "c_e60a92442b",
-          "game": "星穹铁道",
-          "chapter": "3.0–3.2（翁法罗斯前期）",
-          "note": "设定铺陈/诗剧台词，慢热；一次连看优于追更",
-          "tier": "T4",
-          "image": "assets/c_e60a92442b.jpg"
         },
         {
           "id": "c_30a20a0b31",
@@ -820,14 +724,6 @@ window.TIER_DATA = {
           "image": "assets/c_b64608effa.jpg"
         },
         {
-          "id": "c_9f2b97b7a9",
-          "game": "重返1999",
-          "chapter": "1.0–1.3",
-          "note": "世界观序章，慢热但必要",
-          "tier": "T4",
-          "image": "assets/c_9f2b97b7a9.jpg"
-        },
-        {
           "id": "c_5103bfd440",
           "game": "蔚蓝档案",
           "chapter": "Vol.1 阿拜多斯篇",
@@ -876,44 +772,12 @@ window.TIER_DATA = {
           "image": "assets/c_4a2aabd286.jpg"
         },
         {
-          "id": "c_ce51b67556",
-          "game": "绝区零",
-          "chapter": "1.0–1.3",
-          "note": "第一季铺垫，剧情不差但流程催眠；1.4 才爆发",
-          "tier": "T4",
-          "image": "assets/c_ce51b67556.jpg"
-        },
-        {
-          "id": "c_ad199ac2ac",
-          "game": "绝区零",
-          "chapter": "2.1、2.6",
-          "note": "2.1 怪啖屋/达米安不错；2.6 小天使篇回稳",
-          "tier": "T4",
-          "image": "assets/c_ad199ac2ac.jpg"
-        },
-        {
           "id": "c_944731afc5",
           "game": "终末地",
           "chapter": "1.6",
           "note": "管理员人设收束，信息密度低但必要；接罗德岛",
           "tier": "T4",
           "image": "assets/c_944731afc5.jpg"
-        },
-        {
-          "id": "c_83e04d9439",
-          "game": "无期迷途",
-          "chapter": "主线1–8章",
-          "note": "开篇世界观与局长/禁闭者，慢热",
-          "tier": "T4",
-          "image": "assets/c_83e04d9439.jpg"
-        },
-        {
-          "id": "c_dea5cd9342",
-          "game": "无期迷途",
-          "chapter": "主线13章及以后（N/S线）",
-          "note": "体系复杂，删减/重构多；选重点看",
-          "tier": "T4",
-          "image": "assets/c_dea5cd9342.jpg"
         }
       ]
     },
@@ -921,46 +785,6 @@ window.TIER_DATA = {
       "code": "T5",
       "title": "T5 良好/中上",
       "items": [
-        {
-          "id": "c_9298f95385",
-          "game": "原神",
-          "chapter": "2.0–2.2（稻妻）",
-          "note": "氛围/演出好，剧情争议多；2.4 渊下宫可另看",
-          "tier": "T5",
-          "image": "assets/c_9298f95385.jpg"
-        },
-        {
-          "id": "c_d68fd3ea09",
-          "game": "星穹铁道",
-          "chapter": "4.0–4.3（二相乐园前期）",
-          "note": "玩法与主线推进缓慢，4.0 开场尚可",
-          "tier": "T5",
-          "image": "assets/c_d68fd3ea09.jpg"
-        },
-        {
-          "id": "c_91dbafe89d",
-          "game": "鸣潮",
-          "chapter": "2.0、2.1",
-          "note": "黎那汐塔铺垫/捕鱼节，整体平",
-          "tier": "T5",
-          "image": "assets/c_91dbafe89d.jpg"
-        },
-        {
-          "id": "c_be1e510d7f",
-          "game": "鸣潮",
-          "chapter": "3.5、3.6",
-          "note": "秧秧/清宵，社区票数偏低，节奏争议",
-          "tier": "T5",
-          "image": "assets/c_be1e510d7f.jpg"
-        },
-        {
-          "id": "c_b981a55f12",
-          "game": "重返1999",
-          "chapter": "2.0–2.2",
-          "note": "2.0 后转型期，口碑起伏",
-          "tier": "T5",
-          "image": "assets/c_b981a55f12.jpg"
-        },
         {
           "id": "c_34514ef741",
           "game": "蔚蓝档案",
@@ -970,44 +794,12 @@ window.TIER_DATA = {
           "image": "assets/c_34514ef741.jpg"
         },
         {
-          "id": "c_7f00344994",
-          "game": "边狱公司",
-          "chapter": "Canto I–II",
-          "note": "开局，世界观与角色建立",
-          "tier": "T5",
-          "image": "assets/c_7f00344994.jpg"
-        },
-        {
           "id": "c_04747190d2",
           "game": "绯染天空",
           "chapter": "第5章中篇",
           "note": "可怜/山胁线，重复与拖沓争议大",
           "tier": "T5",
           "image": "assets/c_04747190d2.jpg"
-        },
-        {
-          "id": "c_59b83d38ac",
-          "game": "绝区零",
-          "chapter": "2.0、2.3、2.4",
-          "note": "2.0 师傅篇可看，2.3–2.4 档期混乱",
-          "tier": "T5",
-          "image": "assets/c_59b83d38ac.jpg"
-        },
-        {
-          "id": "c_7a409c67c0",
-          "game": "崩坏3",
-          "chapter": "第二部前期（第1章起）",
-          "note": "新三小只/火星，时间线乱、叙事不清；终章才拉回",
-          "tier": "T5",
-          "image": "assets/c_7a409c67c0.jpg"
-        },
-        {
-          "id": "c_1b0360abe5",
-          "game": "异环",
-          "chapter": "1.1–1.6",
-          "note": "开服后持续回暖，1.5「再会于数海」/1.6「嘉年华不妙夜」有起色；整体仍偏轻",
-          "tier": "T5",
-          "image": "assets/c_1b0360abe5.jpg"
         },
         {
           "id": "c_d7b76246c5",
@@ -1032,36 +824,12 @@ window.TIER_DATA = {
       "title": "T6 中规中矩",
       "items": [
         {
-          "id": "c_00cc1d0035",
-          "game": "原神",
-          "chapter": "5.4–5.7（纳塔后半）",
-          "note": "主题「不会孤单独战」却决战只剩主角+火神，割裂感重",
-          "tier": "T6",
-          "image": "assets/c_00cc1d0035.jpg"
-        },
-        {
-          "id": "c_eec0e69313",
-          "game": "星穹铁道",
-          "chapter": "3.5–3.6",
-          "note": "再创世拖两章，卖卡/垫角感明显",
-          "tier": "T6",
-          "image": "assets/c_eec0e69313.jpg"
-        },
-        {
           "id": "c_a7bea78eff",
           "game": "星穹铁道",
           "chapter": "仙舟罗浮（1.x）",
           "note": "社区不少人心中的主线低谷；云上五骁另有受众",
           "tier": "T6",
           "image": "assets/c_a7bea78eff.jpg"
-        },
-        {
-          "id": "c_9adc70f420",
-          "game": "鸣潮",
-          "chapter": "2.3、3.2",
-          "note": "2.3 团建/夏活型；3.2 被 3.1/3.3 夹击，社区票数垫底",
-          "tier": "T6",
-          "image": "assets/c_9adc70f420.jpg"
         },
         {
           "id": "c_eafe14d9a1",
@@ -1649,38 +1417,6 @@ window.TIER_DATA = {
           "id": "c_74f627c39c",
           "game": "崩坏3",
           "chapter": "第12章「光与影的彼岸」",
-          "note": "第一部",
-          "tier": "待定档",
-          "image": ""
-        },
-        {
-          "id": "c_6306b99286",
-          "game": "崩坏3",
-          "chapter": "第13–14章「流星划过夜空」",
-          "note": "第一部",
-          "tier": "待定档",
-          "image": ""
-        },
-        {
-          "id": "c_150c68ee88",
-          "game": "崩坏3",
-          "chapter": "第15–17章「献予昨日的挽歌」",
-          "note": "第一部",
-          "tier": "待定档",
-          "image": ""
-        },
-        {
-          "id": "c_d7c9a04548",
-          "game": "崩坏3",
-          "chapter": "第18–19章「桔梗在此沉睡」",
-          "note": "第一部",
-          "tier": "待定档",
-          "image": ""
-        },
-        {
-          "id": "c_de6986aa18",
-          "game": "崩坏3",
-          "chapter": "第20–22章「太虚梦华录」",
           "note": "第一部",
           "tier": "待定档",
           "image": ""
@@ -3526,62 +3262,6 @@ window.TIER_DATA = {
           "image": ""
         },
         {
-          "id": "c_b5af020988",
-          "game": "无期迷途",
-          "chapter": "主线「暗涌」N1–N2",
-          "note": "主线·暗潮篇",
-          "tier": "待定档",
-          "image": ""
-        },
-        {
-          "id": "c_b2b47333bc",
-          "game": "无期迷途",
-          "chapter": "主线「碎金盛宴」N3–N4",
-          "note": "主线",
-          "tier": "待定档",
-          "image": ""
-        },
-        {
-          "id": "c_337c6933db",
-          "game": "无期迷途",
-          "chapter": "主线「残锋」N5–N6",
-          "note": "主线",
-          "tier": "待定档",
-          "image": ""
-        },
-        {
-          "id": "c_c1b446e080",
-          "game": "无期迷途",
-          "chapter": "主线「岐行至破晓」N7–N8",
-          "note": "主线",
-          "tier": "待定档",
-          "image": ""
-        },
-        {
-          "id": "c_844562957d",
-          "game": "无期迷途",
-          "chapter": "主线「苍蓝穹顶」N9–N10",
-          "note": "主线·覆海篇",
-          "tier": "待定档",
-          "image": ""
-        },
-        {
-          "id": "c_90d0f23e83",
-          "game": "无期迷途",
-          "chapter": "主线「绝响」N11–N12",
-          "note": "主线",
-          "tier": "待定档",
-          "image": ""
-        },
-        {
-          "id": "c_9e8091ee11",
-          "game": "无期迷途",
-          "chapter": "主线「恩慈余光」S1–S2",
-          "note": "主线·双影篇",
-          "tier": "待定档",
-          "image": ""
-        },
-        {
           "id": "c_f6ed0ef61f",
           "game": "终末地",
           "chapter": "1.3 主线",
@@ -3620,12 +3300,20 @@ window.TIER_DATA = {
       "title": "争议 / 待观察",
       "items": [
         {
-          "id": "c_0ab48a721f",
-          "game": "原神",
-          "chapter": "至冬篇 7.0–7.x（2026-08 起）",
-          "note": "开篇 7.0 口碑高（女皇/愚人众/坎瑞亚收束、列车/雪国美术），但 7.x 结局被大量玩家批「高开低走、女皇/克隆设定儿戏、大决战草率」；也有玩家给 9.5–10。两极，暂列争议",
+          "id": "c_94dd099b1f",
+          "game": "白银之城",
+          "chapter": "后续「无染睡美人」",
+          "note": "首章口碑高，第二章能否承接待验证",
           "tier": "待观察",
-          "image": "assets/c_0ab48a721f.jpg"
+          "image": "assets/c_94dd099b1f.jpg"
+        },
+        {
+          "id": "c_32b62ef603",
+          "game": "边狱公司",
+          "chapter": "Canto XI「The Unreturning」",
+          "note": "已预告，未上线",
+          "tier": "待观察",
+          "image": "assets/c_32b62ef603.jpg"
         },
         {
           "id": "c_1a3d90cda8",
@@ -3658,30 +3346,6 @@ window.TIER_DATA = {
           "note": "22 万字 + 全语音 + 新战斗，老玩家评价高；上线不足 1 个月，临时 T2",
           "tier": "待观察",
           "image": "assets/c_5802970767.jpg"
-        },
-        {
-          "id": "c_9afa198e11",
-          "game": "崩坏3",
-          "chapter": "第二部终章 + 后日谈（9.1，2026-10）",
-          "note": "终章评价回暖；后日谈新章仍待观察",
-          "tier": "待观察",
-          "image": "assets/c_9afa198e11.jpg"
-        },
-        {
-          "id": "c_94dd099b1f",
-          "game": "白银之城",
-          "chapter": "后续「无染睡美人」",
-          "note": "首章口碑高，第二章能否承接待验证",
-          "tier": "待观察",
-          "image": "assets/c_94dd099b1f.jpg"
-        },
-        {
-          "id": "c_32b62ef603",
-          "game": "边狱公司",
-          "chapter": "Canto XI「The Unreturning」",
-          "note": "已预告，未上线",
-          "tier": "待观察",
-          "image": "assets/c_32b62ef603.jpg"
         }
       ]
     }

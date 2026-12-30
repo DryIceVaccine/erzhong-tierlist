@@ -380,6 +380,9 @@
   }
 
   .footer { max-width: 1720px; margin: 0 auto; padding: 0 28px 40px; color: var(--muted-2); font-size: 11px; line-height: 1.8; }
+  .footer a.foot-support { color: var(--accent); text-decoration: none; }
+  .footer a.foot-support:hover { text-decoration: underline; }
+  a.btn { text-decoration: none; }
   .footer code { font-family: var(--mono); color: var(--muted); }
 
   /* ── library drawer ── */
@@ -783,6 +786,7 @@
   <div class="top-actions">
     <span class="stat">已评 <b id="ratedCount">0</b> / <b id="totalCount">0</b></span>
     <span class="readonly-badge" id="readonlyBadge" hidden>完成版 · 只读</span>
+    <a class="btn btn-quiet" href="stats.html">章节统计</a>
     <button type="button" class="btn btn-quiet" id="exportImageBtn">导出长图</button>
     <button type="button" class="btn btn-primary nav-lib" id="openLibraryBtn">章节库 <span class="count" id="libCount">0</span></button>
     <button type="button" class="btn btn-ghost" id="lockBtn">完成</button>
@@ -821,7 +825,7 @@
 </main>
 
 <footer class="footer">
-  数据来源：<code>二游剧情梯度表.md</code> · 评分保存在本机浏览器 · 封面来自公开网络检索（仅作个人补番索引）
+  数据来源：<code>二游剧情梯度表.md</code> · 评分保存在本机浏览器 · 封面来自公开网络检索（仅作个人补番索引） · <a class="foot-support" href="https://ifdian.net/a/BBird" target="_blank" rel="noopener">爱发电支持</a>
 </footer>
 
 <!-- 章节库 -->
@@ -945,8 +949,8 @@
   var LANES = ['T0', 'T0.5', 'T1', 'T2', 'T3', 'T4', 'T5', 'T6', 'T7', 'T8', 'T9'];
   var LANE_META = {
     'T0': { name: '传奇', range: 'S = 26.0 · 满分', taste: '值得为它体验整个游戏', color: '#f6c453' },
-    'T0.5': { name: '神作', range: '23.0 ≤ S < 26.0', taste: '值得为之云完所有前置剧情', color: '#ff9d5c' },
-    'T1': { name: '公认神章', range: '21.0 ≤ S < 23.0', taste: '值得为这一章专程补番', color: '#ff6f91' },
+    'T0.5': { name: '神作', range: '23.0 ≤ S < 26.0', taste: '值得亲自去玩', color: '#ff9d5c' },
+    'T1': { name: '公认神章', range: '21.0 ≤ S < 23.0', taste: '值得云完所有前置剧情，然后充分享受', color: '#ff6f91' },
     'T2': { name: '游戏内超卓越', range: '19.0 ≤ S < 21.0', taste: '值得为这一章玩这款游戏', color: '#c39bff' },
     'T3': { name: '卓越', range: '17.0 ≤ S < 19.0', taste: '值得列入必补清单', color: '#7aa7ff' },
     'T4': { name: '优秀', range: '15.0 ≤ S < 17.0', taste: '顺路值得专程补看', color: '#5cc8ff' },

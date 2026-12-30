@@ -1,0 +1,818 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>章节评分统计 · 二游剧情梯度表</title>
+<style>
+  :root {
+    --bg: #0a0c11;
+    --surface: #12141b;
+    --surface-2: #171a23;
+    --line: rgba(244, 239, 228, .09);
+    --line-strong: rgba(244, 239, 228, .18);
+    --ink: #f4efe4;
+    --muted: rgba(244, 239, 228, .62);
+    --muted-2: rgba(244, 239, 228, .4);
+    --accent: #f3a63b;
+    --accent-soft: rgba(243, 166, 59, .12);
+    --sans: "Inter", "PingFang SC", "Microsoft YaHei", "Noto Sans SC", system-ui, -apple-system, sans-serif;
+    --serif: "Noto Serif SC", "Source Han Serif SC", "Songti SC", "STSong", "SimSun", serif;
+    --mono: ui-monospace, SFMono-Regular, Consolas, "Liberation Mono", monospace;
+  }
+  * { box-sizing: border-box; }
+  html, body { margin: 0; padding: 0; }
+  body {
+    min-height: 100vh;
+    color: var(--ink);
+    font-family: var(--sans);
+    line-height: 1.5;
+    background:
+      radial-gradient(1000px 560px at 88% -10%, rgba(243, 166, 59, .11), transparent 62%),
+      radial-gradient(820px 520px at 2% 8%, rgba(104, 88, 255, .08), transparent 58%),
+      var(--bg);
+    -webkit-font-smoothing: antialiased;
+  }
+  body.locked { overflow: hidden; }
+  button { font: inherit; color: inherit; cursor: pointer; }
+  input, select, textarea { font: inherit; }
+  a { color: inherit; }
+  button:focus-visible, a:focus-visible, input:focus-visible, select:focus-visible {
+    outline: 2px solid var(--accent);
+    outline-offset: 2px;
+  }
+
+  /* topbar */
+  .topbar {
+    position: sticky;
+    top: 0;
+    z-index: 40;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 18px;
+    min-height: 64px;
+    padding: 10px 32px;
+    border-bottom: 1px solid var(--line);
+    background: rgba(8, 9, 12, .78);
+    backdrop-filter: blur(18px);
+  }
+  .brand { display: flex; align-items: center; gap: 11px; min-width: 0; text-decoration: none; }
+  .brand-mark {
+    display: grid; place-items: center; width: 30px; height: 30px; border-radius: 8px;
+    background: var(--accent); color: #151006; font-family: var(--serif); font-size: 18px; font-weight: 900; line-height: 1;
+  }
+  .brand-text { display: flex; flex-direction: column; line-height: 1.2; min-width: 0; }
+  .brand-text strong { font-family: var(--serif); font-size: 15px; letter-spacing: .04em; }
+  .brand-text span { font-family: var(--mono); font-size: 9px; letter-spacing: .18em; color: var(--muted-2); text-transform: uppercase; }
+  .nav { display: flex; align-items: center; gap: 6px; flex-wrap: wrap; justify-content: flex-end; }
+  .nav-link {
+    display: inline-flex; align-items: center; gap: 6px;
+    padding: 8px 12px; border: 1px solid transparent; border-radius: 9px;
+    color: var(--muted); font-size: 12.5px; font-weight: 600; text-decoration: none;
+    transition: color .15s, background .15s, border-color .15s;
+  }
+  .nav-link:hover { color: var(--ink); background: rgba(255, 255, 255, .04); }
+  .nav-link.is-active { color: var(--accent); border-color: rgba(243, 166, 59, .35); background: rgba(243, 166, 59, .08); }
+  .nav-link.is-support { color: #ffd9a0; border-color: rgba(243, 166, 59, .32); background: rgba(243, 166, 59, .08); }
+  .nav-link.is-support:hover { background: rgba(243, 166, 59, .16); color: #ffe7c2; }
+
+  /* layout */
+  .wrap { max-width: 1240px; margin: 0 auto; padding: 0 28px; }
+  .hero { position: relative; overflow: hidden; border-bottom: 1px solid var(--line); }
+  .hero::before {
+    content: ""; position: absolute; inset: 0; pointer-events: none;
+    background-image:
+      linear-gradient(rgba(244, 239, 228, .035) 1px, transparent 1px),
+      linear-gradient(90deg, rgba(244, 239, 228, .035) 1px, transparent 1px);
+    background-size: 56px 56px;
+    mask-image: linear-gradient(180deg, rgba(0,0,0,.9), transparent 88%);
+  }
+  .hero-inner { position: relative; padding: 46px 0 36px; }
+  .hero-kicker { margin: 0 0 14px; font-family: var(--mono); font-size: 11px; letter-spacing: .22em; color: var(--accent); text-transform: uppercase; }
+  .hero h1 {
+    margin: 0; font-family: var(--serif); font-weight: 900; letter-spacing: -.01em;
+    font-size: clamp(34px, 4.6vw, 58px); line-height: 1.12;
+  }
+  .hero-lead {
+    margin: 18px 0 0; max-width: 46em; font-family: var(--serif);
+    font-size: clamp(16px, 1.5vw, 20px); line-height: 1.7; color: #f0eadc; letter-spacing: .01em;
+  }
+  .hero-lead::before { content: "「"; color: var(--accent); }
+  .hero-lead::after { content: "」"; color: var(--accent); }
+  .hero-sub { margin: 10px 0 0; max-width: 46em; color: var(--muted); font-size: 13px; line-height: 1.8; }
+  .hero-actions { display: flex; flex-wrap: wrap; gap: 10px; margin-top: 22px; }
+  .btn {
+    display: inline-flex; align-items: center; justify-content: center; gap: 7px;
+    border: 1px solid transparent; border-radius: 10px; padding: 10px 16px;
+    font-size: 13px; font-weight: 600; line-height: 1.2; white-space: nowrap; text-decoration: none;
+    transition: background .16s, border-color .16s, color .16s, transform .16s;
+  }
+  .btn:active { transform: translateY(1px); }
+  .btn-primary { background: var(--accent); color: #1a1204; }
+  .btn-primary:hover { background: #ffb84f; }
+  .btn-ghost { border-color: var(--line-strong); background: rgba(255, 255, 255, .03); color: #d9d4c8; }
+  .btn-ghost:hover { border-color: rgba(243, 166, 59, .5); color: var(--ink); background: rgba(243, 166, 59, .08); }
+  .btn-support { border-color: rgba(243, 166, 59, .42); background: rgba(243, 166, 59, .1); color: #ffe0b0; }
+  .btn-support:hover { background: rgba(243, 166, 59, .18); color: #fff1d8; }
+  .btn:disabled { opacity: .4; cursor: not-allowed; transform: none; }
+
+  .overview { display: grid; grid-template-columns: repeat(4, minmax(0, 1fr)); gap: 12px; margin-top: 28px; }
+  .stat-card {
+    padding: 15px 16px; border: 1px solid var(--line); border-radius: 14px;
+    background: linear-gradient(180deg, rgba(255,255,255,.035), rgba(255,255,255,.012));
+  }
+  .stat-card .cap { display: block; font-family: var(--mono); font-size: 9.5px; letter-spacing: .14em; color: var(--muted-2); text-transform: uppercase; }
+  .stat-card b { display: block; margin-top: 5px; font-family: var(--serif); font-size: 27px; line-height: 1; color: var(--ink); }
+  .stat-card small { display: block; margin-top: 6px; color: var(--muted-2); font-size: 10.5px; line-height: 1.5; }
+
+  .antifraud {
+    margin-top: 16px; padding: 13px 16px; border: 1px solid var(--line); border-radius: 13px;
+    background: rgba(255, 255, 255, .022); color: var(--muted); font-size: 11.5px; line-height: 1.7;
+  }
+  .antifraud b { color: #e6dfd0; font-weight: 600; }
+  .antifraud span { white-space: nowrap; }
+  .antifraud .sep { margin: 0 7px; color: var(--muted-2); }
+
+  /* main */
+  .main { padding: 30px 0 56px; }
+  .toolbar {
+    display: grid; grid-template-columns: minmax(200px, 1.3fr) repeat(4, minmax(0, .75fr)) auto;
+    gap: 9px; align-items: center; margin-bottom: 14px;
+  }
+  .field { position: relative; min-width: 0; }
+  .field input, .field select {
+    width: 100%; height: 40px; padding: 0 12px;
+    border: 1px solid var(--line); border-radius: 10px;
+    background: rgba(255, 255, 255, .035); color: var(--ink); font-size: 12.5px; outline: none;
+    transition: border-color .15s, background .15s;
+  }
+  .field input::placeholder { color: var(--muted-2); }
+  .field input:focus, .field select:focus { border-color: rgba(243, 166, 59, .55); background: rgba(243, 166, 59, .05); }
+  .field select option { background: #12141b; color: var(--ink); }
+  .dir-btn {
+    height: 40px; padding: 0 13px; border: 1px solid var(--line); border-radius: 10px;
+    background: rgba(255, 255, 255, .035); color: var(--muted); font-family: var(--mono); font-size: 11.5px; white-space: nowrap;
+  }
+  .dir-btn:hover { border-color: var(--line-strong); color: var(--ink); }
+  .quick-row { display: flex; flex-wrap: wrap; align-items: center; gap: 8px; margin-bottom: 16px; color: var(--muted-2); font-size: 11.5px; }
+  .quick-chip {
+    padding: 6px 11px; border: 1px solid var(--line); border-radius: 999px;
+    background: rgba(255, 255, 255, .025); color: var(--muted); font-size: 11.5px;
+  }
+  .quick-chip:hover { border-color: rgba(243, 166, 59, .45); color: var(--ink); }
+  .quick-chip.is-on { border-color: rgba(243, 166, 59, .55); background: rgba(243, 166, 59, .1); color: var(--accent); }
+  .quick-row .spacer { flex: 1 1 auto; }
+  .local-toggle { display: inline-flex; align-items: center; gap: 6px; cursor: pointer; user-select: none; color: var(--muted); }
+  .local-toggle input { accent-color: var(--accent); }
+
+  .rank-head {
+    display: grid; grid-template-columns: 54px minmax(0, 1fr) 112px 112px 78px; gap: 12px;
+    padding: 0 16px 9px; color: var(--muted-2); font-family: var(--mono); font-size: 9.5px; letter-spacing: .12em; text-transform: uppercase;
+  }
+  .rank-head .right { text-align: right; }
+  .rank-list { display: flex; flex-direction: column; gap: 8px; }
+  .rank-row {
+    display: grid; grid-template-columns: 54px minmax(0, 1fr) 112px 112px 78px; gap: 12px; align-items: center;
+    padding: 13px 16px; border: 1px solid var(--line); border-radius: 13px;
+    background: linear-gradient(180deg, rgba(255,255,255,.028), rgba(255,255,255,.01));
+    transition: border-color .15s, background .15s, transform .15s;
+  }
+  .rank-row:hover { border-color: rgba(244, 239, 228, .2); background: rgba(255, 255, 255, .035); }
+  .rank-row.is-top { border-left: 3px solid var(--lane, var(--accent)); }
+  .rank-no { font-family: var(--serif); font-size: 22px; font-weight: 700; color: var(--muted-2); line-height: 1; text-align: center; }
+  .rank-row.is-top .rank-no { color: var(--lane, var(--accent)); }
+  .rank-main { min-width: 0; }
+  .rank-meta { display: flex; align-items: center; gap: 7px; flex-wrap: wrap; color: var(--accent); font-size: 10.5px; font-weight: 600; letter-spacing: .03em; }
+  .rank-lane { padding: 2px 6px; border: 1px solid color-mix(in srgb, var(--lane) 45%, transparent); border-radius: 5px; color: var(--lane); font-family: var(--mono); font-size: 9.5px; font-weight: 600; }
+  .rank-title { margin-top: 4px; overflow: hidden; text-overflow: ellipsis; white-space: nowrap; color: #eae4d7; font-family: var(--serif); font-size: 15px; font-weight: 700; }
+  .rank-mods { display: flex; align-items: center; gap: 6px; flex-wrap: wrap; margin-top: 6px; color: var(--muted-2); font-size: 10.5px; }
+  .rank-mods .mod {
+    display: inline-flex; align-items: center; gap: 5px; padding: 2px 7px;
+    border: 1px solid rgba(243, 166, 59, .26); border-radius: 5px; background: rgba(243, 166, 59, .06);
+    color: #f1dfc2; font-size: 10.5px;
+  }
+  .rank-mods .mod i { font-style: normal; font-family: var(--mono); color: var(--accent); font-size: 10px; }
+  .rank-num { text-align: right; }
+  .rank-num b { display: block; font-family: var(--mono); font-size: 16px; font-weight: 700; line-height: 1.1; color: var(--ink); }
+  .rank-num span { display: block; margin-top: 3px; color: var(--muted-2); font-size: 9.5px; }
+  .rank-num.score b { color: var(--lane, var(--accent)); }
+  .dist { display: flex; height: 4px; margin-top: 5px; border-radius: 3px; overflow: hidden; background: rgba(255,255,255,.06); }
+  .dist i { display: block; height: 100%; }
+
+  .empty { padding: 56px 24px; border: 1px dashed var(--line-strong); border-radius: 16px; text-align: center; }
+  .empty .idx { font-family: var(--mono); font-size: 11px; letter-spacing: .2em; color: var(--accent); }
+  .empty h3 { margin: 12px 0 0; font-family: var(--serif); font-size: 26px; }
+  .empty p { margin: 10px auto 20px; max-width: 34em; color: var(--muted); font-size: 13px; line-height: 1.8; }
+
+  .footer { border-top: 1px solid var(--line); padding: 24px 0 40px; color: var(--muted-2); font-size: 11px; line-height: 1.8; }
+  .footer code { font-family: var(--mono); color: var(--muted); }
+  .footer .foot-row { display: flex; justify-content: space-between; align-items: center; gap: 14px; flex-wrap: wrap; }
+  .footer a { color: var(--accent); text-decoration: none; }
+  .footer a:hover { text-decoration: underline; }
+
+  /* submit modal */
+  .modal { position: fixed; inset: 0; z-index: 80; display: flex; align-items: center; justify-content: center; padding: 20px; }
+  .modal[hidden] { display: none; }
+  .modal-backdrop { position: absolute; inset: 0; background: rgba(2, 3, 5, .82); backdrop-filter: blur(8px); }
+  .modal-panel {
+    position: relative; z-index: 1; display: flex; flex-direction: column; width: min(700px, 100%); max-height: 90vh; overflow: hidden;
+    border: 1px solid var(--line-strong); border-radius: 18px; background: #0e0f15; box-shadow: 0 36px 90px rgba(0, 0, 0, .6);
+  }
+  .modal-head { display: flex; align-items: center; justify-content: space-between; gap: 12px; padding: 16px 20px; border-bottom: 1px solid var(--line); }
+  .modal-head h2 { margin: 0; font-family: var(--serif); font-size: 20px; }
+  .icon-btn {
+    display: inline-grid; place-items: center; width: 34px; height: 34px; border: 1px solid var(--line);
+    border-radius: 9px; background: rgba(255, 255, 255, .04); color: var(--muted); font-size: 20px; line-height: 1;
+  }
+  .icon-btn:hover { background: rgba(255, 255, 255, .09); color: #fff; }
+  .modal-body { padding: 16px 20px; overflow-y: auto; }
+  .modal-body p { margin: 0 0 10px; color: var(--muted); font-size: 12.5px; line-height: 1.75; }
+  .modal-body p b { color: #eae4d7; }
+  .modal-body textarea {
+    width: 100%; min-height: 190px; padding: 11px 12px; border: 1px solid var(--line); border-radius: 11px;
+    background: rgba(8, 9, 12, .5); color: #d9d3c5; font-family: var(--mono); font-size: 11px; line-height: 1.65; resize: vertical; outline: none;
+  }
+  .modal-note { margin-top: 9px; padding: 9px 11px; border: 1px solid rgba(243, 166, 59, .25); border-radius: 9px; background: rgba(243, 166, 59, .06); color: #e8d6b8; font-size: 11.5px; line-height: 1.65; }
+  .modal-foot { display: flex; align-items: center; justify-content: flex-end; gap: 9px; flex-wrap: wrap; padding: 12px 20px; border-top: 1px solid var(--line); }
+  .modal-foot .left { margin-right: auto; color: var(--muted-2); font-size: 11px; }
+
+  @media (max-width: 1000px) {
+    .toolbar { grid-template-columns: 1fr 1fr; }
+    .overview { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+  }
+  @media (max-width: 760px) {
+    .topbar { padding: 10px 16px; flex-wrap: wrap; gap: 8px; }
+    .brand-text span { display: none; }
+    .wrap { padding: 0 16px; }
+    .hero-inner { padding: 32px 0 26px; }
+    .toolbar { grid-template-columns: 1fr 1fr; }
+    .toolbar .field:first-child { grid-column: 1 / -1; }
+    .rank-head { display: none; }
+    .rank-row { grid-template-columns: 38px minmax(0, 1fr) auto; gap: 8px 10px; padding: 11px 12px; }
+    .rank-no { font-size: 18px; }
+    .rank-num { text-align: right; }
+    .rank-row .rank-num.t { display: none; }
+    .rank-title { white-space: normal; display: -webkit-box; -webkit-line-clamp: 2; -webkit-box-orient: vertical; font-size: 13.5px; }
+    .rank-head { display: none; }
+  }
+</style>
+</head>
+<body>
+
+<header class="topbar">
+  <a class="brand" href="index.html">
+    <div class="brand-mark" aria-hidden="true">梯</div>
+    <div class="brand-text">
+      <strong>二游剧情梯度表</strong>
+      <span>Chapter Rating Stats · 2026</span>
+    </div>
+  </a>
+  <nav class="nav" aria-label="导航">
+    <a class="nav-link" href="index.html">梯度表 / 评分</a>
+    <a class="nav-link is-active" href="stats.html">章节统计</a>
+    <a class="nav-link is-support" href="https://ifdian.net/a/BBird" target="_blank" rel="noopener">爱发电支持</a>
+  </nav>
+</header>
+
+<section class="hero">
+  <div class="wrap hero-inner">
+    <p class="hero-kicker">A Community Tier Consensus · 2026</p>
+    <h1>章节评分统计</h1>
+    <p class="hero-lead">旨在为玩家筛选可以跳过的章节和强烈推荐的章节</p>
+    <p class="hero-sub">汇总不同玩家的章节评分：展示每个章节的平均分 S、平均 T 度，以及归一化后最突出的两项评分模块；可按任意数值维度自由排行。评分实行 GitHub 账号一人一票、可随时改票，并对新号、雷同票与离群票做降权 / 去极值处理。</p>
+    <div class="hero-actions">
+      <button type="button" class="btn btn-primary" id="openSubmitBtn">提交我的评分</button>
+      <a class="btn btn-ghost" href="index.html">去梯度表评分</a>
+      <button type="button" class="btn btn-ghost" id="refreshBtn">刷新数据</button>
+      <a class="btn btn-support" href="https://ifdian.net/a/BBird" target="_blank" rel="noopener">爱发电支持作者</a>
+    </div>
+    <div class="overview">
+      <div class="stat-card"><span class="cap">Voters</span><b id="statVoters">0</b><small>已收录评分人数</small></div>
+      <div class="stat-card"><span class="cap">Ratings</span><b id="statRatings">0</b><small>已收录章节评分条数</small></div>
+      <div class="stat-card"><span class="cap">Chapters</span><b id="statChapters">0</b><small>有评分的章节数</small></div>
+      <div class="stat-card"><span class="cap">Updated</span><b id="statUpdated" style="font-size:18px">—</b><small>最近一次收录时间</small></div>
+    </div>
+    <div class="antifraud">
+      <b>防刷分机制：</b>
+      <span>GitHub 账号一人一票（可改票）</span><span class="sep">·</span>
+      <span>提交自动校验范围与章节有效性</span><span class="sep">·</span>
+      <span>新注册账号降权</span><span class="sep">·</span>
+      <span>雷同 / 单一分值票降权</span><span class="sep">·</span>
+      <span>≥8 票时去首尾 10% 再算均值</span>
+    </div>
+  </div>
+</section>
+
+<main class="main">
+  <div class="wrap">
+    <div class="toolbar">
+      <div class="field"><input id="q" type="search" placeholder="搜索游戏 / 章节…" autocomplete="off"></div>
+      <div class="field"><select id="gameFilter" aria-label="按游戏筛选"><option value="">全部游戏</option></select></div>
+      <div class="field">
+        <select id="sortKey" aria-label="排行依据">
+          <option value="avgS">按平均分 S</option>
+          <option value="avgT">按平均 T 度</option>
+          <option value="votes">按投票人数</option>
+          <option value="axis:outline">按大纲结构（归一化）</option>
+          <option value="axis:writing">按文笔/演出（归一化）</option>
+          <option value="axis:wit">按巧思性（归一化）</option>
+          <option value="axis:character">按人设塑造（归一化）</option>
+          <option value="axis:philosophy">按哲学思想（归一化）</option>
+        </select>
+      </div>
+      <div class="field">
+        <select id="minVotes" aria-label="最少票数">
+          <option value="1">最少 1 票</option>
+          <option value="2">最少 2 票</option>
+          <option value="3">最少 3 票</option>
+          <option value="5">最少 5 票</option>
+          <option value="10">最少 10 票</option>
+        </select>
+      </div>
+      <button type="button" class="dir-btn" id="dirBtn" title="切换升降序">降序 ↓</button>
+    </div>
+
+    <div class="quick-row">
+      <span>快捷：</span>
+      <button type="button" class="quick-chip" data-quick="recommend">强烈推荐优先</button>
+      <button type="button" class="quick-chip" data-quick="skip">可跳过优先</button>
+      <button type="button" class="quick-chip" data-quick="popular">最多人评</button>
+      <span class="spacer"></span>
+      <label class="local-toggle" title="把本机浏览器里未提交的评分临时并入统计，仅自己可见"><input type="checkbox" id="includeLocal"> 预览：并入本机评分</label>
+    </div>
+
+    <div class="rank-head">
+      <div>#</div>
+      <div>章节 / 最突出两项模块</div>
+      <div class="right">平均分 S</div>
+      <div class="right">平均 T 度</div>
+      <div class="right">票数</div>
+    </div>
+    <div id="rankList" class="rank-list"></div>
+  </div>
+</main>
+
+<footer class="footer">
+  <div class="wrap foot-row">
+    <div>
+      数据来源：<code>votes.json</code>（由 GitHub Actions 校验收录）· <code>data.js</code> · 评分公式 <code>S = 大纲×K + 文笔/演出 + 巧思 + 人设 + 哲学 + B − P</code>
+    </div>
+    <div>喜欢这个项目？<a href="https://ifdian.net/a/BBird" target="_blank" rel="noopener">在爱发电支持作者</a></div>
+  </div>
+</footer>
+
+<!-- 提交评分 -->
+<div id="submitModal" class="modal" hidden>
+  <div class="modal-backdrop" data-close></div>
+  <section class="modal-panel" role="dialog" aria-modal="true" aria-labelledby="submitTitle">
+    <header class="modal-head">
+      <h2 id="submitTitle">提交我的评分</h2>
+      <button type="button" class="icon-btn" id="submitClose" aria-label="关闭">×</button>
+    </header>
+    <div class="modal-body">
+      <p>将读取本机梯度表中的已评分章节，生成一段 JSON；<b>通过 GitHub Issue 提交</b>后由自动化校验收录，一人一票、可重复提交覆盖自己的旧票。</p>
+      <p id="submitSummary"></p>
+      <textarea id="submitPayload" readonly spellcheck="false"></textarea>
+      <div class="modal-note" id="submitNote"></div>
+    </div>
+    <footer class="modal-foot">
+      <span class="left" id="submitCountHint"></span>
+      <button type="button" class="btn btn-ghost" id="copyPayloadBtn">复制 JSON</button>
+      <a class="btn btn-primary" id="openIssueLink" href="#" target="_blank" rel="noopener">打开 GitHub 提交页</a>
+    </footer>
+  </section>
+</div>
+
+<script src="data.js"></script>
+<script>
+(function () {
+  'use strict';
+
+  var STORAGE_KEY = 'erzhong_tierlist_h5_v4';
+  var REPO = 'DryIceVaccine/erzhong-tierlist';
+  var ISSUE_TITLE = '[评分提交]';
+  var PAGE_URL = 'https://dryicevaccine.github.io/erzhong-tierlist/';
+
+  var LANES = ['T0', 'T0.5', 'T1', 'T2', 'T3', 'T4', 'T5', 'T6', 'T7', 'T8', 'T9'];
+  var LANE_META = {
+    'T0': { name: '传奇', color: '#f6c453' },
+    'T0.5': { name: '神作', color: '#ff9d5c' },
+    'T1': { name: '公认神章', color: '#ff6f91' },
+    'T2': { name: '游戏内超卓越', color: '#c39bff' },
+    'T3': { name: '卓越', color: '#7aa7ff' },
+    'T4': { name: '优秀', color: '#5cc8ff' },
+    'T5': { name: '良好 / 中上', color: '#5fd6a5' },
+    'T6': { name: '中规中矩', color: '#a8b0bf' },
+    'T7': { name: '平庸 / 瑕疵明显', color: '#e2b84a' },
+    'T8': { name: '差', color: '#f07a7a' },
+    'T9': { name: '灾难', color: '#d94f5c' }
+  };
+  var TIER_NUM = { 'T0': 0, 'T0.5': 0.5, 'T1': 1, 'T2': 2, 'T3': 3, 'T4': 4, 'T5': 5, 'T6': 6, 'T7': 7, 'T8': 8, 'T9': 9 };
+  var AXES = [
+    { key: 'outline', label: '大纲结构', max: 5 },
+    { key: 'writing', label: '文笔/演出', max: 5 },
+    { key: 'wit', label: '巧思性', max: 3 },
+    { key: 'character', label: '人设塑造', max: 5 },
+    { key: 'philosophy', label: '哲学思想', max: 5 }
+  ];
+
+  var DATA = window.TIER_DATA || { groups: [] };
+  var ITEMS = {};
+  (DATA.groups || []).forEach(function (g) {
+    (g.items || []).forEach(function (item) { ITEMS[item.id] = item; });
+  });
+
+  var rawVoters = {};
+  var stats = [];
+  var view = { q: '', game: '', sortKey: 'avgS', dir: 'desc', minVotes: 1, includeLocal: false };
+
+  function esc(v) {
+    return String(v == null ? '' : v).replace(/[&<>"']/g, function (c) {
+      return { '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;', "'": '&#39;' }[c];
+    });
+  }
+  function clamp(n, lo, hi) { return Math.max(lo, Math.min(hi, n)); }
+  function fmt(n, d) {
+    var v = Number(n) || 0;
+    return String(+(v.toFixed(d == null ? 2 : d)));
+  }
+  function fmtDate(ms) {
+    if (!ms) return '—';
+    var d = new Date(ms);
+    function p(n) { return (n < 10 ? '0' : '') + n; }
+    return d.getFullYear() + '-' + p(d.getMonth() + 1) + '-' + p(d.getDate()) + ' ' + p(d.getHours()) + ':' + p(d.getMinutes());
+  }
+  function validState(st) {
+    if (!st || typeof st !== 'object') return false;
+    var ranges = { outline: 5, writing: 5, wit: 3, character: 5, philosophy: 5 };
+    for (var k in ranges) {
+      if (typeof st[k] !== 'number' || !isFinite(st[k]) || st[k] < 0 || st[k] > ranges[k]) return false;
+    }
+    if (typeof st.k !== 'number' || !isFinite(st.k) || st.k < 0.1 || st.k > 1) return false;
+    if (typeof st.b !== 'number' || !isFinite(st.b) || st.b < 0 || st.b > 3) return false;
+    var flags = Array.isArray(st.pFlags) ? st.pFlags : [];
+    for (var i = 0; i < flags.length; i++) {
+      if (['lore', 'consume', 'harm'].indexOf(flags[i]) < 0) return false;
+    }
+    return true;
+  }
+  function normalizeState(st) {
+    return {
+      outline: st.outline, writing: st.writing, wit: st.wit,
+      character: st.character, philosophy: st.philosophy,
+      k: st.k, b: st.b, pFlags: Array.isArray(st.pFlags) ? st.pFlags.slice() : [],
+      track: st.track === 'act' ? 'act' : 'text'
+    };
+  }
+  function compute(state) {
+    var narrative = state.outline * state.k + state.writing + state.wit;
+    var q = narrative + state.character + state.philosophy;
+    var p = Array.isArray(state.pFlags) ? state.pFlags.length : 0;
+    return q + state.b - p;
+  }
+  function laneOfScore(s) {
+    if (s >= 26 - 0.001) return 'T0';
+    if (s >= 23) return 'T0.5';
+    if (s >= 21) return 'T1';
+    if (s >= 19) return 'T2';
+    if (s >= 17) return 'T3';
+    if (s >= 15) return 'T4';
+    if (s >= 13) return 'T5';
+    if (s >= 11) return 'T6';
+    if (s >= 9) return 'T7';
+    if (s >= 6) return 'T8';
+    return 'T9';
+  }
+
+  /* ══════════ aggregate ══════════ */
+  function readLocalRatings() {
+    try {
+      var raw = window.localStorage.getItem(STORAGE_KEY);
+      var parsed = raw ? JSON.parse(raw) : {};
+      return parsed && typeof parsed === 'object' ? parsed : {};
+    } catch (e) { return {}; }
+  }
+
+  function buildStats() {
+    var chapterVotes = {};
+    function add(cid, st, weight) {
+      if (!ITEMS[cid] || !validState(st)) return;
+      var s = compute(st);
+      var lane = laneOfScore(s);
+      if (!chapterVotes[cid]) chapterVotes[cid] = [];
+      chapterVotes[cid].push({ state: normalizeState(st), s: s, lane: lane, tier: TIER_NUM[lane], weight: clamp(weight, 0.05, 1) });
+    }
+    var voterCount = 0, ratingCount = 0;
+    Object.keys(rawVoters).forEach(function (key) {
+      var v = rawVoters[key];
+      if (!v || !v.ratings || typeof v.ratings !== 'object') return;
+      voterCount++;
+      var w = typeof v.weight === 'number' ? v.weight : 1;
+      Object.keys(v.ratings).forEach(function (cid) {
+        var st = v.ratings[cid];
+        if (!ITEMS[cid] || !validState(st) || st.rated === false) return;
+        ratingCount++;
+        add(cid, st, w);
+      });
+    });
+    if (view.includeLocal) {
+      var local = readLocalRatings();
+      Object.keys(local).forEach(function (cid) {
+        var st = local[cid];
+        if (!st || !st.rated) return;
+        add(cid, st, 1);
+      });
+    }
+
+    var out = [];
+    Object.keys(chapterVotes).forEach(function (cid) {
+      var list = chapterVotes[cid];
+      var used = list;
+      var trimmed = 0;
+      if (list.length >= 8) {
+        var k = Math.floor(list.length * 0.1);
+        used = list.slice().sort(function (a, b) { return a.s - b.s; }).slice(k, list.length - k);
+        trimmed = k * 2;
+      }
+      function wmean(get) {
+        var sw = 0, sv = 0;
+        used.forEach(function (u) { sw += u.weight; sv += u.weight * get(u); });
+        return sw ? sv / sw : 0;
+      }
+      var avgS = wmean(function (u) { return u.s; });
+      var avgT = wmean(function (u) { return u.tier; });
+      var axes = AXES.map(function (a) {
+        var avg = wmean(function (u) { return clamp(u.state[a.key], 0, a.max); });
+        return { key: a.key, label: a.label, max: a.max, avg: avg, norm: avg / a.max };
+      });
+      var top2 = axes.slice().sort(function (a, b) {
+        return (b.norm - a.norm) || (b.avg - a.avg);
+      }).slice(0, 2);
+      var dist = {};
+      used.forEach(function (u) { dist[u.lane] = (dist[u.lane] || 0) + 1; });
+      var lane = laneOfScore(avgS);
+      out.push({
+        id: cid, item: ITEMS[cid], n: list.length, effectiveN: used.length, trimmed: trimmed,
+        avgS: avgS, avgT: avgT, axes: axes, top2: top2, dist: dist, lane: lane, meta: LANE_META[lane] || LANE_META.T6
+      });
+    });
+    out.sort(function (a, b) { return b.avgS - a.avgS; });
+    return { stats: out, voterCount: voterCount, ratingCount: ratingCount };
+  }
+
+  function populateGameFilter() {
+    var sel = document.getElementById('gameFilter');
+    var counts = {};
+    stats.forEach(function (s) { counts[s.item.game] = (counts[s.item.game] || 0) + 1; });
+    var games = Object.keys(counts).sort(function (a, b) { return counts[b] - counts[a] || a.localeCompare(b, 'zh-Hans-CN'); });
+    var cur = view.game;
+    sel.innerHTML = '<option value="">全部游戏（' + games.length + '）</option>' + games.map(function (g) {
+      return '<option value="' + esc(g) + '">' + esc(g) + '（' + counts[g] + '）</option>';
+    }).join('');
+    sel.value = counts[cur] ? cur : '';
+    if (!counts[cur]) view.game = '';
+  }
+
+  function sortVal(s, key) {
+    if (key.indexOf('axis:') === 0) {
+      var k = key.slice(5);
+      var found = s.axes.filter(function (a) { return a.key === k; })[0];
+      return found ? found.norm : 0;
+    }
+    if (key === 'votes') return s.n;
+    if (key === 'avgT') return s.avgT;
+    return s.avgS;
+  }
+
+  function render() {
+    var list = stats.filter(function (s) {
+      if (view.game && s.item.game !== view.game) return false;
+      if (s.n < view.minVotes) return false;
+      if (view.q) {
+        var hay = (s.item.game + ' ' + s.item.chapter + ' ' + (s.item.note || '')).toLowerCase();
+        if (hay.indexOf(view.q) < 0) return false;
+      }
+      return true;
+    });
+    var key = view.sortKey;
+    var dir = view.dir === 'asc' ? 1 : -1;
+    list.sort(function (a, b) {
+      var d = (sortVal(a, key) - sortVal(b, key)) * dir;
+      if (d) return d;
+      if (b.avgS !== a.avgS) return b.avgS - a.avgS;
+      return b.n - a.n;
+    });
+
+    var host = document.getElementById('rankList');
+    if (!list.length) {
+      host.innerHTML = '<div class="empty">' +
+        '<span class="idx">NO VOTES YET</span>' +
+        '<h3>暂时还没有符合条件的评分</h3>' +
+        '<p>去梯度表给章节打分，然后点「提交我的评分」；提交会通过 GitHub Issue 自动校验收录。也可以勾选上方「预览：并入本机评分」先看看自己的评分长什么样。</p>' +
+        '<a class="btn btn-primary" href="index.html">去梯度表评分</a>' +
+      '</div>';
+      return;
+    }
+    host.innerHTML = list.map(function (s, i) {
+      var rank = i + 1;
+      var topCls = rank <= 3 ? ' is-top' : '';
+      var mods = s.top2.map(function (a) {
+        return '<span class="mod" title="' + esc(a.label) + ' 均分 ' + fmt(a.avg) + ' / ' + a.max + '，归一化 ' + Math.round(a.norm * 100) + '%">' +
+          esc(a.label) + ' <i>' + Math.round(a.norm * 100) + '%</i></span>';
+      }).join('');
+      var dist = LANES.filter(function (l) { return s.dist[l]; }).map(function (l) {
+        var pct = (s.dist[l] / s.effectiveN) * 100;
+        return '<i style="width:' + pct.toFixed(1) + '%;background:' + LANE_META[l].color + '" title="' + l + ' × ' + s.dist[l] + '"></i>';
+      }).join('');
+      return '<article class="rank-row' + topCls + '" style="--lane:' + s.meta.color + '">' +
+        '<div class="rank-no">' + (rank < 10 ? '0' + rank : rank) + '</div>' +
+        '<div class="rank-main">' +
+          '<div class="rank-meta"><span>' + esc(s.item.game) + '</span>' +
+            '<span class="rank-lane">' + esc(s.lane) + ' ' + esc(s.meta.name) + '</span>' +
+            '<span style="color:var(--muted-2);font-weight:400">' + (s.trimmed ? '去极值 ' + s.trimmed + ' 票' : s.n + ' 票') + '</span>' +
+          '</div>' +
+          '<div class="rank-title" title="' + esc(s.item.chapter) + '">' + esc(s.item.chapter) + '</div>' +
+          '<div class="rank-mods"><span>最突出两项：</span>' + mods + '</div>' +
+        '</div>' +
+        '<div class="rank-num score"><b>' + fmt(s.avgS) + '</b><span>平均分 S</span><div class="dist" title="T 分布">' + dist + '</div></div>' +
+        '<div class="rank-num t"><b>' + 'T' + fmt(s.avgT) + '</b><span>平均 T 度</span></div>' +
+        '<div class="rank-num"><b>' + s.n + '</b><span>票数</span></div>' +
+      '</article>';
+    }).join('');
+  }
+
+  function refreshAll() {
+    var built = buildStats();
+    stats = built.stats;
+    document.getElementById('statVoters').textContent = String(built.voterCount);
+    document.getElementById('statRatings').textContent = String(built.ratingCount);
+    document.getElementById('statChapters').textContent = String(stats.length);
+    document.getElementById('statUpdated').textContent = lastUpdated ? fmtDate(lastUpdated) : '—';
+    populateGameFilter();
+    render();
+  }
+
+  var lastUpdated = 0;
+  var loading = false;
+  function loadVotes() {
+    if (loading) return;
+    loading = true;
+    var btn = document.getElementById('refreshBtn');
+    if (btn) btn.disabled = true;
+    fetch('votes.json?v=' + Date.now(), { cache: 'no-store' }).then(function (res) {
+      if (!res.ok) throw new Error('HTTP ' + res.status);
+      return res.json();
+    }).then(function (data) {
+      rawVoters = (data && data.voters && typeof data.voters === 'object') ? data.voters : {};
+      lastUpdated = (data && data.updatedAt) || 0;
+      loading = false;
+      if (btn) btn.disabled = false;
+      refreshAll();
+    }).catch(function (err) {
+      console.error(err);
+      loading = false;
+      if (btn) btn.disabled = false;
+      rawVoters = {};
+      refreshAll();
+    });
+  }
+
+  /* ══════════ submit flow ══════════ */
+  function gatherLocalPayload() {
+    var local = readLocalRatings();
+    var ratings = {};
+    var skipped = 0;
+    Object.keys(local).forEach(function (cid) {
+      var st = local[cid];
+      if (!st || !st.rated) return;
+      if (!ITEMS[cid] || !validState(st)) { skipped++; return; }
+      ratings[cid] = normalizeState(st);
+      ratings[cid].rated = true;
+    });
+    return { ratings: ratings, skipped: skipped };
+  }
+
+  function openSubmit() {
+    var modal = document.getElementById('submitModal');
+    var payloadEl = document.getElementById('submitPayload');
+    var summary = document.getElementById('submitSummary');
+    var note = document.getElementById('submitNote');
+    var issueLink = document.getElementById('openIssueLink');
+    var hint = document.getElementById('submitCountHint');
+    var gathered = gatherLocalPayload();
+    var count = Object.keys(gathered.ratings).length;
+    var payload = { version: 1, app: 'erzhong-tierlist', ratings: gathered.ratings };
+    var json = JSON.stringify(payload, null, 2);
+    payloadEl.value = json;
+    if (!count) {
+      summary.innerHTML = '<b>本机没有可提交的评分。</b>请先到 <a href="index.html" style="color:var(--accent)">梯度表</a> 完成评分后再来提交。';
+      note.textContent = '提示：梯表中的自定义章节仅保存在本机，不参与公共统计，因此不会被提交。';
+      issueLink.classList.add('disabled');
+      issueLink.setAttribute('aria-disabled', 'true');
+      issueLink.href = 'index.html';
+      issueLink.textContent = '去梯度表评分';
+      hint.textContent = '暂无可提交评分';
+    } else {
+      summary.innerHTML = '已读取本机 <b>' + count + '</b> 条已评分章节' + (gathered.skipped ? '（' + gathered.skipped + ' 条自定义/无效章节不提交）' : '') + '。';
+      note.innerHTML = '提交会跳转到 GitHub 新建 Issue（<b>需要 GitHub 账号</b>，用于防刷：一人一票、可重复提交改票）；自动化校验收录后 Issue 会自动关闭，本页稍后刷新即可看到。';
+      var title = encodeURIComponent(ISSUE_TITLE + ' ' + count + ' 条评分');
+      var body = '请勿修改下方 JSON 区块，直接提交本 Issue 即可。\n\n```json\n' + json + '\n```\n\n> 由 ' + PAGE_URL + 'stats.html 生成';
+      var url = 'https://github.com/' + REPO + '/issues/new?title=' + title + '&body=' + encodeURIComponent(body);
+      if (url.length <= 7500) {
+        issueLink.href = url;
+        issueLink.textContent = '打开 GitHub 提交页';
+        hint.textContent = '点击后在新页面确认提交即可';
+      } else {
+        issueLink.href = 'https://github.com/' + REPO + '/issues/new?title=' + title;
+        issueLink.textContent = '打开 GitHub 新建（粘贴 JSON）';
+        hint.textContent = '内容较长，请先复制 JSON，再在提交页粘贴';
+        note.innerHTML = '评分较多，提交链接放不下全部内容：请先点「复制 JSON」，再点按钮打开 GitHub 新建 Issue，把 JSON 粘贴到正文后提交（<b>需要 GitHub 账号</b>）。';
+      }
+      issueLink.classList.remove('disabled');
+      issueLink.setAttribute('aria-disabled', 'false');
+    }
+    modal.hidden = false;
+    document.body.classList.add('locked');
+    document.getElementById('submitClose').focus();
+  }
+  function closeSubmit() {
+    document.getElementById('submitModal').hidden = true;
+    document.body.classList.remove('locked');
+  }
+
+  /* ══════════ events ══════════ */
+  document.getElementById('q').addEventListener('input', function (e) {
+    view.q = e.target.value.trim().toLowerCase();
+    render();
+  });
+  document.getElementById('gameFilter').addEventListener('change', function (e) {
+    view.game = e.target.value;
+    render();
+  });
+  document.getElementById('sortKey').addEventListener('change', function (e) {
+    view.sortKey = e.target.value;
+    view.dir = e.target.value === 'avgT' ? 'asc' : 'desc';
+    syncDirBtn();
+    render();
+  });
+  document.getElementById('minVotes').addEventListener('change', function (e) {
+    view.minVotes = Number(e.target.value) || 1;
+    render();
+  });
+  document.getElementById('dirBtn').addEventListener('click', function () {
+    view.dir = view.dir === 'desc' ? 'asc' : 'desc';
+    syncDirBtn();
+    render();
+  });
+  function syncDirBtn() {
+    var b = document.getElementById('dirBtn');
+    b.textContent = view.dir === 'desc' ? '降序 ↓' : '升序 ↑';
+  }
+  document.querySelectorAll('[data-quick]').forEach(function (btn) {
+    btn.addEventListener('click', function () {
+      var q = btn.dataset.quick;
+      document.querySelectorAll('[data-quick]').forEach(function (b) { b.classList.toggle('is-on', b === btn); });
+      if (q === 'recommend') { view.sortKey = 'avgS'; view.dir = 'desc'; }
+      else if (q === 'skip') { view.sortKey = 'avgS'; view.dir = 'asc'; }
+      else if (q === 'popular') { view.sortKey = 'votes'; view.dir = 'desc'; }
+      document.getElementById('sortKey').value = view.sortKey;
+      syncDirBtn();
+      render();
+    });
+  });
+  document.getElementById('includeLocal').addEventListener('change', function (e) {
+    view.includeLocal = e.target.checked;
+    refreshAll();
+  });
+  document.getElementById('refreshBtn').addEventListener('click', loadVotes);
+  document.getElementById('openSubmitBtn').addEventListener('click', openSubmit);
+  document.getElementById('submitClose').addEventListener('click', closeSubmit);
+  document.getElementById('submitModal').addEventListener('click', function (e) {
+    if (e.target.closest('[data-close]')) closeSubmit();
+  });
+  document.getElementById('copyPayloadBtn').addEventListener('click', function () {
+    var el = document.getElementById('submitPayload');
+    var done = function () {
+      var b = document.getElementById('copyPayloadBtn');
+      var old = b.textContent;
+      b.textContent = '已复制';
+      window.setTimeout(function () { b.textContent = old; }, 1500);
+    };
+    if (navigator.clipboard && navigator.clipboard.writeText) {
+      navigator.clipboard.writeText(el.value).then(done, function () { el.select(); document.execCommand('copy'); done(); });
+    } else {
+      el.select();
+      try { document.execCommand('copy'); } catch (e) { /* ignore */ }
+      done();
+    }
+  });
+  document.addEventListener('keydown', function (e) {
+    if (e.key === 'Escape' && !document.getElementById('submitModal').hidden) closeSubmit();
+  });
+
+  loadVotes();
+})();
+</script>
+</body>
+</html>
