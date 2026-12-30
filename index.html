@@ -1631,7 +1631,7 @@
       if (libState.tab === 'rated' && !rated) return false;
       if (libState.tab === 'custom' && !item.custom) return false;
       if (libState.game && item.game !== libState.game) return false;
-      if (q && (item.game + ' ' + item.chapter + ' ' + item.note).toLowerCase().indexOf(q) < 0) return false;
+      if (q && (item.game + ' ' + (item.alias || '') + ' ' + item.chapter + ' ' + item.note).toLowerCase().indexOf(q) < 0) return false;
       return true;
     });
   }
@@ -1674,9 +1674,7 @@
         var col = (LANE_META[lane] || {}).color || '#f3a63b';
         status = '<span class="lane-tag" style="color:' + col + '">' + esc(lane) + '</span><span class="score">S ' + fmt(compute(st).s) + '</span>';
       }
-      var origTag = item.custom
-        ? '<span class="lib-orig lib-orig--custom">自定义</span>'
-        : '<span class="lib-orig">原 ' + esc(item.tier === '有害垃圾' ? '争议' : item.tier) + '</span>';
+      var origTag = item.custom ? '<span class="lib-orig lib-orig--custom">自定义</span>' : '';
       var row = '<button type="button" class="lib-row" data-lib-id="' + item.id + '">' +
         '<span class="lib-thumb">' + coverHtml(item) + '</span>' +
         '<span class="lib-main">' +

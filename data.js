@@ -99,35 +99,39 @@ window.TIER_DATA = {
         },
         {
           "id": "c_ceadab07bb",
-          "game": "战双帕弥什",
+          "game": "战双",
           "chapter": "主线「湮灭残昼」",
           "note": "系列经典神章，末世群像与牺牲叙事；前置较长",
           "tier": "T1",
-          "image": "assets/c_ceadab07bb.jpg"
+          "image": "assets/c_ceadab07bb.jpg",
+          "alias": "战双帕弥什"
         },
         {
           "id": "c_593698bd95",
-          "game": "战双帕弥什",
+          "game": "战双",
           "chapter": "主线「长路归航」",
           "note": "2026 年口碑新高峰，时空/法奥斯线；前置二周目内容",
           "tier": "T1",
-          "image": "assets/c_593698bd95.jpg"
+          "image": "assets/c_593698bd95.jpg",
+          "alias": "战双帕弥什"
         },
         {
           "id": "c_cab1b108c4",
-          "game": "战双帕弥什",
+          "game": "战双",
           "chapter": "主线「歧海循光」",
           "note": "2026 年再度刷新上限，卡列尼娜/雨夜群像，「在歧路的海里活成光」",
           "tier": "T1",
-          "image": "assets/c_cab1b108c4.jpg"
+          "image": "assets/c_cab1b108c4.jpg",
+          "alias": "战双帕弥什"
         },
         {
           "id": "c_184f86b430",
-          "game": "重返未来：1999",
+          "game": "重返1999",
           "chapter": "1.9「孤独之歌」",
           "note": "1.0 收官，三线叙事 + 暴雨群像；「1.9 之后无 1.9」的白月光。前置 1.4/1.7",
           "tier": "T1",
-          "image": "assets/c_184f86b430.jpg"
+          "image": "assets/c_184f86b430.jpg",
+          "alias": "重返未来：1999"
         },
         {
           "id": "c_4bd5cc95fb",
@@ -615,11 +619,12 @@ window.TIER_DATA = {
         },
         {
           "id": "c_93f0e4e70f",
-          "game": "明日方舟：终末地",
+          "game": "终末地",
           "chapter": "1.4",
           "note": "社区公认目前最佳章节，演出与情绪到位",
           "tier": "T3",
-          "image": "assets/c_93f0e4e70f.jpg"
+          "image": "assets/c_93f0e4e70f.jpg",
+          "alias": "明日方舟：终末地"
         },
         {
           "id": "c_5bceec6d7d",
@@ -931,11 +936,12 @@ window.TIER_DATA = {
       "items": [
         {
           "id": "c_efd164b828",
-          "game": "重返未来：1999",
+          "game": "重返1999",
           "chapter": "3.7",
           "note": "2026 年信任危机：梅蕾尔之死处理、if 线空降限定「小瑞安侬」、被指消费角色/背刺设定；老玩家大面积差评（争议级，非全网共识）",
           "tier": "T9",
-          "image": "assets/c_efd164b828.jpg"
+          "image": "assets/c_efd164b828.jpg",
+          "alias": "重返未来：1999"
         }
       ]
     },

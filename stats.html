@@ -590,7 +590,7 @@
       if (view.game && s.item.game !== view.game) return false;
       if (s.n < view.minVotes) return false;
       if (view.q) {
-        var hay = (s.item.game + ' ' + s.item.chapter + ' ' + (s.item.note || '')).toLowerCase();
+        var hay = (s.item.game + ' ' + (s.item.alias || '') + ' ' + s.item.chapter + ' ' + (s.item.note || '')).toLowerCase();
         if (hay.indexOf(view.q) < 0) return false;
       }
       return true;
