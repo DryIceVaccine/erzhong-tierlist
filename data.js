@@ -161,7 +161,7 @@ window.TIER_DATA = {
     },
     {
       "code": "T2",
-      "title": "T2 游戏内超卓越",
+      "title": "T2 本作神章",
       "items": [
         {
           "id": "c_6f648d5b22",
@@ -431,7 +431,7 @@ window.TIER_DATA = {
     },
     {
       "code": "T3",
-      "title": "T3 卓越",
+      "title": "T3 高口碑佳作",
       "items": [
         {
           "id": "c_32aa85d962",
