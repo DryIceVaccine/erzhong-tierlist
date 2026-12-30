@@ -453,6 +453,66 @@
   .seg button span { font-family: var(--mono); font-size: 10px; opacity: .7; }
   .seg button.is-active { background: var(--accent); color: #1a1204; font-weight: 700; }
   .seg button.is-active span { opacity: 1; }
+  .lib-filter-row { display: flex; align-items: center; gap: 8px; }
+  .lib-game-select {
+    flex: 1 1 auto;
+    min-width: 0;
+    height: 38px;
+    padding: 0 10px;
+    border: 1px solid var(--line);
+    border-radius: 10px;
+    background: rgba(255, 255, 255, .035);
+    color: var(--ink);
+    font: 12.5px var(--sans);
+    outline: none;
+  }
+  .lib-game-select:focus { border-color: rgba(243, 166, 59, .55); }
+  .lib-add-btn { flex: 0 0 auto; height: 38px; padding: 0 12px; border: 1px solid var(--line-strong); font-size: 12px; }
+  .custom-form {
+    display: flex;
+    flex-direction: column;
+    gap: 8px;
+    padding: 12px;
+    border: 1px solid var(--line);
+    border-radius: 12px;
+    background: rgba(255, 255, 255, .025);
+  }
+  .custom-form[hidden] { display: none; }
+  .custom-form input {
+    width: 100%;
+    height: 36px;
+    padding: 0 11px;
+    border: 1px solid var(--line);
+    border-radius: 9px;
+    background: rgba(8, 9, 12, .35);
+    color: var(--ink);
+    font: 12.5px var(--sans);
+    outline: none;
+  }
+  .custom-form input::placeholder { color: var(--muted-2); }
+  .custom-form input:focus { border-color: rgba(243, 166, 59, .55); }
+  .custom-actions { display: flex; align-items: center; justify-content: space-between; gap: 10px; }
+  .custom-msg { color: #ff9aa3; font-size: 11px; }
+  .custom-actions .btn { padding: 7px 13px; font-size: 12px; }
+  .lib-item { position: relative; }
+  .lib-item--custom .lib-row { padding-right: 32px; }
+  .lib-del {
+    position: absolute;
+    top: 6px;
+    right: 6px;
+    display: grid;
+    place-items: center;
+    width: 22px;
+    height: 22px;
+    border: 1px solid var(--line);
+    border-radius: 6px;
+    background: rgba(8, 9, 12, .7);
+    color: var(--muted);
+    font-size: 14px;
+    line-height: 1;
+  }
+  .lib-del:hover { border-color: rgba(255, 139, 151, .6); color: #ffb3bb; background: rgba(255, 139, 151, .12); }
+  .lib-orig--custom { border-color: rgba(243, 166, 59, .45); color: var(--accent); }
   .lib-list { flex: 1; overflow-y: auto; padding: 4px 14px 24px; scrollbar-width: thin; scrollbar-color: rgba(255, 255, 255, .16) transparent; }
   .lib-row {
     display: grid;
@@ -772,7 +832,7 @@
       <div>
         <p class="eyebrow">Chapter Library</p>
         <h2>章节库</h2>
-        <p class="sub">挑一个章节开始评分 · 已评分的会出现在梯度表中</p>
+        <p class="sub">挑一个章节开始评分 · 可添加自定义章节 · 已评分的会出现在梯度表中</p>
       </div>
       <button type="button" class="icon-btn" id="libraryClose" aria-label="关闭章节库">×</button>
     </header>
@@ -785,6 +845,20 @@
         <button type="button" data-tab="all" class="is-active" role="tab">全部 <span id="countAll">0</span></button>
         <button type="button" data-tab="unrated" role="tab">未评分 <span id="countUnrated">0</span></button>
         <button type="button" data-tab="rated" role="tab">已评分 <span id="countRated">0</span></button>
+        <button type="button" data-tab="custom" role="tab">自定义 <span id="countCustom">0</span></button>
+      </div>
+      <div class="lib-filter-row">
+        <select id="libGame" class="lib-game-select" aria-label="按游戏筛选"></select>
+        <button type="button" class="btn btn-ghost lib-add-btn" id="customToggleBtn">＋ 自定义章节</button>
+      </div>
+      <div class="custom-form" id="customForm" hidden>
+        <input id="customGame" type="text" maxlength="30" placeholder="游戏名，如：鸣潮" autocomplete="off">
+        <input id="customChapter" type="text" maxlength="80" placeholder="章节名，如：3.9「未知的旅途」" autocomplete="off">
+        <input id="customNote" type="text" maxlength="120" placeholder="备注 / 补番提示（可选）" autocomplete="off">
+        <div class="custom-actions">
+          <span class="custom-msg" id="customMsg"></span>
+          <button type="button" class="btn btn-primary" id="customSaveBtn">添加并评分</button>
+        </div>
       </div>
     </div>
     <div id="libList" class="lib-list"></div>
@@ -852,6 +926,8 @@
   'use strict';
 
   /* ══════════ data ══════════ */
+  var CUSTOM_KEY = 'erzhong_tierlist_h5_custom_v1';
+  var customChapters = [];
   var DATA = window.TIER_DATA || { groups: [] };
   var ITEMS = {};
   var ALL_ITEMS = [];
@@ -862,6 +938,8 @@
       ALL_ITEMS.push(item);
     });
   });
+  customChapters = loadCustomChapters();
+  customChapters.forEach(registerCustomChapter);
   var TOTAL = ALL_ITEMS.length;
 
   var LANES = ['T0', 'T0.5', 'T1', 'T2', 'T3', 'T4', 'T5', 'T6', 'T7', 'T8', 'T9'];
@@ -1050,7 +1128,7 @@
     hint: document.getElementById('sumHint')
   };
   var btnRemove = document.getElementById('btnRemove');
-  var libState = { query: '', tab: 'all', open: false };
+  var libState = { query: '', tab: 'all', game: '', open: false };
   var currentItem = null;
   var currentState = null;
   var lastFocused = null;
@@ -1072,6 +1150,63 @@
       if (v) window.localStorage.setItem(LOCK_KEY, '1');
       else window.localStorage.removeItem(LOCK_KEY);
     } catch (e) { /* file:// 或隐私模式 */ }
+  }
+  /* ── 自定义章节（localStorage） ── */
+  function loadCustomChapters() {
+    try {
+      var raw = window.localStorage.getItem(CUSTOM_KEY);
+      var arr = raw ? JSON.parse(raw) : [];
+      if (!Array.isArray(arr)) return [];
+      return arr.filter(function (c) {
+        return c && c.id && c.game && c.chapter;
+      }).map(function (c) {
+        return {
+          id: String(c.id), game: String(c.game), chapter: String(c.chapter),
+          note: String(c.note || ''), createdAt: c.createdAt || 0
+        };
+      });
+    } catch (e) { return []; }
+  }
+  function saveCustomChapters() {
+    try { window.localStorage.setItem(CUSTOM_KEY, JSON.stringify(customChapters)); } catch (e) { /* file:// 或隐私模式 */ }
+  }
+  function registerCustomChapter(c) {
+    var item = {
+      id: c.id, game: c.game, chapter: c.chapter, note: c.note || '',
+      tier: '自定义', image: '', custom: true, _idx: ALL_ITEMS.length
+    };
+    ITEMS[item.id] = item;
+    ALL_ITEMS.push(item);
+    return item;
+  }
+  function addCustomChapter(game, chapter, note) {
+    var c = {
+      id: 'u_' + Date.now().toString(36) + Math.random().toString(36).slice(2, 6),
+      game: game, chapter: chapter, note: note || '', createdAt: Date.now()
+    };
+    customChapters.push(c);
+    saveCustomChapters();
+    var item = registerCustomChapter(c);
+    TOTAL = ALL_ITEMS.length;
+    return item;
+  }
+  function removeCustomChapter(id) {
+    var item = ITEMS[id];
+    if (!item || !item.custom) return;
+    if (!window.confirm('删除自定义章节「' + item.chapter + '」吗？它的评分也会一并移除。')) return;
+    customChapters = customChapters.filter(function (c) { return c.id !== id; });
+    saveCustomChapters();
+    delete ITEMS[id];
+    delete ratings[id];
+    ALL_ITEMS = ALL_ITEMS.filter(function (it) { return it.id !== id; });
+    ALL_ITEMS.forEach(function (it, i) { it._idx = i; });
+    TOTAL = ALL_ITEMS.length;
+    saveRatings();
+    if (currentItem && currentItem.id === id) closeModal();
+    populateGameFilter();
+    renderBoard();
+    updateStats();
+    if (libState.open) renderLibraryList();
   }
   function esc(v) {
     return String(v == null ? '' : v).replace(/[&<>"']/g, function (c) {
@@ -1453,8 +1588,8 @@
     activeKey = 'outline';
     lastFocused = document.activeElement;
     var origLabel = ORIG_LABEL[item.tier] || item.tier;
-    modalOrig.textContent = '原梯度：' + origLabel;
-    modalOrigBadge.textContent = '原梯度：' + origLabel;
+    modalOrig.textContent = item.custom ? '自定义章节' : ('原梯度：' + origLabel);
+    modalOrigBadge.textContent = item.custom ? '自定义章节' : ('原梯度：' + origLabel);
     modalGame.textContent = item.game;
     modalTitle.textContent = item.chapter;
     modalNote.textContent = item.note;
@@ -1490,17 +1625,36 @@
       var rated = isRated(item.id);
       if (libState.tab === 'unrated' && rated) return false;
       if (libState.tab === 'rated' && !rated) return false;
+      if (libState.tab === 'custom' && !item.custom) return false;
+      if (libState.game && item.game !== libState.game) return false;
       if (q && (item.game + ' ' + item.chapter + ' ' + item.note).toLowerCase().indexOf(q) < 0) return false;
       return true;
     });
   }
 
+  function populateGameFilter() {
+    var sel = document.getElementById('libGame');
+    if (!sel) return;
+    var counts = {};
+    ALL_ITEMS.forEach(function (it) { counts[it.game] = (counts[it.game] || 0) + 1; });
+    var games = Object.keys(counts).sort(function (a, b) {
+      return counts[b] - counts[a] || a.localeCompare(b, 'zh-Hans-CN');
+    });
+    if (libState.game && !counts[libState.game]) libState.game = '';
+    sel.innerHTML = '<option value="">全部游戏（' + ALL_ITEMS.length + '）</option>' + games.map(function (g) {
+      return '<option value="' + esc(g) + '">' + esc(g) + '（' + counts[g] + '）</option>';
+    }).join('');
+    sel.value = libState.game;
+  }
+
   function renderLibraryList(keepScroll) {
+    populateGameFilter();
     var all = ALL_ITEMS.length;
     var rated = ratedCount();
     setText('countAll', String(all));
     setText('countUnrated', String(all - rated));
     setText('countRated', String(rated));
+    setText('countCustom', String(customChapters.length));
     var list = filteredItems();
     var prev = keepScroll ? libList.scrollTop : 0;
     if (!list.length) {
@@ -1516,16 +1670,51 @@
         var col = (LANE_META[lane] || {}).color || '#f3a63b';
         status = '<span class="lane-tag" style="color:' + col + '">' + esc(lane) + '</span><span class="score">S ' + fmt(compute(st).s) + '</span>';
       }
-      return '<button type="button" class="lib-row" data-lib-id="' + item.id + '">' +
+      var origTag = item.custom
+        ? '<span class="lib-orig lib-orig--custom">自定义</span>'
+        : '<span class="lib-orig">原 ' + esc(item.tier === '有害垃圾' ? '争议' : item.tier) + '</span>';
+      var row = '<button type="button" class="lib-row" data-lib-id="' + item.id + '">' +
         '<span class="lib-thumb">' + coverHtml(item) + '</span>' +
         '<span class="lib-main">' +
-          '<span class="lib-game">' + esc(item.game) + '<span class="lib-orig">原 ' + esc(item.tier === '有害垃圾' ? '争议' : item.tier) + '</span></span>' +
+          '<span class="lib-game">' + esc(item.game) + origTag + '</span>' +
           '<span class="lib-title">' + esc(item.chapter) + '</span>' +
         '</span>' +
         '<span class="lib-status">' + status + '</span>' +
       '</button>';
+      if (item.custom) {
+        return '<div class="lib-item lib-item--custom">' + row +
+          '<button type="button" class="lib-del" data-del-id="' + item.id + '" aria-label="删除自定义章节" title="删除自定义章节">×</button>' +
+        '</div>';
+      }
+      return '<div class="lib-item">' + row + '</div>';
     }).join('');
     if (keepScroll) libList.scrollTop = prev;
+  }
+
+  function submitCustomChapter() {
+    var gEl = document.getElementById('customGame');
+    var cEl = document.getElementById('customChapter');
+    var nEl = document.getElementById('customNote');
+    var msg = document.getElementById('customMsg');
+    if (!gEl || !cEl) return;
+    var game = gEl.value.trim();
+    var chapter = cEl.value.trim();
+    var note = nEl ? nEl.value.trim() : '';
+    if (!game) { msg.textContent = '请填写游戏名'; gEl.focus(); return; }
+    if (!chapter) { msg.textContent = '请填写章节名'; cEl.focus(); return; }
+    var dup = ALL_ITEMS.some(function (it) { return it.game === game && it.chapter === chapter; });
+    if (dup) { msg.textContent = '这个章节已经在库中了'; return; }
+    var item = addCustomChapter(game, chapter, note);
+    gEl.value = ''; cEl.value = ''; if (nEl) nEl.value = '';
+    msg.textContent = '';
+    var form = document.getElementById('customForm');
+    var toggle = document.getElementById('customToggleBtn');
+    if (form) form.hidden = true;
+    if (toggle) toggle.textContent = '＋ 自定义章节';
+    populateGameFilter();
+    updateStats();
+    renderLibraryList();
+    openModal(item.id);
   }
 
   function openLibrary() {
@@ -2035,6 +2224,8 @@
 
   library.addEventListener('click', function (e) {
     if (e.target.closest('[data-lib-close]')) { closeLibrary(); return; }
+    var delBtn = e.target.closest('[data-del-id]');
+    if (delBtn) { e.preventDefault(); e.stopPropagation(); removeCustomChapter(delBtn.dataset.delId); return; }
     var row = e.target.closest('[data-lib-id]');
     if (row) openModal(row.dataset.libId);
   });
@@ -2050,6 +2241,28 @@
     libState.tab = btn.dataset.tab;
     updateStats();
     renderLibraryList();
+  });
+  document.getElementById('libGame').addEventListener('change', function (e) {
+    libState.game = e.target.value;
+    renderLibraryList();
+  });
+  document.getElementById('customToggleBtn').addEventListener('click', function () {
+    var form = document.getElementById('customForm');
+    var willShow = form.hidden;
+    form.hidden = !willShow;
+    this.textContent = willShow ? '收起自定义' : '＋ 自定义章节';
+    document.getElementById('customMsg').textContent = '';
+    if (willShow) {
+      window.setTimeout(function () { document.getElementById('customGame').focus(); }, 30);
+    }
+  });
+  document.getElementById('customSaveBtn').addEventListener('click', submitCustomChapter);
+  ['customGame', 'customChapter', 'customNote'].forEach(function (id) {
+    var el = document.getElementById(id);
+    if (!el) return;
+    el.addEventListener('keydown', function (e) {
+      if (e.key === 'Enter') { e.preventDefault(); submitCustomChapter(); }
+    });
   });
 
   modal.addEventListener('click', function (e) {
