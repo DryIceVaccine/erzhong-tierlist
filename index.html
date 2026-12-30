@@ -175,7 +175,13 @@
     letter-spacing: -.02em;
   }
   .hero h1 em { font-style: normal; color: var(--accent); }
-  .hero-desc { margin: 16px 0 0; max-width: 36em; color: var(--muted); font-size: 13.5px; line-height: 1.8; }
+  .hero-tagline {
+    margin: 16px 0 0; max-width: 40em; font-family: var(--serif);
+    font-size: clamp(14px, 1.4vw, 17px); line-height: 1.7; color: #f0eadc; letter-spacing: .01em;
+  }
+  .hero-tagline::before { content: "「"; color: var(--accent); }
+  .hero-tagline::after { content: "」"; color: var(--accent); }
+  .hero-desc { margin: 10px 0 0; max-width: 36em; color: var(--muted); font-size: 13.5px; line-height: 1.8; }
   .hero-side { display: flex; flex-direction: column; gap: 14px; }
   .formula-box {
     padding: 16px 18px;
@@ -799,6 +805,7 @@
     <div>
       <p class="hero-kicker">A Tier List for Story-Driven Gacha · 2026</p>
       <h1>给章节打分，<br><em>让它自己归位。</em></h1>
+      <p class="hero-tagline">旨在让玩家可以按图索骥地体验和快进剧情，总能获得最佳体验。</p>
       <p class="hero-desc">未评分的章节不会出现在梯度表里。打开章节库挑一章，拖动滑条或点亮扣分项，它会随着分数实时进入对应档位；T0 只留给满分 26.0。</p>
     </div>
     <div class="hero-side">
