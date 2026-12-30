@@ -1,0 +1,2077 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="color-scheme" content="dark">
+<title>二游剧情梯度表 · 自动归档评分</title>
+<style>
+  :root {
+    --bg: #08090c;
+    --surface: #111218;
+    --surface-2: #15161d;
+    --surface-3: #1a1c24;
+    --line: rgba(244, 239, 228, .10);
+    --line-strong: rgba(244, 239, 228, .18);
+    --ink: #f4efe4;
+    --muted: #9a968c;
+    --muted-2: #6f6c65;
+    --accent: #f3a63b;
+    --accent-soft: rgba(243, 166, 59, .14);
+    --danger: #ff6b7a;
+    --sans: "Inter", "PingFang SC", "Microsoft YaHei", "Noto Sans SC", system-ui, -apple-system, sans-serif;
+    --serif: "Noto Serif SC", "Source Han Serif SC", "Songti SC", "STSong", "SimSun", serif;
+    --mono: ui-monospace, SFMono-Regular, Consolas, "Liberation Mono", monospace;
+    --radius: 14px;
+  }
+  * { box-sizing: border-box; }
+  html { scroll-behavior: smooth; }
+  body {
+    margin: 0;
+    min-height: 100vh;
+    color: var(--ink);
+    font-family: var(--sans);
+    line-height: 1.5;
+    background:
+      radial-gradient(1000px 560px at 88% -10%, rgba(243, 166, 59, .11), transparent 62%),
+      radial-gradient(820px 520px at 2% 8%, rgba(104, 88, 255, .08), transparent 58%),
+      var(--bg);
+    -webkit-font-smoothing: antialiased;
+  }
+  body.locked { overflow: hidden; }
+  button { font: inherit; color: inherit; cursor: pointer; }
+  button:focus-visible, [role="button"]:focus-visible, input:focus-visible {
+    outline: 2px solid var(--accent);
+    outline-offset: 2px;
+  }
+  img { display: block; }
+
+  /* ── top bar ── */
+  .topbar {
+    position: sticky;
+    top: 0;
+    z-index: 40;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 18px;
+    height: 64px;
+    padding: 0 32px;
+    border-bottom: 1px solid var(--line);
+    background: rgba(8, 9, 12, .78);
+    backdrop-filter: blur(18px);
+  }
+  .brand { display: flex; align-items: center; gap: 11px; min-width: 0; }
+  .brand-mark {
+    display: grid;
+    place-items: center;
+    width: 30px;
+    height: 30px;
+    border-radius: 8px;
+    background: var(--accent);
+    color: #151006;
+    font-family: var(--serif);
+    font-size: 18px;
+    font-weight: 900;
+    line-height: 1;
+  }
+  .brand-text { display: flex; flex-direction: column; line-height: 1.2; min-width: 0; }
+  .brand-text strong { font-family: var(--serif); font-size: 15px; letter-spacing: .04em; }
+  .brand-text span { font-family: var(--mono); font-size: 9px; letter-spacing: .18em; color: var(--muted-2); text-transform: uppercase; }
+  .top-actions { display: flex; align-items: center; gap: 10px; flex-wrap: wrap; justify-content: flex-end; }
+  .stat { display: flex; align-items: center; gap: 7px; color: var(--muted); font-size: 12px; white-space: nowrap; }
+  .stat b { color: var(--ink); font-family: var(--mono); font-weight: 600; }
+  .readonly-badge {
+    display: inline-flex;
+    align-items: center;
+    gap: 6px;
+    padding: 6px 10px;
+    border: 1px solid rgba(243, 166, 59, .42);
+    border-radius: 8px;
+    background: rgba(243, 166, 59, .08);
+    color: var(--accent);
+    font-size: 11px;
+    font-weight: 600;
+    letter-spacing: .06em;
+    white-space: nowrap;
+  }
+  .readonly-badge::before { content: ""; width: 6px; height: 6px; border-radius: 50%; background: var(--accent); }
+  body.page-locked .card { cursor: default; }
+  body.page-locked .card:hover { transform: none; }
+  body.page-locked .card:not(.is-critical):hover { border-color: rgba(244, 239, 228, .07); box-shadow: none; }
+  body.page-locked .card.is-critical:hover {
+    box-shadow: 0 0 0 1px rgba(126, 231, 135, .55) inset, 0 0 0 1px rgba(126, 231, 135, .55), 0 0 16px rgba(126, 231, 135, .22);
+  }
+  .btn {
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    gap: 7px;
+    border: 1px solid transparent;
+    border-radius: 10px;
+    padding: 9px 15px;
+    font-size: 13px;
+    font-weight: 600;
+    line-height: 1.2;
+    white-space: nowrap;
+    transition: background .16s, border-color .16s, color .16s, transform .16s;
+  }
+  .btn:active { transform: translateY(1px); }
+  .btn-primary { background: var(--accent); color: #1a1204; }
+  .btn-primary:hover { background: #ffb84f; }
+  .btn-ghost { border-color: var(--line-strong); background: rgba(255, 255, 255, .03); color: #d9d4c8; }
+  .btn-ghost:hover { border-color: rgba(243, 166, 59, .5); color: var(--ink); background: rgba(243, 166, 59, .08); }
+  .btn-quiet { border: 0; background: transparent; color: var(--muted); padding: 8px 10px; }
+  .btn-quiet:hover { color: var(--ink); }
+  .btn:disabled { opacity: .38; cursor: not-allowed; transform: none; }
+  .nav-lib { position: relative; }
+  .nav-lib .count {
+    display: inline-grid;
+    place-items: center;
+    min-width: 22px;
+    height: 20px;
+    padding: 0 5px;
+    border-radius: 6px;
+    background: rgba(8, 9, 12, .16);
+    font-family: var(--mono);
+    font-size: 11px;
+    font-weight: 700;
+  }
+
+  /* ── hero ── */
+  .hero {
+    position: relative;
+    overflow: hidden;
+    border-bottom: 1px solid var(--line);
+  }
+  .hero::before {
+    content: "";
+    position: absolute;
+    inset: 0;
+    background-image:
+      linear-gradient(rgba(244, 239, 228, .035) 1px, transparent 1px),
+      linear-gradient(90deg, rgba(244, 239, 228, .035) 1px, transparent 1px);
+    background-size: 56px 56px;
+    mask-image: linear-gradient(180deg, rgba(0,0,0,.9), transparent 88%);
+    pointer-events: none;
+  }
+  .hero-inner {
+    position: relative;
+    max-width: 1720px;
+    margin: 0 auto;
+    padding: 44px 28px 34px;
+    display: grid;
+    grid-template-columns: minmax(0, 1.05fr) minmax(320px, .95fr);
+    gap: 42px;
+    align-items: end;
+  }
+  .hero-kicker { margin: 0 0 14px; font-family: var(--mono); font-size: 11px; letter-spacing: .22em; color: var(--accent); text-transform: uppercase; }
+  .hero h1 {
+    margin: 0;
+    font-family: var(--serif);
+    font-weight: 700;
+    font-size: clamp(34px, 4.6vw, 64px);
+    line-height: 1.12;
+    letter-spacing: -.02em;
+  }
+  .hero h1 em { font-style: normal; color: var(--accent); }
+  .hero-desc { margin: 16px 0 0; max-width: 36em; color: var(--muted); font-size: 13.5px; line-height: 1.8; }
+  .hero-side { display: flex; flex-direction: column; gap: 14px; }
+  .formula-box {
+    padding: 16px 18px;
+    border: 1px solid var(--line);
+    border-radius: var(--radius);
+    background: linear-gradient(135deg, rgba(255,255,255,.04), rgba(255,255,255,.01));
+  }
+  .formula-box .cap { display: block; margin-bottom: 8px; font-family: var(--mono); font-size: 10px; letter-spacing: .16em; color: var(--muted-2); text-transform: uppercase; }
+  .formula-box code { display: block; color: #e9dfcc; font: 13px/1.8 var(--mono); word-break: break-word; }
+  .rule-grid { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 10px; }
+  .rule-cell { padding: 12px 14px; border: 1px solid var(--line); border-radius: 12px; background: rgba(255,255,255,.02); }
+  .rule-cell .k { display: block; font-family: var(--mono); font-size: 10px; letter-spacing: .12em; color: var(--accent); margin-bottom: 3px; }
+  .rule-cell .v { font-size: 12px; color: #d8d3c7; line-height: 1.5; }
+
+  /* ── board ── */
+  .board-wrap { max-width: 1720px; margin: 0 auto; padding: 28px 28px 64px; }
+  .board-head { display: flex; align-items: flex-end; justify-content: space-between; gap: 16px; flex-wrap: wrap; margin-bottom: 14px; }
+  .board-title { display: flex; align-items: baseline; gap: 12px; flex-wrap: wrap; }
+  .board-title h2 { margin: 0; font-family: var(--serif); font-size: 24px; letter-spacing: .02em; }
+  .board-title span { font-family: var(--mono); font-size: 10px; letter-spacing: .18em; color: var(--muted-2); text-transform: uppercase; }
+  .board-note { margin: 0; color: var(--muted); font-size: 12px; }
+
+  .board-empty {
+    position: relative;
+    overflow: hidden;
+    padding: 64px 36px;
+    border: 1px solid var(--line);
+    border-radius: 18px;
+    background:
+      radial-gradient(600px 260px at 80% 0%, rgba(243, 166, 59, .12), transparent 70%),
+      rgba(255, 255, 255, .02);
+  }
+  .board-empty::after {
+    content: "00";
+    position: absolute;
+    right: 28px;
+    bottom: -26px;
+    font-family: var(--serif);
+    font-size: 170px;
+    line-height: 1;
+    color: rgba(244, 239, 228, .035);
+    pointer-events: none;
+  }
+  .board-empty .idx { font-family: var(--mono); font-size: 11px; letter-spacing: .2em; color: var(--accent); }
+  .board-empty h3 { margin: 14px 0 0; font-family: var(--serif); font-size: clamp(26px, 3.4vw, 40px); font-weight: 700; }
+  .board-empty p { margin: 14px 0 0; max-width: 36em; color: var(--muted); font-size: 13px; line-height: 1.85; }
+  .empty-steps { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 10px; max-width: 760px; margin: 26px 0 28px; }
+  .empty-step { padding: 12px 14px; border: 1px solid var(--line); border-radius: 12px; background: rgba(8, 9, 12, .35); }
+  .empty-step b { display: block; font-family: var(--mono); font-size: 10px; letter-spacing: .12em; color: var(--accent); margin-bottom: 5px; }
+  .empty-step span { font-size: 12px; color: #d3cec2; line-height: 1.55; }
+
+  .lane {
+    position: relative;
+    display: grid;
+    grid-template-columns: 112px minmax(0, 1fr);
+    gap: 14px;
+    margin-bottom: 10px;
+    padding: 15px 16px 15px 20px;
+    border: 1px solid var(--line);
+    border-radius: 16px;
+    background: linear-gradient(90deg, rgba(255, 255, 255, .032), rgba(255, 255, 255, .012) 40%, rgba(255, 255, 255, .004));
+    --lane: var(--accent);
+  }
+  .lane::before {
+    content: "";
+    position: absolute;
+    left: 0;
+    top: 14px;
+    bottom: 14px;
+    width: 3px;
+    border-radius: 0 3px 3px 0;
+    background: var(--lane);
+    opacity: .9;
+  }
+  .lane-side { min-width: 0; padding-top: 2px; }
+  .lane-code { font-family: var(--serif); font-weight: 700; font-size: 38px; line-height: 1; color: var(--lane); letter-spacing: -.02em; }
+  .lane-code.long { font-size: 19px; letter-spacing: .02em; line-height: 1.35; }
+  .lane-name { margin-top: 10px; font-size: 13px; font-weight: 700; color: #ede7da; letter-spacing: .03em; }
+  .lane-range { margin-top: 5px; font-family: var(--mono); font-size: 10px; line-height: 1.55; color: var(--muted-2); }
+  .lane-taste { margin-top: 8px; color: rgba(244, 239, 228, .64); font-family: var(--serif); font-size: 11.5px; line-height: 1.55; }
+  .lane-taste::before { content: "「"; color: var(--lane); }
+  .lane-taste::after { content: "」"; color: var(--lane); }
+  .lane-cards { display: grid; grid-template-columns: repeat(auto-fill, minmax(150px, 1fr)); gap: 9px; align-content: start; }
+  .lane-empty { display: flex; align-items: center; min-height: 54px; color: var(--muted-2); font-size: 12px; letter-spacing: .04em; }
+  .lane.is-empty { padding-top: 12px; padding-bottom: 12px; background: rgba(255, 255, 255, .012); }
+  .lane.is-empty .lane-code { font-size: 26px; }
+  .lane.is-empty .lane-name { margin-top: 5px; font-size: 12px; color: var(--muted); }
+  .lane.is-empty .lane-range, .lane.is-empty .lane-taste { display: none; }
+  .lane.is-empty .lane-empty { min-height: 32px; font-size: 11px; }
+
+  .card {
+    position: relative;
+    display: flex;
+    flex-direction: column;
+    overflow: hidden;
+    border: 1px solid rgba(244, 239, 228, .07);
+    border-radius: 12px;
+    background: var(--surface);
+    cursor: pointer;
+    transition: transform .18s ease, border-color .18s ease, box-shadow .18s ease;
+    animation: cardIn .26s ease both;
+  }
+  @keyframes cardIn { from { opacity: 0; transform: translateY(6px); } to { opacity: 1; transform: none; } }
+  .card:hover, .card:focus-visible {
+    transform: translateY(-3px);
+    border-color: color-mix(in srgb, var(--lane) 55%, transparent);
+    box-shadow: 0 14px 30px rgba(0, 0, 0, .42);
+  }
+  .card.is-critical {
+    border-color: #7ee787;
+    box-shadow: 0 0 0 1px rgba(126, 231, 135, .55) inset, 0 0 0 1px rgba(126, 231, 135, .55), 0 0 16px rgba(126, 231, 135, .22);
+  }
+  .card.is-critical:hover, .card.is-critical:focus-visible { border-color: #a6ffb4; box-shadow: 0 0 0 1px rgba(126, 231, 135, .7) inset, 0 0 0 1px rgba(126, 231, 135, .8), 0 0 22px rgba(126, 231, 135, .36), 0 14px 30px rgba(0, 0, 0, .42); }
+  .card.is-critical .card-score { color: #8df09b; border-color: rgba(126, 231, 135, .5); }
+  .card.is-critical .card-title { padding-right: 60px; }
+  .card-crit {
+    position: absolute;
+    right: 7px;
+    bottom: 7px;
+    z-index: 2;
+    padding: 2px 5px;
+    border: 1px solid #7ee787;
+    border-radius: 4px;
+    background: rgba(24, 60, 35, .88);
+    color: #b9ffc4;
+    font-size: 9px;
+    font-weight: 700;
+    line-height: 1.25;
+    letter-spacing: .02em;
+    white-space: nowrap;
+    pointer-events: none;
+  }
+  .card-cover { position: relative; aspect-ratio: 16 / 9; overflow: hidden; background: #0d0f15; }
+  .card-cover img { width: 100%; height: 100%; object-fit: cover; transition: transform .45s ease, filter .3s ease; filter: saturate(.92) brightness(.88); }
+  .card:hover .card-cover img { transform: scale(1.055); filter: saturate(1.03) brightness(.98); }
+  .card-cover::after {
+    content: "";
+    position: absolute;
+    inset: 0;
+    background: linear-gradient(180deg, rgba(8, 9, 12, .35), transparent 40%, rgba(8, 9, 12, .68));
+    pointer-events: none;
+  }
+  .cover-fallback {
+    position: absolute;
+    inset: 0;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    background:
+      radial-gradient(circle at 80% 15%, hsla(var(--hue), 80%, 62%, .35), transparent 48%),
+      linear-gradient(135deg, hsl(var(--hue) 36% 20%), hsl(var(--hue2) 42% 9%));
+    color: rgba(255, 255, 255, .45);
+    font-family: var(--serif);
+    font-size: 18px;
+  }
+  .card-game {
+    position: absolute;
+    top: 8px;
+    left: 8px;
+    z-index: 1;
+    max-width: 62%;
+    overflow: hidden;
+    text-overflow: ellipsis;
+    white-space: nowrap;
+    padding: 3px 7px;
+    border: 1px solid rgba(255, 255, 255, .15);
+    border-radius: 6px;
+    background: rgba(8, 9, 12, .62);
+    backdrop-filter: blur(8px);
+    color: #f0eadc;
+    font-size: 10px;
+    font-weight: 600;
+    letter-spacing: .04em;
+  }
+  .card-score {
+    position: absolute;
+    right: 8px;
+    bottom: 8px;
+    z-index: 1;
+    padding: 3px 7px;
+    border: 1px solid rgba(255, 255, 255, .14);
+    border-radius: 6px;
+    background: rgba(8, 9, 12, .72);
+    backdrop-filter: blur(8px);
+    color: var(--lane);
+    font-family: var(--mono);
+    font-size: 11px;
+    font-weight: 700;
+    white-space: nowrap;
+  }
+  .card-body { padding: 8px 9px 9px; }
+  .card-title {
+    margin: 0;
+    display: -webkit-box;
+    -webkit-line-clamp: 2;
+    -webkit-box-orient: vertical;
+    overflow: hidden;
+    color: #ece6d9;
+    font-size: 12px;
+    font-weight: 600;
+    line-height: 1.42;
+  }
+
+  .footer { max-width: 1720px; margin: 0 auto; padding: 0 28px 40px; color: var(--muted-2); font-size: 11px; line-height: 1.8; }
+  .footer code { font-family: var(--mono); color: var(--muted); }
+
+  /* ── library drawer ── */
+  .drawer[hidden] { display: none; }
+  .drawer { position: fixed; inset: 0; z-index: 60; display: flex; justify-content: flex-end; }
+  .drawer-backdrop { position: absolute; inset: 0; background: rgba(2, 3, 5, .72); backdrop-filter: blur(5px); }
+  .drawer-panel {
+    position: relative;
+    z-index: 1;
+    display: flex;
+    flex-direction: column;
+    width: min(560px, 100vw);
+    height: 100%;
+    border-left: 1px solid var(--line-strong);
+    background: #0c0d12;
+    box-shadow: -30px 0 80px rgba(0, 0, 0, .5);
+    animation: drawerIn .24s ease both;
+  }
+  @keyframes drawerIn { from { transform: translateX(26px); opacity: .5; } to { transform: none; opacity: 1; } }
+  .drawer-head { display: flex; align-items: flex-start; justify-content: space-between; gap: 12px; padding: 26px 24px 16px; border-bottom: 1px solid var(--line); }
+  .eyebrow { margin: 0 0 8px; font-family: var(--mono); font-size: 10px; letter-spacing: .18em; color: var(--accent); text-transform: uppercase; }
+  .drawer-head h2 { margin: 0; font-family: var(--serif); font-size: 28px; letter-spacing: .02em; }
+  .drawer-head p.sub { margin: 7px 0 0; color: var(--muted); font-size: 12px; }
+  .icon-btn {
+    flex: 0 0 auto;
+    display: grid;
+    place-items: center;
+    width: 36px;
+    height: 36px;
+    border: 1px solid var(--line);
+    border-radius: 10px;
+    background: rgba(255, 255, 255, .035);
+    color: #d9d4c8;
+    font-size: 21px;
+    line-height: 1;
+    transition: background .15s, border-color .15s, color .15s;
+  }
+  .icon-btn:hover { background: rgba(255, 255, 255, .09); color: #fff; border-color: var(--line-strong); }
+  .drawer-tools { padding: 16px 24px 12px; display: flex; flex-direction: column; gap: 12px; }
+  .search-wrap { position: relative; }
+  .search-wrap svg { position: absolute; left: 13px; top: 50%; transform: translateY(-50%); width: 16px; height: 16px; color: var(--muted-2); pointer-events: none; }
+  .search-wrap input {
+    width: 100%;
+    height: 42px;
+    padding: 0 14px 0 38px;
+    border: 1px solid var(--line);
+    border-radius: 11px;
+    background: rgba(255, 255, 255, .035);
+    color: var(--ink);
+    font: 13px var(--sans);
+    outline: none;
+    transition: border-color .15s, background .15s;
+  }
+  .search-wrap input::placeholder { color: var(--muted-2); }
+  .search-wrap input:focus { border-color: rgba(243, 166, 59, .55); background: rgba(243, 166, 59, .05); }
+  .seg { display: flex; gap: 4px; padding: 4px; border: 1px solid var(--line); border-radius: 11px; background: rgba(255, 255, 255, .025); }
+  .seg button {
+    flex: 1;
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    gap: 6px;
+    border: 0;
+    border-radius: 8px;
+    padding: 7px 8px;
+    background: transparent;
+    color: var(--muted);
+    font-size: 12px;
+    transition: background .15s, color .15s;
+  }
+  .seg button span { font-family: var(--mono); font-size: 10px; opacity: .7; }
+  .seg button.is-active { background: var(--accent); color: #1a1204; font-weight: 700; }
+  .seg button.is-active span { opacity: 1; }
+  .lib-list { flex: 1; overflow-y: auto; padding: 4px 14px 24px; scrollbar-width: thin; scrollbar-color: rgba(255, 255, 255, .16) transparent; }
+  .lib-row {
+    display: grid;
+    grid-template-columns: 86px minmax(0, 1fr) auto;
+    align-items: center;
+    gap: 12px;
+    width: 100%;
+    padding: 9px 10px;
+    border: 1px solid transparent;
+    border-radius: 12px;
+    background: transparent;
+    text-align: left;
+    transition: background .14s, border-color .14s;
+  }
+  .lib-row:hover { background: rgba(255, 255, 255, .045); border-color: var(--line); }
+  .lib-thumb { position: relative; width: 86px; aspect-ratio: 16 / 9; overflow: hidden; border-radius: 8px; background: #11131a; }
+  .lib-thumb img { width: 100%; height: 100%; object-fit: cover; filter: saturate(.9); }
+  .lib-main { min-width: 0; }
+  .lib-game { display: flex; align-items: center; gap: 7px; color: var(--accent); font-size: 10.5px; font-weight: 600; letter-spacing: .03em; }
+  .lib-orig { padding: 1px 5px; border: 1px solid var(--line); border-radius: 4px; color: var(--muted-2); font-family: var(--mono); font-size: 9px; font-weight: 400; letter-spacing: 0; }
+  .lib-title { margin-top: 3px; overflow: hidden; text-overflow: ellipsis; white-space: nowrap; color: #e8e2d5; font-size: 12.5px; }
+  .lib-status { display: flex; flex-direction: column; align-items: flex-end; gap: 2px; font-size: 11px; white-space: nowrap; }
+  .lib-status .unrated { color: var(--muted-2); }
+  .lib-status .lane-tag { color: var(--lane); font-weight: 700; }
+  .lib-status .score { color: var(--muted); font-family: var(--mono); font-size: 10px; }
+  .lib-empty { padding: 46px 20px; text-align: center; color: var(--muted-2); font-size: 13px; }
+
+  /* ── scoring modal ── */
+  .modal[hidden] { display: none; }
+  .modal { position: fixed; inset: 0; z-index: 80; display: flex; align-items: center; justify-content: center; padding: 20px; }
+  .modal-backdrop { position: absolute; inset: 0; background: rgba(2, 3, 5, .82); backdrop-filter: blur(8px); }
+  .modal-panel {
+    position: relative;
+    z-index: 1;
+    display: flex;
+    flex-direction: column;
+    width: min(1080px, 100%);
+    max-height: 92vh;
+    overflow: hidden;
+    border: 1px solid var(--line-strong);
+    border-radius: 20px;
+    background: #0e0f15;
+    box-shadow: 0 36px 90px rgba(0, 0, 0, .6);
+    animation: pop .2s ease both;
+  }
+  @keyframes pop { from { transform: translateY(10px) scale(.985); opacity: .5; } to { transform: none; opacity: 1; } }
+  .modal-head { display: flex; align-items: center; justify-content: space-between; gap: 12px; padding: 16px 24px; border-bottom: 1px solid var(--line); }
+  .modal-head-left { display: flex; align-items: center; gap: 12px; min-width: 0; flex-wrap: wrap; }
+  .modal-eyebrow { font-family: var(--mono); font-size: 10px; letter-spacing: .18em; color: var(--accent); text-transform: uppercase; }
+  .modal-orig { padding: 3px 8px; border: 1px solid var(--line); border-radius: 6px; color: var(--muted); font-size: 11px; }
+  .modal-content {
+    flex: 1 1 auto;
+    min-height: 0;
+    display: grid;
+    grid-template-columns: 286px minmax(0, 1fr);
+    gap: 20px;
+    padding: 16px 20px 0;
+    overflow: hidden;
+  }
+  .dossier { min-height: 0; overflow-y: auto; padding-bottom: 16px; min-width: 0; scrollbar-width: thin; scrollbar-color: rgba(255,255,255,.14) transparent; }
+  .dossier-cover { aspect-ratio: 16 / 9; overflow: hidden; border-radius: 12px; border: 1px solid var(--line); background: #11131a; }
+  .dossier-cover img { width: 100%; height: 100%; object-fit: cover; }
+  .dossier-cover .cover-fallback { position: static; height: 100%; }
+  .dossier-game { margin: 12px 0 0; color: var(--accent); font-size: 10.5px; font-weight: 600; letter-spacing: .08em; }
+  .dossier-title { margin: 5px 0 0; font-family: var(--serif); font-size: 19px; font-weight: 700; line-height: 1.4; letter-spacing: .01em; }
+  .dossier-note { margin: 10px 0 0; color: var(--muted); font-size: 12px; line-height: 1.75; }
+  .dossier-orig { display: inline-flex; align-items: center; gap: 6px; margin-top: 12px; padding: 4px 9px; border: 1px solid var(--line); border-radius: 7px; color: var(--muted); font-size: 10.5px; }
+
+  .scoring { display: flex; flex-direction: column; min-height: 0; min-width: 0; gap: 10px; }
+  .result-card {
+    flex: 0 0 auto;
+    padding: 11px 14px 10px;
+    border: 1px solid var(--line);
+    border-radius: 14px;
+    background:
+      radial-gradient(300px 110px at 96% 0%, rgba(243, 166, 59, .12), transparent 70%),
+      rgba(255, 255, 255, .025);
+  }
+  .result-main { display: flex; align-items: flex-end; justify-content: space-between; gap: 14px; flex-wrap: wrap; }
+  .result-cap { display: block; font-family: var(--mono); font-size: 9.5px; letter-spacing: .14em; color: var(--muted-2); text-transform: uppercase; }
+  .result-score { display: block; margin-top: 1px; font-family: var(--serif); font-size: 38px; font-weight: 700; line-height: 1; letter-spacing: -.02em; color: var(--lane, var(--accent)); }
+  .result-lane { display: flex; flex-direction: column; align-items: flex-end; gap: 1px; text-align: right; }
+  .result-lane-label { font-family: var(--mono); font-size: 9.5px; letter-spacing: .12em; color: var(--muted-2); text-transform: uppercase; }
+  .result-lane-name { font-family: var(--serif); font-size: 20px; font-weight: 700; color: var(--lane, var(--ink)); line-height: 1.2; }
+  .result-lane-range { color: var(--muted); font-family: var(--mono); font-size: 9.5px; }
+  .result-breakdown { display: flex; flex-wrap: wrap; gap: 5px; margin-top: 8px; }
+  .result-breakdown span { padding: 3px 7px; border: 1px solid var(--line); border-radius: 5px; background: rgba(8, 9, 12, .3); color: var(--muted); font-size: 10.5px; }
+  .result-breakdown b { margin-left: 3px; color: #e9e3d6; font-family: var(--mono); font-weight: 600; }
+  .result-hint { margin: 7px 0 0; color: var(--muted); font-size: 11px; line-height: 1.55; }
+
+  .tiles-scroll { flex: 1 1 auto; min-height: 0; overflow-y: auto; padding: 2px 3px 4px 2px; scrollbar-width: thin; scrollbar-color: rgba(255,255,255,.16) transparent; }
+  .tile-grid { display: grid; grid-template-columns: repeat(4, minmax(0, 1fr)); grid-auto-rows: 1fr; gap: 9px; align-content: start; }
+  .tile {
+    display: flex;
+    flex-direction: column;
+    min-width: 0;
+    min-height: 104px;
+    padding: 10px 11px 9px;
+    border: 1px solid var(--line);
+    border-radius: 12px;
+    background: linear-gradient(180deg, rgba(255, 255, 255, .032), rgba(255, 255, 255, .012));
+    cursor: pointer;
+    transition: border-color .15s, background .15s, box-shadow .15s;
+  }
+  .tile:hover { border-color: rgba(244, 239, 228, .22); }
+  .tile.is-active {
+    border-color: rgba(243, 166, 59, .62);
+    background: linear-gradient(180deg, rgba(243, 166, 59, .085), rgba(243, 166, 59, .025));
+    box-shadow: 0 0 0 1px rgba(243, 166, 59, .12) inset;
+  }
+  .tile-head { display: flex; align-items: center; gap: 6px; min-width: 0; margin-bottom: 7px; }
+  .tile-no { flex: 0 0 auto; font-family: var(--mono); font-size: 8.5px; color: var(--muted-2); letter-spacing: .04em; }
+  .tile-name { flex: 1 1 auto; min-width: 0; overflow: hidden; text-overflow: ellipsis; white-space: nowrap; color: #eae4d7; font-size: 11.5px; font-weight: 700; letter-spacing: .01em; }
+  .tile-val { flex: 0 0 auto; min-width: 34px; padding: 2px 6px; border-radius: 6px; background: var(--accent); color: #1a1204; font: 700 10.5px var(--mono); text-align: center; }
+  .tile--special .tile-val { background: #d5cfc1; }
+  .tile--penalty .tile-val { background: #ff8b97; }
+  .tile input[type="range"].mini {
+    -webkit-appearance: none;
+    appearance: none;
+    display: block;
+    width: 100%;
+    height: 16px;
+    margin: auto 0 0;
+    padding: 0;
+    background: transparent;
+    cursor: pointer;
+  }
+  .tile input[type="range"].mini::-webkit-slider-runnable-track { height: 3px; border-radius: 3px; background: rgba(244, 239, 228, .2); }
+  .tile input[type="range"].mini::-webkit-slider-thumb {
+    -webkit-appearance: none;
+    width: 12px;
+    height: 12px;
+    margin-top: -4.5px;
+    border: 2px solid #0e0f15;
+    border-radius: 50%;
+    background: var(--accent);
+    box-shadow: 0 0 0 1px rgba(243, 166, 59, .65);
+  }
+  .tile input[type="range"].mini::-moz-range-track { height: 3px; border-radius: 3px; background: rgba(244, 239, 228, .2); }
+  .tile input[type="range"].mini::-moz-range-thumb { width: 12px; height: 12px; border: 2px solid #0e0f15; border-radius: 50%; background: var(--accent); }
+  .tile-ends { display: flex; justify-content: space-between; margin-top: 1px; color: var(--muted-2); font-family: var(--mono); font-size: 8.5px; line-height: 1.2; }
+  .tile-sub { margin-top: 3px; color: var(--muted-2); font-size: 9px; line-height: 1.3; }
+  .tile-track { display: flex; gap: 3px; margin: 0 0 5px; }
+  .tile-track button { flex: 1; padding: 3px 0; border: 1px solid var(--line); border-radius: 5px; background: rgba(8, 9, 12, .3); color: var(--muted); font-size: 9.5px; line-height: 1.2; }
+  .tile-track button.is-active { border-color: rgba(243, 166, 59, .65); background: var(--accent); color: #1a1204; font-weight: 700; }
+  .tile-pen-list { display: grid; grid-template-columns: 1fr 1fr; gap: 4px; margin-top: auto; }
+  .tile-pen-list .pen-chip:first-child { grid-column: 1 / -1; }
+  .pen-chip {
+    display: flex;
+    align-items: center;
+    gap: 5px;
+    width: 100%;
+    padding: 3px 5px;
+    border: 1px solid var(--line);
+    border-radius: 6px;
+    background: rgba(8, 9, 12, .3);
+    color: #cbc5b8;
+    font-size: 9.5px;
+    line-height: 1.25;
+    text-align: left;
+    transition: border-color .15s, background .15s, color .15s;
+  }
+  .pen-chip:hover { border-color: rgba(255, 139, 151, .45); color: #f4efe4; }
+  .pen-chip .check { flex: 0 0 auto; width: 10px; height: 10px; border: 1px solid var(--muted-2); border-radius: 3px; position: relative; }
+  .pen-chip.is-on { border-color: rgba(255, 139, 151, .65); background: rgba(255, 139, 151, .1); color: #ffe9ec; }
+  .pen-chip.is-on .check { border-color: #ff8b97; background: #ff8b97; }
+  .pen-chip.is-on .check::after { content: ""; position: absolute; left: 3px; top: 0; width: 3px; height: 6px; border: solid #20070b; border-width: 0 2px 2px 0; transform: rotate(45deg); }
+  .pen-chip--harm:hover { border-color: rgba(126, 231, 135, .55); }
+  .pen-chip--harm.is-on { border-color: #7ee787; background: rgba(126, 231, 135, .12); color: #d9ffe0; }
+  .pen-chip--harm.is-on .check { border-color: #7ee787; background: #7ee787; }
+  .pen-chip--harm.is-on .check::after { border-color: #0b1a10; }
+  .desc-dock {
+    flex: 0 0 auto;
+    min-height: 72px;
+    margin-bottom: 12px;
+    padding: 9px 12px 10px;
+    border: 1px solid var(--line);
+    border-left: 2px solid var(--accent);
+    border-radius: 0 10px 10px 0;
+    background: rgba(255, 255, 255, .035);
+  }
+  .dock-head { display: flex; align-items: center; justify-content: space-between; gap: 10px; margin-bottom: 4px; color: var(--muted); font-size: 10.5px; }
+  .dock-head b { color: var(--accent); font-family: var(--mono); font-weight: 700; }
+  .desc-dock p { margin: 0; color: #d6d0c3; font-size: 12px; line-height: 1.65; }
+  .desc-dock p b { color: var(--accent); font-family: var(--mono); font-weight: 600; }
+  .modal-foot { display: flex; align-items: center; justify-content: space-between; gap: 12px; padding: 13px 24px 16px; border-top: 1px solid var(--line); }
+  .modal-foot .foot-hint { color: var(--muted-2); font-size: 11px; }
+  .text-btn { border: 0; background: transparent; padding: 8px 4px; color: var(--muted); font-size: 12px; }
+  .text-btn:hover { color: var(--ink); }
+  .text-btn.danger { color: #e98994; }
+  .text-btn.danger:hover { color: #ffb3bb; }
+  .text-btn:disabled { opacity: .35; cursor: not-allowed; }
+
+  @media (max-width: 1000px) {
+    .hero-inner { grid-template-columns: 1fr; gap: 30px; align-items: start; }
+    .lane { grid-template-columns: 96px minmax(0, 1fr); gap: 12px; padding-left: 16px; }
+    .lane-cards { grid-template-columns: repeat(auto-fill, minmax(146px, 1fr)); }
+    .modal-content { grid-template-columns: 236px minmax(0, 1fr); gap: 16px; padding: 14px 16px 0; }
+  }
+  @media (max-width: 760px) {
+    .topbar { height: auto; min-height: 58px; padding: 10px 16px; flex-wrap: wrap; gap: 8px; }
+    .brand-text span { display: none; }
+    .top-actions { gap: 6px; }
+    .top-actions .btn { padding: 8px 11px; font-size: 12px; }
+    .stat { display: none; }
+    .hero-inner { padding: 36px 16px 30px; }
+    .hero-desc { font-size: 13px; }
+    .rule-grid { grid-template-columns: 1fr 1fr; gap: 8px; }
+    .board-wrap { padding: 26px 16px 52px; }
+    .board-empty { padding: 38px 22px; }
+    .empty-steps { grid-template-columns: 1fr; margin: 20px 0 24px; }
+    .lane { grid-template-columns: 1fr; gap: 10px; padding: 14px 14px 14px 18px; }
+    .lane-side { display: flex; align-items: baseline; flex-wrap: wrap; gap: 8px 10px; }
+    .lane-code { font-size: 30px; }
+    .lane-code.long { font-size: 16px; }
+    .lane-name { margin-top: 0; }
+    .lane-range { margin-top: 0; }
+    .lane-cards { grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 8px; }
+    .lane.is-empty { padding: 10px 14px 10px 18px; }
+    .lane.is-empty .lane-side { display: flex; }
+    .lane.is-empty .lane-empty { min-height: 0; }
+    .footer { padding: 0 16px 34px; }
+    .modal { padding: 0; align-items: flex-end; }
+    .modal-panel { width: 100%; max-height: 94vh; border-radius: 18px 18px 0 0; }
+    .modal-head { padding: 13px 16px; }
+    .modal-content { display: flex; flex-direction: column; gap: 9px; padding: 10px 14px 0; }
+    .dossier { flex: 0 0 auto; display: grid; grid-template-columns: 96px minmax(0, 1fr); gap: 10px; align-items: center; overflow: visible; padding-bottom: 0; }
+    .dossier-cover { border-radius: 9px; }
+    .dossier-game { margin-top: 0; font-size: 9.5px; }
+    .dossier-title { margin-top: 2px; font-size: 14.5px; line-height: 1.4; display: -webkit-box; -webkit-line-clamp: 2; -webkit-box-orient: vertical; overflow: hidden; }
+    .dossier-note, .dossier-orig { display: none; }
+    .scoring { flex: 1 1 auto; gap: 8px; }
+    .result-card { padding: 8px 11px 8px; }
+    .result-score { font-size: 30px; }
+    .result-lane-name { font-size: 17px; }
+    .result-breakdown { margin-top: 5px; gap: 4px; }
+    .result-breakdown span { padding: 2px 6px; font-size: 10px; }
+    .result-hint { margin-top: 4px; font-size: 10.5px; }
+    .tile-grid { grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 7px; }
+    .tile { min-height: 96px; padding: 8px 9px 7px; border-radius: 10px; }
+    .tile-name { font-size: 10.5px; }
+    .tile-head { margin-bottom: 5px; }
+    .desc-dock { min-height: 62px; margin-bottom: 8px; padding: 7px 10px 8px; }
+    .desc-dock p { font-size: 11px; line-height: 1.55; }
+    .modal-foot { padding: 9px 14px 12px; }
+    .modal-foot .foot-hint { display: none; }
+    .drawer-head { padding: 20px 16px 14px; }
+    .drawer-tools { padding: 12px 16px 10px; }
+    .lib-list { padding: 2px 8px 20px; }
+    .lib-row { grid-template-columns: 68px minmax(0, 1fr) auto; gap: 9px; padding: 8px 8px; }
+    .lib-thumb { width: 68px; }
+  }
+  @media (prefers-reduced-motion: reduce) {
+    *, *::before, *::after { animation: none !important; transition: none !important; scroll-behavior: auto !important; }
+  }
+</style>
+</head>
+<body>
+
+<header class="topbar">
+  <div class="brand">
+    <div class="brand-mark" aria-hidden="true">梯</div>
+    <div class="brand-text">
+      <strong>二游剧情梯度表</strong>
+      <span>Tier List · 2026</span>
+    </div>
+  </div>
+  <div class="top-actions">
+    <span class="stat">已评 <b id="ratedCount">0</b> / <b id="totalCount">0</b></span>
+    <span class="readonly-badge" id="readonlyBadge" hidden>完成版 · 只读</span>
+    <button type="button" class="btn btn-quiet" id="exportImageBtn">导出长图</button>
+    <button type="button" class="btn btn-primary nav-lib" id="openLibraryBtn">章节库 <span class="count" id="libCount">0</span></button>
+    <button type="button" class="btn btn-ghost" id="lockBtn">完成</button>
+    <button type="button" class="btn btn-quiet" id="resetAllBtn">清空</button>
+  </div>
+</header>
+
+<section class="hero">
+  <div class="hero-inner">
+    <div>
+      <p class="hero-kicker">A Tier List for Story-Driven Gacha · 2026</p>
+      <h1>给章节打分，<br><em>让它自己归位。</em></h1>
+      <p class="hero-desc">未评分的章节不会出现在梯度表里。打开章节库挑一章，拖动滑条或点亮扣分项，它会随着分数实时进入对应档位；T0 只留给满分 26.0。</p>
+    </div>
+    <div class="hero-side">
+      <div class="formula-box">
+        <span class="cap">Scoring Formula</span>
+        <code>Q = 大纲 × K + 文笔/演出 + 巧思 + 人设 + 哲学<br>S = Q + B − P　（最高 26）</code>
+      </div>
+      <div class="rule-grid">
+        <div class="rule-cell"><span class="k">AXES</span><span class="v">五轴 0–5 / 巧思 0–3，可填 4.5<br>文本轨 / 演技轨二选一</span></div>
+        <div class="rule-cell"><span class="k">K</span><span class="v">0.1–1.0 十个档位<br>只乘大纲结构</span></div>
+        <div class="rule-cell"><span class="k">B / P</span><span class="v">壮举 +0–3<br>扣分项每项 −1，最多 −3</span></div>
+        <div class="rule-cell"><span class="k">T0</span><span class="v">S 必须为满分 26.0<br>没有其他硬门槛</span></div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<main class="board-wrap">
+  <div class="board-head">
+    <div class="board-title"><h2>梯度表</h2><span>/ Tier Board</span></div>
+    <p class="board-note">评分变化时，卡片会自动切换档位。</p>
+  </div>
+  <div id="board"></div>
+</main>
+
+<footer class="footer">
+  数据来源：<code>二游剧情梯度表.md</code> · 评分保存在本机浏览器 · 封面来自公开网络检索（仅作个人补番索引）
+</footer>
+
+<!-- 章节库 -->
+<div id="library" class="drawer" hidden>
+  <div class="drawer-backdrop" data-lib-close></div>
+  <aside class="drawer-panel" role="dialog" aria-modal="true" aria-label="章节库">
+    <header class="drawer-head">
+      <div>
+        <p class="eyebrow">Chapter Library</p>
+        <h2>章节库</h2>
+        <p class="sub">挑一个章节开始评分 · 已评分的会出现在梯度表中</p>
+      </div>
+      <button type="button" class="icon-btn" id="libraryClose" aria-label="关闭章节库">×</button>
+    </header>
+    <div class="drawer-tools">
+      <div class="search-wrap">
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><circle cx="11" cy="11" r="7"></circle><path d="m20 20-3.5-3.5"></path></svg>
+        <input id="libSearch" type="search" placeholder="搜索游戏 / 章节…" autocomplete="off">
+      </div>
+      <div class="seg" id="libTabs" role="tablist" aria-label="筛选章节">
+        <button type="button" data-tab="all" class="is-active" role="tab">全部 <span id="countAll">0</span></button>
+        <button type="button" data-tab="unrated" role="tab">未评分 <span id="countUnrated">0</span></button>
+        <button type="button" data-tab="rated" role="tab">已评分 <span id="countRated">0</span></button>
+      </div>
+    </div>
+    <div id="libList" class="lib-list"></div>
+  </aside>
+</div>
+
+<!-- 评分窗 -->
+<div id="modal" class="modal" hidden>
+  <div class="modal-backdrop" data-close></div>
+  <section class="modal-panel" role="dialog" aria-modal="true" aria-labelledby="modalTitle">
+    <header class="modal-head">
+      <div class="modal-head-left">
+        <span class="modal-eyebrow">Scoring Room</span>
+        <span class="modal-orig" id="modalOrig"></span>
+      </div>
+      <button type="button" class="icon-btn" id="modalClose" aria-label="关闭评分窗口">×</button>
+    </header>
+    <div class="modal-content">
+      <div class="dossier">
+        <div class="dossier-cover" id="modalCover"></div>
+        <p class="dossier-game" id="modalGame"></p>
+        <h2 class="dossier-title" id="modalTitle"></h2>
+        <p class="dossier-note" id="modalNote"></p>
+        <div class="dossier-orig" id="modalOrigBadge"></div>
+      </div>
+      <div class="scoring">
+        <div class="result-card" id="resultCard">
+          <div class="result-main">
+            <div>
+              <span class="result-cap">综合分 S</span>
+              <span class="result-score" id="sumS">—</span>
+            </div>
+            <div class="result-lane">
+              <span class="result-lane-label">自动落档</span>
+              <span class="result-lane-name" id="sumLane">未评分</span>
+              <span class="result-lane-range" id="sumLaneRange"></span>
+            </div>
+          </div>
+          <div class="result-breakdown">
+            <span>叙事 <b id="sumNarr">—</b></span>
+            <span>Q <b id="sumQ">—</b></span>
+            <span>B <b id="sumB">—</b></span>
+            <span>P <b id="sumP">—</b></span>
+          </div>
+          <p class="result-hint" id="sumHint">拖动任意滑条或点亮扣分项后，会自动计算并归入对应档位。</p>
+        </div>
+        <div class="tiles-scroll"><div id="controls" class="tile-grid"></div></div>
+        <div class="desc-dock" id="descDock" aria-live="polite">
+          <div class="dock-head"><span id="dockName">操作模块查看评价</span><b id="dockVal"></b></div>
+          <p id="dockText"></p>
+        </div>
+      </div>
+    </div>
+    <footer class="modal-foot">
+      <button type="button" id="btnRemove" class="text-btn danger">移除此项评分</button>
+      <span class="foot-hint">自动保存 · 评分变化会自动切换档位</span>
+      <button type="button" id="btnDone" class="btn btn-primary">完成</button>
+    </footer>
+  </section>
+</div>
+
+<script src="data.js"></script>
+<script>
+(function () {
+  'use strict';
+
+  /* ══════════ data ══════════ */
+  var DATA = window.TIER_DATA || { groups: [] };
+  var ITEMS = {};
+  var ALL_ITEMS = [];
+  (DATA.groups || []).forEach(function (group) {
+    (group.items || []).forEach(function (item) {
+      item._idx = ALL_ITEMS.length;
+      ITEMS[item.id] = item;
+      ALL_ITEMS.push(item);
+    });
+  });
+  var TOTAL = ALL_ITEMS.length;
+
+  var LANES = ['T0', 'T0.5', 'T1', 'T2', 'T3', 'T4', 'T5', 'T6', 'T7', 'T8', 'T9'];
+  var LANE_META = {
+    'T0': { name: '传奇', range: 'S = 26.0 · 满分', taste: '值得为它体验整个游戏', color: '#f6c453' },
+    'T0.5': { name: '神作', range: '23.0 ≤ S < 26.0', taste: '值得为之云完所有前置剧情', color: '#ff9d5c' },
+    'T1': { name: '公认神章', range: '21.0 ≤ S < 23.0', taste: '值得为这一章专程补番', color: '#ff6f91' },
+    'T2': { name: '游戏内超卓越', range: '19.0 ≤ S < 21.0', taste: '值得为这一章玩这款游戏', color: '#c39bff' },
+    'T3': { name: '卓越', range: '17.0 ≤ S < 19.0', taste: '值得列入必补清单', color: '#7aa7ff' },
+    'T4': { name: '优秀', range: '15.0 ≤ S < 17.0', taste: '顺路值得专程补看', color: '#5cc8ff' },
+    'T5': { name: '良好 / 中上', range: '13.0 ≤ S < 15.0', taste: '游戏荒时的优质备选', color: '#5fd6a5' },
+    'T6': { name: '中规中矩', range: '11.0 ≤ S < 13.0', taste: '了解剧情梗概即可', color: '#a8b0bf' },
+    'T7': { name: '平庸 / 瑕疵明显', range: '9.0 ≤ S < 11.0', taste: '只推荐给该作硬核粉', color: '#e2b84a' },
+    'T8': { name: '差', range: '6.0 ≤ S < 9.0', taste: '不建议亲自体验，云梗即可', color: '#f07a7a' },
+    'T9': { name: '灾难', range: 'S < 6.0', taste: '建议直接跳过', color: '#d94f5c' }
+  };
+  var ORIG_LABEL = (function () {
+    var m = {};
+    (DATA.groups || []).forEach(function (g) {
+      var meta = LANE_META[g.code];
+      m[g.code] = g.code === '待观察' ? '争议 / 待观察' : (g.code === '有害垃圾' ? '争议 / 批判性阅读' : (g.code + (meta ? ' ' + meta.name : '')));
+    });
+    return m;
+  })();
+
+  var STORAGE_KEY = 'erzhong_tierlist_h5_v4';
+  var LOCK_KEY = 'erzhong_tierlist_h5_locked_v1';
+  var pageLocked = (function () {
+    try {
+      if (/[?&]edit=1(?:&|$)/.test(window.location.search)) {
+        window.localStorage.removeItem(LOCK_KEY);
+        var usp = new URLSearchParams(window.location.search);
+        usp.delete('edit');
+        var qs = usp.toString();
+        window.history.replaceState(null, '', window.location.pathname + (qs ? '?' + qs : '') + window.location.hash);
+        return false;
+      }
+      return window.localStorage.getItem(LOCK_KEY) === '1';
+    } catch (e) { return false; }
+  })();
+  var ratings = loadRatings();
+
+  /* ══════════ scoring config ══════════ */
+  var K_VALUES = [0.1, 0.2, 0.3, 0.4, 0.5, 0.6, 0.7, 0.8, 0.9, 1.0];
+  var K_DESC = [
+    '彻底失控 / 腰斩：故事没讲完，或已经在乱写；大纲 ×0.1。',
+    '结构崩坏：逻辑链大面积断裂，只剩零散桥段；大纲 ×0.2。',
+    '吃书 / 失控：设定自相矛盾，主要人物崩坏；大纲 ×0.3。',
+    '烂尾：结局崩坏，核心冲突草草收场；大纲 ×0.4。',
+    '半成品：主线只讲了一半，或大量设定没展开；大纲 ×0.5。',
+    '断章感重：停在半空，章节自身不成立；大纲 ×0.6。',
+    '明显缺口：关键伏笔未收，或强依赖后续补完；大纲 ×0.7。',
+    '小缺口：个别支线 / 伏笔没顾上，主线仍完整；大纲 ×0.8。',
+    '小瑕 / 留钩：有可容忍的小坑或续作钩子，不损主线；大纲 ×0.9。',
+    '完整收束：主弧有始有终，无明显断章 / 烂尾；大纲 ×1.0。'
+  ];
+  var B_DESC = [
+    '常规：没有明显破圈 / 行业事件，只按质量计分。',
+    '圈内现象：本游戏 / 本社区爆款，二创与讨论度很高。',
+    '强出圈：多国榜单、大额流水、广泛二创 / 出圈梗 —— FGO 2.6 = +2。',
+    '现象级：跨圈层 / 主流媒体 / 行业范式 / 历史级流水 / 文化事件 —— 鸣潮 3.1 = +3。'
+  ];
+  var PENALTIES = [
+    { key: 'lore', label: '吃书 / OOC', short: '吃书/OOC' },
+    { key: 'consume', label: '恶意消费角色 / 故意喂屎', short: '消费角色/喂屎' },
+    { key: 'harm', label: '价值导向伤害', short: '价值导向伤害' }
+  ];
+
+  var LEVELS = ['崩坏', '差', '及格', '良好', '优秀', '神级'];
+  var WIT_LEVELS = ['无', '弱', '良', '神'];
+  function levelTag(v, labels) {
+    var arr = labels || LEVELS;
+    var lo = Math.floor(v), hi = Math.ceil(v);
+    return lo === hi ? arr[lo] : arr[lo] + '→' + arr[hi];
+  }
+
+  var DESC = {
+    outline: [
+      '完全没有结构：想到哪写到哪，因果断裂，看了等于没看。',
+      '只有零散点子，连不成线；大纲基本失控。',
+      '结构松散：前后矛盾、伏笔不收，节奏明显失控。',
+      '有基本框架但漏洞多，中段靠注水 / 拖戏撑。',
+      '及格：起承转合能成立，但套路化、平铺直叙，缺惊喜。',
+      '及格→良好：框架稳，有意识做伏笔 / 反转，但执行不稳。',
+      '良好：结构完整、节奏基本在线，收束正常，无大毛病。',
+      '良好→优秀：结构有巧思，中段有拉扯感，收束有力。',
+      '优秀：结构严密、草蛇灰线、节奏张弛有度，结局收得住。',
+      '优秀→神：结构几乎无可挑剔，伏笔 / 回收集度很高，余味强。',
+      '神级：结构本身就是最大看点，多年后仍可拉片拆解。'
+    ],
+    writing: {
+      text: [
+        '文笔崩坏：病句、信息混乱、台词出戏，根本读不下去。',
+        '接近崩坏：偶尔有能读的句子，整体文字粗糙、语感全无。',
+        '差：流水账 / 翻译腔 / 复读，缺乏基本叙述节奏。',
+        '差→及格：有少量亮点句子，但整体仍干瘪、缺张力。',
+        '及格：文从字顺、信息说清，但平铺直叙、无记忆点。',
+        '及格→良好：叙述有节奏，个别台词 / 独白有记忆点，但文风不稳。',
+        '良好：文笔顺畅有质感，台词有辨识度，描写 / 独白能立住人物。',
+        '良好→优秀：文笔有个人风格，节奏与留白开始有设计，名句可摘。',
+        '优秀：文笔成熟，台词 / 独白 / 描写俱佳，有可被反复引用的段落。',
+        '优秀→神：文字张力极强，既有风格化表达又精准服务人物与主题。',
+        '神级：文笔封神，台词、独白、留白与叙述调度均可被长期引用 / 拉片。'
+      ],
+      act: [
+        '演技崩坏：分镜 / 动画 / 配音 / 音乐全面灾难，出戏到无法看。',
+        '接近崩坏：几乎全程站桩图文，关键场面撑不起来。',
+        '差：演出混乱 / 廉价 / 出戏，镜头与表演失控。',
+        '差→及格：偶有能看的镜头或配音 / 音乐，整体仍平、缺设计。',
+        '及格：站桩多、运镜平、动画少，靠配音 / 音乐撑场；无高光。',
+        '及格→良好：有 1–2 个不错的镜头或表演段落，但整体缺记忆点。',
+        '良好：分镜与调度清楚，配音 / 音乐在线，演技达标但无突破。',
+        '良好→优秀：有明确演出高光或出圈名场面，镜头语言开始服务叙事。',
+        '优秀：镜头 / 动画 / 配音 / 音乐 / 玩法-叙事至少两项出彩，情绪带动强。',
+        '优秀→神：多个顶级名场面，演技与叙事互相成就，接近本轨天花板。',
+        '神级：演技轨顶级，分镜 / 动画 / 配音 / 音乐 / 玩法-叙事全面拉满，名场面可反复回看。'
+      ]
+    },
+    wit: [
+      '毫无巧思：全是烂大街设定 / 桥段，连模仿都没模仿明白。',
+      '接近无：偶尔一个小点子，整体仍是拼贴与套路。',
+      '偏弱：高度套路 / 换皮感强；有一两个小点子但没真正用起来。',
+      '偏弱→良好：有可辨识的设定 / 结构巧思苗头，但规模或深度不足。',
+      '良好：有明确的原创概念 / 结构巧思，能在关键处自圆其说。',
+      '良好→神：概念 / 结构 / 意象高度原创，巧思能反过来支撑主题与人物。',
+      '神级：开宗立派级的设定 / 结构 / 意象，后来者都在抄它。'
+    ],
+    character: [
+      '全面崩坏：角色全是提线木偶 / 标签人，OOC 到面目全非。',
+      '接近崩坏：只有一两个角色勉强能看，其余全是工具人。',
+      '差：动机混乱、言行不一，为了推剧情让人物降智。',
+      '差→及格：主要角色有基本人设，但弧光薄、配角 NPC 化。',
+      '及格：功能分明、记得住名字，但成长基本靠标签和台词直说。',
+      '及格→良好：主角 / 关键配角有可看弧光，但转换略生硬或工具人感仍在。',
+      '良好：主要角色动机自洽，有成长 / 反差；配角也有存在感。',
+      '良好→优秀：群像开始立起来，关系变化可信，反派 / 配角有自己的道。',
+      '优秀：主角与核心群像弧光完整，动机 / 选择 / 代价都立得住，不 OOC。',
+      '优秀→神：几乎所有重要角色都有高光与弧光，关系网复杂但可信，角色能「活」出来。',
+      '神级：角色塑造成为标杆，人物选择与命运可被长期讨论 / 共情，无工具人。'
+    ],
+    philosophy: [
+      '空洞 / 有害：没有思想，甚至价值观扭曲或纯喊口号。',
+      '接近空洞：只有一个宏大名词，正文完全没接住。',
+      '差：主题靠角色念论文 / 复读，取消反方，口号化。',
+      '差→及格：有想讨论的问题，但论证浅、只给单边答案。',
+      '及格：有明确主题 / 命题，正反都有提及但不够深入。',
+      '及格→良好：命题成立、有思辨苗头，但反方偏弱或用台词代替代价。',
+      '良好：真问题成立，正反立场基本成立，能落到人物选择上。',
+      '良好→优秀：不同立场都有最强论证，结局开始用选择与代价作答。',
+      '优秀：思想与世界观 / 人物弧光有机融合，有可复述的思想增量。',
+      '优秀→神：命题、论证、代价、余味都接近闭环，能引发长期讨论 / 现实互文。',
+      '神级：提出并推进了一个真问题，正反双方都成立，用人物选择与代价回答，长期可被反复阐释。'
+    ]
+  };
+
+  var AXES = [
+    { key: 'outline', title: '大纲结构', short: '大纲', descs: DESC.outline },
+    { key: 'writing', title: '文笔 / 演出', short: '文笔 / 演出', descs: DESC.writing, track: true },
+    { key: 'wit', title: '巧思性', short: '巧思', descs: DESC.wit, max: 3, levelLabels: WIT_LEVELS },
+    { key: 'character', title: '人设塑造', short: '人设', descs: DESC.character },
+    { key: 'philosophy', title: '哲学思想', short: '哲学', descs: DESC.philosophy }
+  ];
+
+  /* ══════════ elements ══════════ */
+  var board = document.getElementById('board');
+  var modal = document.getElementById('modal');
+  var library = document.getElementById('library');
+  var libList = document.getElementById('libList');
+  var libSearch = document.getElementById('libSearch');
+  var controlsEl = document.getElementById('controls');
+  var modalCover = document.getElementById('modalCover');
+  var modalTitle = document.getElementById('modalTitle');
+  var modalGame = document.getElementById('modalGame');
+  var modalNote = document.getElementById('modalNote');
+  var modalOrig = document.getElementById('modalOrig');
+  var modalOrigBadge = document.getElementById('modalOrigBadge');
+  var results = {
+    card: document.getElementById('resultCard'),
+    s: document.getElementById('sumS'),
+    lane: document.getElementById('sumLane'),
+    range: document.getElementById('sumLaneRange'),
+    narr: document.getElementById('sumNarr'),
+    q: document.getElementById('sumQ'),
+    b: document.getElementById('sumB'),
+    p: document.getElementById('sumP'),
+    hint: document.getElementById('sumHint')
+  };
+  var btnRemove = document.getElementById('btnRemove');
+  var libState = { query: '', tab: 'all', open: false };
+  var currentItem = null;
+  var currentState = null;
+  var lastFocused = null;
+  var activeKey = 'outline';
+
+  /* ══════════ helpers ══════════ */
+  function loadRatings() {
+    try {
+      var raw = window.localStorage.getItem(STORAGE_KEY);
+      var parsed = raw ? JSON.parse(raw) : {};
+      return parsed && typeof parsed === 'object' ? parsed : {};
+    } catch (e) { return {}; }
+  }
+  function saveRatings() {
+    try { window.localStorage.setItem(STORAGE_KEY, JSON.stringify(ratings)); } catch (e) { /* file:// 或隐私模式 */ }
+  }
+  function saveLocked(v) {
+    try {
+      if (v) window.localStorage.setItem(LOCK_KEY, '1');
+      else window.localStorage.removeItem(LOCK_KEY);
+    } catch (e) { /* file:// 或隐私模式 */ }
+  }
+  function esc(v) {
+    return String(v == null ? '' : v).replace(/[&<>"']/g, function (c) {
+      return { '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;', "'": '&#39;' }[c];
+    });
+  }
+  function fmt(n) {
+    return String(Math.round(n * 100) / 100);
+  }
+  function hueOf(str) {
+    var h = 0;
+    for (var i = 0; i < str.length; i++) h = (h * 31 + str.charCodeAt(i)) >>> 0;
+    return h % 360;
+  }
+  function isRated(id) {
+    return !!(ratings[id] && ratings[id].rated);
+  }
+  function detectTrack(game) {
+    if (/终末地|原神|鸣潮|星穹铁道|崩坏3|绝区零|蓝色星原|白银之城|异环|战双|妮姬|赛马娘/.test(game)) return 'act';
+    return 'text';
+  }
+  function defaultRating(item) {
+    return {
+      outline: 3, writing: 3, wit: 3, character: 3, philosophy: 3,
+      k: 1.0, b: 0, pFlags: [], track: detectTrack(item.game), rated: false, updatedAt: 0
+    };
+  }
+  function normalizeState(item, saved) {
+    var st = defaultRating(item);
+    if (!saved || typeof saved !== 'object') return st;
+    AXES.forEach(function (a) {
+      if (typeof saved[a.key] === 'number') {
+        var m = a.max || 5;
+        st[a.key] = Math.max(0, Math.min(m, saved[a.key]));
+      }
+    });
+    if (typeof saved.k === 'number') st.k = Math.max(0.1, Math.min(1.0, saved.k));
+    if (typeof saved.b === 'number') st.b = Math.max(0, Math.min(3, saved.b));
+    if (Array.isArray(saved.pFlags)) st.pFlags = saved.pFlags.filter(function (k) { return PENALTIES.some(function (p) { return p.key === k; }); });
+    if (saved.track === 'text' || saved.track === 'act') st.track = saved.track;
+    st.rated = !!saved.rated;
+    st.updatedAt = saved.updatedAt || 0;
+    return st;
+  }
+  function compute(state) {
+    var narrative = state.outline * state.k + state.writing + state.wit;
+    var q = narrative + state.character + state.philosophy;
+    var p = Array.isArray(state.pFlags) ? state.pFlags.length : 0;
+    var s = q + state.b - p;
+    return { narrative: narrative, q: q, p: p, s: s };
+  }
+  function laneOf(item, state) {
+    var s = compute(state).s;
+    if (s >= 25.999) return 'T0';
+    if (s >= 23) return 'T0.5';
+    if (s >= 21) return 'T1';
+    if (s >= 19) return 'T2';
+    if (s >= 17) return 'T3';
+    if (s >= 15) return 'T4';
+    if (s >= 13) return 'T5';
+    if (s >= 11) return 'T6';
+    if (s >= 9) return 'T7';
+    if (s >= 6) return 'T8';
+    return 'T9';
+  }
+  function coverHtml(item, cls) {
+    if (item.image) {
+      return '<img class="' + (cls || '') + '" src="' + esc(item.image) + '" alt="' + esc(item.game + ' ' + item.chapter) + '" loading="lazy">';
+    }
+    var hue = hueOf(item.game);
+    return '<div class="cover-fallback" style="--hue:' + hue + ';--hue2:' + ((hue + 48) % 360) + '">' + esc(item.game) + '</div>';
+  }
+  function isLaneEmpty(lane) {
+    return true; // computed dynamically below
+  }
+
+  /* ══════════ board ══════════ */
+  function bucketRated() {
+    var buckets = {};
+    LANES.forEach(function (l) { buckets[l] = []; });
+    ALL_ITEMS.forEach(function (item) {
+      if (!isRated(item.id)) return;
+      var st = normalizeState(item, ratings[item.id]);
+      var lane = laneOf(item, st);
+      buckets[lane].push({ item: item, state: st, score: compute(st).s });
+    });
+    LANES.forEach(function (lane) {
+      buckets[lane].sort(function (a, b) {
+        if (b.score !== a.score) return b.score - a.score;
+        return (b.state.updatedAt || 0) - (a.state.updatedAt || 0) || a.item._idx - b.item._idx;
+      });
+    });
+    return buckets;
+  }
+
+  function cardHtml(entry) {
+    var item = entry.item;
+    var meta = LANE_META[entry.lane] || LANE_META['T0'];
+    var crit = entry.state.pFlags && entry.state.pFlags.indexOf('harm') >= 0;
+    var attrs = pageLocked ? '' : ' tabindex="0" role="button" aria-label="编辑 ' + esc(item.game + ' ' + item.chapter) + ' 的评分"';
+    return '<article class="card' + (crit ? ' is-critical' : '') + '" data-card-id="' + item.id + '"' + attrs + '>' +
+      '<div class="card-cover">' + coverHtml(item) +
+        '<span class="card-game">' + esc(item.game) + '</span>' +
+        '<span class="card-score">S ' + fmt(entry.score) + '</span>' +
+      '</div>' +
+      '<div class="card-body"><h3 class="card-title" title="' + esc(item.chapter) + '">' + esc(item.chapter) + '</h3></div>' +
+      (crit ? '<span class="card-crit">价值观问题</span>' : '') +
+    '</article>';
+  }
+
+  function ratedCount() {
+    var n = 0;
+    Object.keys(ratings).forEach(function (id) { if (ratings[id] && ratings[id].rated) n++; });
+    return n;
+  }
+
+  function renderBoard() {
+    var buckets = bucketRated();
+    var count = ratedCount();
+    if (count === 0) {
+      if (pageLocked) {
+        board.innerHTML = '<div class="board-empty">' +
+          '<span class="idx">00 / ' + TOTAL + ' RATED</span>' +
+          '<h3>完成版暂无评分。</h3>' +
+          '<p>当前浏览器缓存里没有评分记录。如需评分，请在地址栏加上 <code>?edit=1</code> 重新进入编辑模式。</p>' +
+        '</div>';
+        return;
+      }
+      board.innerHTML = '<div class="board-empty">' +
+        '<span class="idx">00 / ' + TOTAL + ' RATED</span>' +
+        '<h3>梯度表还是空的。</h3>' +
+        '<p>没评分的章节不会出现在这里。打开章节库挑一章，拖动滑条或点亮扣分项，它就会自动出现在对应档位；T0 只留给满分 26.0。</p>' +
+        '<div class="empty-steps">' +
+          '<div class="empty-step"><b>01</b><span>打开章节库，搜索或浏览章节</span></div>' +
+          '<div class="empty-step"><b>02</b><span>五轴 0–5 / 巧思 0–3 打分，选文本轨或演技轨</span></div>' +
+          '<div class="empty-step"><b>03</b><span>加分 / 扣分后自动落入对应档位</span></div>' +
+        '</div>' +
+        '<button type="button" class="btn btn-primary" id="emptyOpenLib">打开章节库</button>' +
+      '</div>';
+      var emptyBtn = document.getElementById('emptyOpenLib');
+      if (emptyBtn) emptyBtn.addEventListener('click', openLibrary);
+      return;
+    }
+    board.innerHTML = LANES.map(function (lane) {
+      var meta = LANE_META[lane];
+      var entries = buckets[lane].map(function (e) { e.lane = lane; return e; });
+      var empty = entries.length === 0;
+      var cards = empty
+        ? '<div class="lane-empty">— 暂无已评分章节 —</div>'
+        : entries.map(cardHtml).join('');
+      return '<section class="lane' + (empty ? ' is-empty' : '') + '" data-lane="' + lane + '" style="--lane:' + meta.color + '">' +
+        '<div class="lane-side">' +
+          '<div class="lane-code' + (lane.length > 4 ? ' long' : '') + '">' + esc(lane) + '</div>' +
+          '<div class="lane-name">' + esc(meta.name) + '</div>' +
+          '<div class="lane-range">' + esc(meta.range) + '</div>' +
+          '<div class="lane-taste">' + esc(meta.taste) + '</div>' +
+        '</div>' +
+        '<div class="lane-cards">' + cards + '</div>' +
+      '</section>';
+    }).join('');
+  }
+
+  function updateCard(id) {
+    if (!isRated(id)) return;
+    var card = board.querySelector('[data-card-id="' + id + '"]');
+    if (!card) return;
+    var item = ITEMS[id];
+    var st = normalizeState(item, ratings[id]);
+    var scoreEl = card.querySelector('.card-score');
+    if (scoreEl) scoreEl.textContent = 'S ' + fmt(compute(st).s);
+    var crit = st.pFlags.indexOf('harm') >= 0;
+    card.classList.toggle('is-critical', crit);
+    var badge = card.querySelector('.card-crit');
+    if (crit && !badge) {
+      badge = document.createElement('span');
+      badge.className = 'card-crit';
+      badge.textContent = '价值观问题';
+      card.appendChild(badge);
+    } else if (!crit && badge) {
+      badge.remove();
+    }
+  }
+
+  function updateStats() {
+    var n = ratedCount();
+    var rc = document.getElementById('ratedCount'); if (rc) rc.textContent = String(n);
+    var tc = document.getElementById('totalCount'); if (tc) tc.textContent = String(TOTAL);
+    var lc = document.getElementById('libCount'); if (lc) lc.textContent = String(TOTAL);
+    var reset = document.getElementById('resetAllBtn');
+    if (reset) reset.disabled = n === 0;
+    var exp = document.getElementById('exportImageBtn');
+    if (exp && !exporting) exp.disabled = n === 0;
+    document.querySelectorAll('#libTabs [data-tab]').forEach(function (btn) {
+      if (btn.dataset.tab === libState.tab) btn.classList.add('is-active'); else btn.classList.remove('is-active');
+    });
+  }
+
+  function persistState() {
+    if (!currentItem || !currentState) return;
+    var item = currentItem;
+    var prev = ratings[item.id];
+    var prevLane = (prev && prev.rated) ? laneOf(item, normalizeState(item, prev)) : null;
+    var nextLane = laneOf(item, currentState);
+    ratings[item.id] = Object.assign({}, currentState, { pFlags: currentState.pFlags.slice() });
+    if (currentState.rated) ratings[item.id].updatedAt = Date.now();
+    saveRatings();
+    if (!prev || !prev.rated || prevLane !== nextLane) renderBoard();
+    else updateCard(item.id);
+    updateStats();
+    if (libState.open) renderLibraryList(true);
+    syncControls();
+  }
+
+  /* ══════════ modal & controls ══════════ */
+  function axisTileHtml(axis, idx) {
+    var max = axis.max || 5;
+    var ends = axis.key === 'wit' ? ['0 无', '3 神级'] : ['0 崩坏', '5 神级'];
+    var track = axis.track
+      ? '<div class="tile-track" role="group" aria-label="演出轨道">' +
+          '<button type="button" data-track="text">文本轨</button>' +
+          '<button type="button" data-track="act">演技轨</button>' +
+        '</div>' : '';
+    return '<div class="tile" data-key="' + axis.key + '" tabindex="0">' +
+      '<div class="tile-head"><span class="tile-no">0' + idx + '</span><span class="tile-name">' + esc(axis.short) + '</span><span class="tile-val" id="val-' + axis.key + '">3</span></div>' +
+      track +
+      '<input class="mini" id="slider-' + axis.key + '" data-key="' + axis.key + '" type="range" min="0" max="' + max + '" step="0.5" value="3" aria-label="' + esc(axis.title) + '">' +
+      '<div class="tile-ends"><span>' + ends[0] + '</span><span>' + ends[1] + '</span></div>' +
+    '</div>';
+  }
+
+  function specialTileHtml(opts) {
+    var body;
+    if (opts.chips) {
+      body = '<div class="tile-pen-list">' + PENALTIES.map(function (p) {
+        return '<button type="button" class="pen-chip' + (p.key === 'harm' ? ' pen-chip--harm' : '') + '" data-pen="' + p.key + '" aria-pressed="false"><span class="check"></span>' + esc(p.short) + '</button>';
+      }).join('') + '</div>';
+    } else {
+      body = '<input class="mini" id="slider-' + opts.key + '" data-key="' + opts.key + '" type="range" min="' + opts.min + '" max="' + opts.max + '" step="' + opts.step + '" value="' + opts.value + '" aria-label="' + esc(opts.title) + '">' +
+        '<div class="tile-ends"><span>' + opts.ends[0] + '</span><span>' + opts.ends[1] + '</span></div>' +
+        (opts.sub ? '<div class="tile-sub">' + esc(opts.sub) + '</div>' : '');
+    }
+    return '<div class="tile tile--special' + (opts.chips ? ' tile--penalty' : '') + '" data-key="' + opts.key + '" tabindex="0">' +
+      '<div class="tile-head"><span class="tile-no">' + opts.index + '</span><span class="tile-name">' + esc(opts.short) + '</span><span class="tile-val" id="val-' + opts.key + '">' + opts.badge + '</span></div>' +
+      body +
+    '</div>';
+  }
+
+  function buildControls() {
+    controlsEl.innerHTML = AXES.map(function (a, i) { return axisTileHtml(a, i + 1); }).join('') +
+      specialTileHtml({ key: 'k', index: '06', short: '完成度 K', title: '完成度系数 K（只乘大纲）', min: 0.1, max: 1.0, step: 0.1, value: 1.0, badge: '×1.0', ends: ['0.1', '1.0'], sub: '只乘大纲结构' }) +
+      specialTileHtml({ key: 'b', index: '07', short: '壮举 B', title: '壮举加分 B', min: 0, max: 3, step: 1, value: 0, badge: '+0', ends: ['0', '+3'], sub: '加分项 · 非门槛' }) +
+      specialTileHtml({ key: 'p', index: '08', short: '扣分 P', title: '扣分项 P', badge: '0', chips: true });
+  }
+
+  function setText(id, text) {
+    var el = document.getElementById(id);
+    if (el) el.textContent = text;
+  }
+  function setHtml(id, html) {
+    var el = document.getElementById(id);
+    if (el) el.innerHTML = html;
+  }
+
+  function syncControls() {
+    if (!currentState) return;
+    AXES.forEach(function (axis) {
+      setText('val-' + axis.key, fmt(currentState[axis.key]));
+    });
+    document.querySelectorAll('#controls [data-track]').forEach(function (btn) {
+      btn.classList.toggle('is-active', btn.dataset.track === currentState.track);
+    });
+    setText('val-k', '×' + currentState.k.toFixed(1));
+    setText('val-b', currentState.b > 0 ? '+' + currentState.b : '+0');
+    var p = currentState.pFlags.length;
+    setText('val-p', p > 0 ? '−' + p : '0');
+    document.querySelectorAll('#controls [data-pen]').forEach(function (btn) {
+      var on = currentState.pFlags.indexOf(btn.dataset.pen) >= 0;
+      btn.classList.toggle('is-on', on);
+      btn.setAttribute('aria-pressed', on ? 'true' : 'false');
+    });
+    syncDock();
+    syncResult();
+  }
+
+  function syncDock() {
+    if (!currentState) return;
+    var key = activeKey || 'outline';
+    var name = '', val = '', body = '';
+    var axis = AXES.filter(function (a) { return a.key === key; })[0];
+    if (axis) {
+      var v = currentState[key];
+      var idx = Math.round(v * 2);
+      var text = axis.track ? axis.descs[currentState.track][idx] : axis.descs[idx];
+      var labels = axis.levelLabels;
+      name = axis.title + (axis.track ? ' · ' + (currentState.track === 'text' ? '文本轨（只看文笔）' : '演技轨（只看演出）') : '');
+      val = fmt(v);
+      body = '<b>' + fmt(v) + ' · ' + esc(levelTag(v, labels)) + '</b>　' + esc(text || '');
+    } else if (key === 'k') {
+      var kIdx = Math.max(0, Math.min(9, Math.round((currentState.k - 0.1) * 10)));
+      name = '完成度系数 K · 只乘大纲结构';
+      val = '×' + currentState.k.toFixed(1);
+      body = '<b>K = ' + currentState.k.toFixed(1) + '</b>　' + esc(K_DESC[kIdx]);
+    } else if (key === 'b') {
+      name = '壮举加分 B · 加分项，非门槛';
+      val = currentState.b > 0 ? '+' + currentState.b : '+0';
+      body = '<b>B = ' + (currentState.b > 0 ? '+' : '') + currentState.b + '</b>　' + esc(B_DESC[currentState.b]);
+    } else if (key === 'p') {
+      var p = currentState.pFlags.length;
+      name = '扣分项 P · 每项 −1，最多 −3';
+      val = p > 0 ? '−' + p : '0';
+      var pText = p === 0
+        ? '未选扣分项（P = 0）。每选一项 −1，最多三项 −3。'
+        : '已选 ' + p + ' 项（P = −' + p + '）：' + currentState.pFlags.map(function (k) {
+            var found = PENALTIES.filter(function (x) { return x.key === k; })[0];
+            return found ? found.short : k;
+          }).join('、') + '。';
+      if (currentState.pFlags.indexOf('harm') >= 0) pText += ' 已标记「价值导向伤害」：象征需要批判性阅读。';
+      body = '<b>' + (p > 0 ? 'P = −' + p : 'P = 0') + '</b>　' + esc(pText);
+    }
+    setText('dockName', name);
+    setText('dockVal', val);
+    setHtml('dockText', body);
+    document.querySelectorAll('#controls .tile').forEach(function (tile) {
+      tile.classList.toggle('is-active', tile.dataset.key === key);
+    });
+  }
+
+  function syncResult() {
+    if (!currentState || !currentItem) return;
+    var enabled = !!currentState.rated;
+    if (!enabled) {
+      results.s.textContent = '—';
+      results.lane.textContent = '未评分';
+      results.range.textContent = '';
+      results.narr.textContent = '—';
+      results.q.textContent = '—';
+      results.b.textContent = '—';
+      results.p.textContent = '—';
+      results.hint.textContent = '拖动任意滑条或点亮扣分项后，会自动计算并归入对应档位。';
+      results.card.style.removeProperty('--lane');
+      btnRemove.disabled = true;
+      return;
+    }
+    var out = compute(currentState);
+    var lane = laneOf(currentItem, currentState);
+    var meta = LANE_META[lane];
+    results.s.textContent = fmt(out.s);
+    results.lane.textContent = lane + ' ' + meta.name;
+    results.range.textContent = meta.range;
+    results.narr.textContent = fmt(out.narrative);
+    results.q.textContent = fmt(out.q);
+    results.b.textContent = (currentState.b > 0 ? '+' : '') + currentState.b;
+    results.p.textContent = out.p > 0 ? '−' + out.p : '0';
+    results.hint.textContent = lane === 'T0'
+      ? '满分 26.0：T0 传奇（没有其他硬门槛）。'
+      : '已自动归入 ' + lane + ' · ' + meta.name + '（' + meta.range + '）。';
+    if (currentState.pFlags.indexOf('harm') >= 0) results.hint.textContent += ' 已标记「价值导向伤害」：需要批判性阅读。';
+    results.card.style.setProperty('--lane', meta.color);
+    btnRemove.disabled = false;
+  }
+
+  function loadControls() {
+    if (!currentState) return;
+    AXES.forEach(function (axis) {
+      var el = document.getElementById('slider-' + axis.key);
+      if (el) el.value = String(currentState[axis.key]);
+    });
+    var kEl = document.getElementById('slider-k'); if (kEl) kEl.value = String(currentState.k);
+    var bEl = document.getElementById('slider-b'); if (bEl) bEl.value = String(currentState.b);
+    syncControls();
+  }
+
+  function openModal(id) {
+    if (pageLocked) return;
+    var item = ITEMS[id];
+    if (!item) return;
+    currentItem = item;
+    currentState = normalizeState(item, ratings[id]);
+    activeKey = 'outline';
+    lastFocused = document.activeElement;
+    var origLabel = ORIG_LABEL[item.tier] || item.tier;
+    modalOrig.textContent = '原梯度：' + origLabel;
+    modalOrigBadge.textContent = '原梯度：' + origLabel;
+    modalGame.textContent = item.game;
+    modalTitle.textContent = item.chapter;
+    modalNote.textContent = item.note;
+    modalCover.innerHTML = coverHtml(item);
+    loadControls();
+    modal.hidden = false;
+    syncLock();
+    window.setTimeout(function () {
+      var closeBtn = document.getElementById('modalClose');
+      if (closeBtn) closeBtn.focus();
+    }, 30);
+  }
+
+  function closeModal() {
+    if (modal.hidden) return;
+    modal.hidden = true;
+    currentItem = null;
+    currentState = null;
+    syncLock();
+    if (lastFocused && typeof lastFocused.focus === 'function' && document.contains(lastFocused)) lastFocused.focus();
+    lastFocused = null;
+  }
+
+  function syncLock() {
+    var locked = !modal.hidden || !library.hidden;
+    document.body.classList.toggle('locked', locked);
+  }
+
+  /* ══════════ library ══════════ */
+  function filteredItems() {
+    var q = libState.query.trim().toLowerCase();
+    return ALL_ITEMS.filter(function (item) {
+      var rated = isRated(item.id);
+      if (libState.tab === 'unrated' && rated) return false;
+      if (libState.tab === 'rated' && !rated) return false;
+      if (q && (item.game + ' ' + item.chapter + ' ' + item.note).toLowerCase().indexOf(q) < 0) return false;
+      return true;
+    });
+  }
+
+  function renderLibraryList(keepScroll) {
+    var all = ALL_ITEMS.length;
+    var rated = ratedCount();
+    setText('countAll', String(all));
+    setText('countUnrated', String(all - rated));
+    setText('countRated', String(rated));
+    var list = filteredItems();
+    var prev = keepScroll ? libList.scrollTop : 0;
+    if (!list.length) {
+      libList.innerHTML = '<div class="lib-empty">没有匹配的章节。</div>';
+      return;
+    }
+    libList.innerHTML = list.map(function (item) {
+      var ratedFlag = isRated(item.id);
+      var status = '<span class="unrated">未评分</span>';
+      if (ratedFlag) {
+        var st = normalizeState(item, ratings[item.id]);
+        var lane = laneOf(item, st);
+        var col = (LANE_META[lane] || {}).color || '#f3a63b';
+        status = '<span class="lane-tag" style="color:' + col + '">' + esc(lane) + '</span><span class="score">S ' + fmt(compute(st).s) + '</span>';
+      }
+      return '<button type="button" class="lib-row" data-lib-id="' + item.id + '">' +
+        '<span class="lib-thumb">' + coverHtml(item) + '</span>' +
+        '<span class="lib-main">' +
+          '<span class="lib-game">' + esc(item.game) + '<span class="lib-orig">原 ' + esc(item.tier === '有害垃圾' ? '争议' : item.tier) + '</span></span>' +
+          '<span class="lib-title">' + esc(item.chapter) + '</span>' +
+        '</span>' +
+        '<span class="lib-status">' + status + '</span>' +
+      '</button>';
+    }).join('');
+    if (keepScroll) libList.scrollTop = prev;
+  }
+
+  function openLibrary() {
+    libState.open = true;
+    library.hidden = false;
+    syncLock();
+    renderLibraryList();
+    window.setTimeout(function () { libSearch.focus(); }, 50);
+  }
+  function closeLibrary() {
+    if (library.hidden) return;
+    library.hidden = true;
+    libState.open = false;
+    syncLock();
+  }
+
+  /* ══════════ page lock (完成版) ══════════ */
+  function applyPageLock() {
+    document.body.classList.toggle('page-locked', pageLocked);
+    var badge = document.getElementById('readonlyBadge'); if (badge) badge.hidden = !pageLocked;
+    ['openLibraryBtn', 'resetAllBtn', 'lockBtn'].forEach(function (id) {
+      var el = document.getElementById(id);
+      if (el) el.style.display = pageLocked ? 'none' : '';
+    });
+    if (pageLocked) {
+      if (!modal.hidden) closeModal();
+      if (!library.hidden) closeLibrary();
+    }
+    var desc = document.querySelector('.hero-desc');
+    if (desc) desc.textContent = pageLocked
+      ? '完成版只读视图：评分来自当前浏览器缓存，默认空。可在上方导出长图；需要修改请在地址栏加上 ?edit=1 重新进入编辑模式。'
+      : '未评分的章节不会出现在梯度表里。打开章节库挑一章，拖动滑条或点亮扣分项，它会随着分数实时进入对应档位；T0 只留给满分 26.0。';
+    var note = document.querySelector('.board-note');
+    if (note) note.textContent = pageLocked ? '完成版 · 只读展示' : '评分变化时，卡片会自动切换档位。';
+    renderBoard();
+    updateStats();
+  }
+
+  function lockPage() {
+    if (pageLocked) return;
+    if (!window.confirm('锁定为完成版后页面将变为只读，不能再修改评分（需要重新编辑可访问 ?edit=1）。确定完成吗？')) return;
+    pageLocked = true;
+    saveLocked(true);
+    applyPageLock();
+    if (libState.open) renderLibraryList();
+  }
+
+  /* ══════════ export long image ══════════ */
+  var exporting = false;
+  var EXPORT_W = 1400;
+  var EXPORT_SCALE = 2;
+  var FONT_SANS = '"Microsoft YaHei", "PingFang SC", "Noto Sans SC", sans-serif';
+  var FONT_SERIF = '"Noto Serif SC", "Source Han Serif SC", "Songti SC", "SimSun", serif';
+  var FONT_MONO = 'Consolas, "Liberation Mono", ui-monospace, monospace';
+
+  function rrPath(ctx, x, y, w, h, r) {
+    r = Math.min(r, w / 2, h / 2);
+    ctx.beginPath();
+    ctx.moveTo(x + r, y);
+    ctx.lineTo(x + w - r, y); ctx.quadraticCurveTo(x + w, y, x + w, y + r);
+    ctx.lineTo(x + w, y + h - r); ctx.quadraticCurveTo(x + w, y + h, x + w - r, y + h);
+    ctx.lineTo(x + r, y + h); ctx.quadraticCurveTo(x, y + h, x, y + h - r);
+    ctx.lineTo(x, y + r); ctx.quadraticCurveTo(x, y, x + r, y);
+    ctx.closePath();
+  }
+  function topRoundedPath(ctx, x, y, w, h, r) {
+    r = Math.min(r, w / 2, h / 2);
+    ctx.beginPath();
+    ctx.moveTo(x + r, y);
+    ctx.lineTo(x + w - r, y); ctx.quadraticCurveTo(x + w, y, x + w, y + r);
+    ctx.lineTo(x + w, y + h); ctx.lineTo(x, y + h); ctx.lineTo(x, y + r);
+    ctx.quadraticCurveTo(x, y, x + r, y);
+    ctx.closePath();
+  }
+  function fitText(ctx, text, maxW) {
+    if (ctx.measureText(text).width <= maxW) return text;
+    var s = text;
+    while (s.length && ctx.measureText(s + '…').width > maxW) s = s.slice(0, -1);
+    return s + '…';
+  }
+  function wrapText(ctx, text, maxW, maxLines) {
+    var chars = String(text == null ? '' : text).split('');
+    var lines = [], line = '';
+    for (var i = 0; i < chars.length; i++) {
+      var test = line + chars[i];
+      if (line && ctx.measureText(test).width > maxW) {
+        lines.push(line);
+        line = chars[i];
+        if (lines.length === maxLines) {
+          var last = lines[maxLines - 1];
+          while (last.length && ctx.measureText(last + '…').width > maxW) last = last.slice(0, -1);
+          lines[maxLines - 1] = last + '…';
+          return lines;
+        }
+      } else {
+        line = test;
+      }
+    }
+    if (line) lines.push(line);
+    return lines.slice(0, maxLines);
+  }
+  function loadImage(src) {
+    return new Promise(function (resolve) {
+      var img = new Image();
+      img.onload = function () { resolve(img); };
+      img.onerror = function () { resolve(null); };
+      img.src = src;
+    });
+  }
+  function canvasToBlob(canvas) {
+    return new Promise(function (resolve, reject) {
+      try {
+        canvas.toBlob(function (blob) {
+          if (blob) resolve(blob);
+          else reject(new Error('toBlob 返回空'));
+        }, 'image/png');
+      } catch (e) { reject(e); }
+    });
+  }
+
+  function buildBoardCanvas(buckets, imgMap) {
+    var PAD = 44, COLS = 4, CARD_GAP = 14, ROW_GAP = 14, LANE_GAP = 12;
+    var RAIL_W = 170, RAIL_GAP = 22, LANE_PAD = 16;
+    var HEADER_H = 152, FOOTER_H = 64;
+    var contentW = EXPORT_W - PAD * 2;
+    var cardsX = PAD + RAIL_W + RAIL_GAP;
+    var cardsW = EXPORT_W - PAD - cardsX;
+    var cardW = Math.floor((cardsW - CARD_GAP * (COLS - 1)) / COLS);
+    var coverH = Math.round(cardW * 9 / 16);
+    var cardH = coverH + 68;
+    var lanes = LANES.filter(function (lane) { return buckets[lane].length > 0; });
+
+    var mc = document.createElement('canvas').getContext('2d');
+    function railInfo(lane) {
+      var meta = LANE_META[lane];
+      mc.font = '12px ' + FONT_SERIF;
+      var tasteLines = wrapText(mc, meta.taste, RAIL_W - 16, 4);
+      return { meta: meta, tasteLines: tasteLines, h: 18 + 46 + 26 + 19 + tasteLines.length * 18 + 18 };
+    }
+    var layout = lanes.map(function (lane) {
+      var entries = buckets[lane];
+      var rows = Math.ceil(entries.length / COLS);
+      var gridH = rows * cardH + (rows - 1) * ROW_GAP;
+      var rail = railInfo(lane);
+      var innerH = Math.max(gridH, rail.h);
+      return { lane: lane, entries: entries, rail: rail, rows: rows, gridH: gridH, h: innerH + LANE_PAD * 2 };
+    });
+    var lanesH = layout.reduce(function (sum, l) { return sum + l.h; }, 0) + Math.max(0, layout.length - 1) * LANE_GAP;
+    var totalH = HEADER_H + lanesH + (layout.length ? 26 : 0) + FOOTER_H;
+
+    var canvas = document.createElement('canvas');
+    canvas.width = EXPORT_W * EXPORT_SCALE;
+    canvas.height = Math.round(totalH * EXPORT_SCALE);
+    var ctx = canvas.getContext('2d');
+    ctx.scale(EXPORT_SCALE, EXPORT_SCALE);
+    ctx.textBaseline = 'top';
+    ctx.textAlign = 'left';
+
+    // background
+    ctx.fillStyle = '#0a0c11';
+    ctx.fillRect(0, 0, EXPORT_W, totalH);
+    var bgGrad = ctx.createRadialGradient(EXPORT_W * 0.86, -80, 0, EXPORT_W * 0.86, -80, 760);
+    bgGrad.addColorStop(0, 'rgba(243,166,59,0.16)');
+    bgGrad.addColorStop(1, 'rgba(243,166,59,0)');
+    ctx.fillStyle = bgGrad;
+    ctx.fillRect(0, 0, EXPORT_W, 420);
+    var bgGrad2 = ctx.createRadialGradient(60, 120, 0, 60, 120, 680);
+    bgGrad2.addColorStop(0, 'rgba(104,88,255,0.10)');
+    bgGrad2.addColorStop(1, 'rgba(104,88,255,0)');
+    ctx.fillStyle = bgGrad2;
+    ctx.fillRect(0, 0, EXPORT_W, 520);
+
+    // header
+    var hy = 34;
+    ctx.font = '11px ' + FONT_MONO;
+    ctx.fillStyle = '#f3a63b';
+    ctx.fillText('A TIER LIST FOR STORY-DRIVEN GACHA · 2026', PAD, hy);
+    hy += 24;
+    ctx.font = '700 42px ' + FONT_SERIF;
+    ctx.fillStyle = '#f4efe4';
+    ctx.fillText('二游剧情梯度表', PAD - 2, hy);
+    var titleW = ctx.measureText('二游剧情梯度表').width;
+    hy += 62;
+    var d = new Date();
+    function pad2(n) { return (n < 10 ? '0' : '') + n; }
+    var stamp = d.getFullYear() + '-' + pad2(d.getMonth() + 1) + '-' + pad2(d.getDate()) + ' ' + pad2(d.getHours()) + ':' + pad2(d.getMinutes());
+    ctx.font = '12.5px ' + FONT_MONO;
+    ctx.fillStyle = 'rgba(162,158,148,1)';
+    ctx.fillText('已评 ' + ratedCount() + ' / ' + TOTAL + ' · 按综合分 S 自动归档 · 导出时间 ' + stamp, PAD, hy);
+
+    // right formula block
+    ctx.textAlign = 'right';
+    ctx.font = '11px ' + FONT_MONO;
+    ctx.fillStyle = '#f3a63b';
+    ctx.fillText('SCORING FORMULA', EXPORT_W - PAD, 34);
+    ctx.font = '12.5px ' + FONT_MONO;
+    ctx.fillStyle = 'rgba(233,223,204,0.92)';
+    ctx.fillText('Q = 大纲×K + 文笔/演出 + 巧思 + 人设 + 哲学', EXPORT_W - PAD, 58);
+    ctx.fillText('S = Q + B − P　（最高 26）', EXPORT_W - PAD, 80);
+    ctx.textAlign = 'left';
+
+    // divider
+    ctx.strokeStyle = 'rgba(244,239,228,0.09)';
+    ctx.lineWidth = 1;
+    ctx.beginPath(); ctx.moveTo(PAD, HEADER_H - 14); ctx.lineTo(EXPORT_W - PAD, HEADER_H - 14); ctx.stroke();
+
+    // lanes
+    var y = HEADER_H;
+    layout.forEach(function (L) {
+      var meta = L.rail.meta;
+      rrPath(ctx, PAD, y, contentW, L.h, 14);
+      ctx.fillStyle = 'rgba(255,255,255,0.018)';
+      ctx.fill();
+      ctx.strokeStyle = 'rgba(244,239,228,0.07)';
+      ctx.lineWidth = 1;
+      ctx.stroke();
+      // accent bar
+      ctx.save();
+      rrPath(ctx, PAD, y, 4, L.h, 2);
+      ctx.fillStyle = meta.color;
+      ctx.fill();
+      ctx.restore();
+
+      // rail text
+      var rx = PAD + 20;
+      var ry = y + LANE_PAD;
+      ctx.font = '700 ' + (L.lane.length > 4 ? 30 : 38) + 'px ' + FONT_SERIF;
+      ctx.fillStyle = meta.color;
+      ctx.fillText(L.lane, rx, ry);
+      ry += 46;
+      ctx.font = '700 16px ' + FONT_SERIF;
+      ctx.fillStyle = '#e6dfd0';
+      ctx.fillText(meta.name, rx, ry);
+      ry += 26;
+      ctx.font = '11px ' + FONT_MONO;
+      ctx.fillStyle = 'rgba(150,146,136,1)';
+      ctx.fillText(meta.range, rx, ry);
+      ry += 19;
+      ctx.font = '12px ' + FONT_SERIF;
+      ctx.fillStyle = 'rgba(244,239,228,0.62)';
+      L.rail.tasteLines.forEach(function (line) {
+        ctx.fillText('「' + line + '」', rx - 12, ry);
+        ry += 18;
+      });
+
+      // cards
+      L.entries.forEach(function (entry, idx) {
+        var col = idx % COLS, row = Math.floor(idx / COLS);
+        var cx = cardsX + col * (cardW + CARD_GAP);
+        var cy = y + LANE_PAD + row * (cardH + ROW_GAP);
+        drawExportCard(ctx, entry, L, cx, cy, cardW, coverH, cardH, imgMap[entry.item.id]);
+      });
+      y += L.h + LANE_GAP;
+    });
+
+    // footer
+    var fy = y + 8;
+    ctx.font = '11px ' + FONT_MONO;
+    ctx.fillStyle = 'rgba(122,118,110,1)';
+    ctx.fillText('数据来源：二游剧情梯度表.md · 封面来自公开网络检索（仅作个人补番索引） · S = Q + B − P', PAD, fy);
+    ctx.textAlign = 'right';
+    ctx.fillText('二游剧情梯度表 · Tier List 2026', EXPORT_W - PAD, fy);
+    ctx.textAlign = 'left';
+    return canvas;
+  }
+
+  function drawExportCard(ctx, entry, L, x, y, w, coverH, h, img) {
+    var item = entry.item;
+    var crit = entry.state.pFlags && entry.state.pFlags.indexOf('harm') >= 0;
+    var meta = LANE_META[entry.lane] || LANE_META['T0'];
+
+    // card background
+    rrPath(ctx, x, y, w, h, 12);
+    ctx.fillStyle = '#12141b';
+    ctx.fill();
+
+    // cover
+    ctx.save();
+    topRoundedPath(ctx, x, y, w, coverH, 12);
+    ctx.clip();
+    if (img) {
+      var ir = img.width / img.height, tr = w / coverH;
+      var sw, sh, sx, sy;
+      if (ir > tr) { sh = img.height; sw = sh * tr; sx = (img.width - sw) / 2; sy = 0; }
+      else { sw = img.width; sh = sw / tr; sx = 0; sy = (img.height - sh) * 0.42; }
+      ctx.drawImage(img, sx, sy, sw, sh, x, y, w, coverH);
+      ctx.fillStyle = 'rgba(8,9,12,0.16)';
+      ctx.fillRect(x, y, w, coverH);
+    } else {
+      var hue = hueOf(item.game);
+      var g = ctx.createLinearGradient(x, y, x + w, y + coverH);
+      g.addColorStop(0, 'hsl(' + hue + ', 38%, 22%)');
+      g.addColorStop(1, 'hsl(' + ((hue + 48) % 360) + ', 44%, 9%)');
+      ctx.fillStyle = g;
+      ctx.fillRect(x, y, w, coverH);
+      ctx.fillStyle = 'rgba(255,255,255,0.42)';
+      ctx.font = '600 22px ' + FONT_SERIF;
+      ctx.textAlign = 'center';
+      ctx.textBaseline = 'middle';
+      ctx.fillText(fitText(ctx, item.game, w - 24), x + w / 2, y + coverH / 2);
+      ctx.textAlign = 'left';
+      ctx.textBaseline = 'top';
+    }
+    var cg = ctx.createLinearGradient(0, y + coverH * 0.42, 0, y + coverH);
+    cg.addColorStop(0, 'rgba(8,9,12,0)');
+    cg.addColorStop(1, 'rgba(8,9,12,0.72)');
+    ctx.fillStyle = cg;
+    ctx.fillRect(x, y + coverH * 0.42, w, coverH * 0.58);
+    ctx.restore();
+
+    // border
+    rrPath(ctx, x + 0.5, y + 0.5, w - 1, h - 1, 12);
+    if (crit) { ctx.strokeStyle = '#7ee787'; ctx.lineWidth = 2; }
+    else { ctx.strokeStyle = 'rgba(244,239,228,0.10)'; ctx.lineWidth = 1; }
+    ctx.stroke();
+
+    // game tag
+    ctx.font = '600 11px ' + FONT_SANS;
+    var gname = fitText(ctx, item.game, w - 34);
+    var gtw = ctx.measureText(gname).width;
+    var gW = gtw + 14, gH = 20;
+    rrPath(ctx, x + 8, y + 8, gW, gH, 6);
+    ctx.fillStyle = 'rgba(8,9,12,0.68)';
+    ctx.fill();
+    ctx.strokeStyle = 'rgba(255,255,255,0.16)';
+    ctx.lineWidth = 1;
+    ctx.stroke();
+    ctx.fillStyle = '#f0eadc';
+    ctx.textBaseline = 'middle';
+    ctx.fillText(gname, x + 15, y + 8 + gH / 2 + 0.5);
+
+    // score chip
+    var scoreText = 'S ' + fmt(entry.score);
+    ctx.font = '700 12px ' + FONT_MONO;
+    var stW = ctx.measureText(scoreText).width + 14, stH = 21;
+    rrPath(ctx, x + w - 8 - stW, y + coverH - 8 - stH, stW, stH, 6);
+    ctx.fillStyle = 'rgba(8,9,12,0.78)';
+    ctx.fill();
+    ctx.strokeStyle = 'rgba(255,255,255,0.14)';
+    ctx.lineWidth = 1;
+    ctx.stroke();
+    ctx.fillStyle = meta.color;
+    ctx.textAlign = 'center';
+    ctx.fillText(scoreText, x + w - 8 - stW / 2, y + coverH - 8 - stH / 2 + 0.5);
+    ctx.textAlign = 'left';
+    ctx.textBaseline = 'top';
+
+    // title
+    ctx.font = '600 13px ' + FONT_SANS;
+    ctx.fillStyle = '#ece6d9';
+    var titleMaxW = w - 20 - (crit ? 66 : 0);
+    var lines = wrapText(ctx, item.chapter, titleMaxW, 2);
+    for (var i = 0; i < lines.length; i++) {
+      ctx.fillText(lines[i], x + 10, y + coverH + 10 + i * 19);
+    }
+
+    // critical badge
+    if (crit) {
+      ctx.font = '700 10px ' + FONT_SANS;
+      var ct = '价值观问题';
+      var ctw = ctx.measureText(ct).width + 10, cth = 18;
+      rrPath(ctx, x + w - 7 - ctw, y + h - 7 - cth, ctw, cth, 4);
+      ctx.fillStyle = 'rgba(24,60,35,0.9)';
+      ctx.fill();
+      ctx.strokeStyle = '#7ee787';
+      ctx.lineWidth = 1;
+      ctx.stroke();
+      ctx.fillStyle = '#b9ffc4';
+      ctx.textAlign = 'center';
+      ctx.textBaseline = 'middle';
+      ctx.fillText(ct, x + w - 7 - ctw / 2, y + h - 7 - cth / 2 + 0.5);
+      ctx.textAlign = 'left';
+      ctx.textBaseline = 'top';
+    }
+  }
+
+  function exportLongImage() {
+    if (exporting) return;
+    if (ratedCount() === 0) return;
+    var btn = document.getElementById('exportImageBtn');
+    var oldLabel = btn ? btn.textContent : '';
+    exporting = true;
+    if (btn) { btn.disabled = true; btn.textContent = '导出中…'; }
+    var buckets = bucketRated();
+    var entries = [];
+    LANES.forEach(function (lane) {
+      buckets[lane].forEach(function (e) { e.lane = lane; entries.push(e); });
+    });
+    var loads = entries.map(function (e) {
+      return e.item.image ? loadImage(e.item.image) : Promise.resolve(null);
+    });
+    Promise.all(loads).then(function (imgs) {
+      var imgMap = {};
+      entries.forEach(function (e, i) { imgMap[e.item.id] = imgs[i]; });
+      var canvas = buildBoardCanvas(buckets, imgMap);
+      return canvasToBlob(canvas).then(function (blob) {
+        var d = new Date();
+        function pad2(n) { return (n < 10 ? '0' : '') + n; }
+        var name = '二游剧情梯度表-' + d.getFullYear() + pad2(d.getMonth() + 1) + pad2(d.getDate()) + '-' + pad2(d.getHours()) + pad2(d.getMinutes()) + '.png';
+        var url = URL.createObjectURL(blob);
+        var a = document.createElement('a');
+        a.href = url;
+        a.download = name;
+        document.body.appendChild(a);
+        a.click();
+        a.remove();
+        window.setTimeout(function () { URL.revokeObjectURL(url); }, 5000);
+      });
+    }).catch(function (err) {
+      console.error(err);
+      window.alert('导出失败：' + (err && err.message ? err.message : err) + '\n请通过 http(s) 打开页面后再导出（file:// 下浏览器会阻止把本地图片写入画布）。');
+    }).then(function () {
+      exporting = false;
+      if (btn) { btn.textContent = oldLabel || '导出长图'; }
+      updateStats();
+      if (btn) btn.disabled = ratedCount() === 0;
+    });
+  }
+
+  /* ══════════ actions ══════════ */
+  function resetAll() {
+    var n = ratedCount();
+    if (n > 0 && !window.confirm('确定清空本机保存的 ' + n + ' 条评分吗？此操作不可撤销。')) return;
+    ratings = {};
+    saveRatings();
+    renderBoard();
+    updateStats();
+    if (libState.open) renderLibraryList();
+    closeModal();
+  }
+
+  function removeCurrent() {
+    if (!currentItem || !currentState) return;
+    var id = currentItem.id;
+    delete ratings[id];
+    saveRatings();
+    currentState = defaultRating(currentItem);
+    loadControls();
+    renderBoard();
+    updateStats();
+    if (libState.open) renderLibraryList(true);
+    closeModal();
+  }
+
+  function handleInput(input) {
+    if (!currentState || !currentItem) return;
+    var key = input.dataset.key;
+    activeKey = key;
+    var num = Number(input.value);
+    if (key === 'k') currentState.k = num;
+    else if (key === 'b') currentState.b = num;
+    else currentState[key] = num;
+    currentState.rated = true;
+    persistState();
+    syncControls();
+  }
+
+  function togglePenalty(key) {
+    if (!currentState || !currentItem) return;
+    activeKey = 'p';
+    var idx = currentState.pFlags.indexOf(key);
+    if (idx >= 0) currentState.pFlags.splice(idx, 1);
+    else currentState.pFlags.push(key);
+    currentState.rated = true;
+    persistState();
+    syncControls();
+  }
+
+  function handleTrack(track) {
+    if (!currentState) return;
+    activeKey = 'writing';
+    currentState.track = track;
+    if (currentState.rated) persistState();
+    syncControls();
+  }
+
+  /* ══════════ events ══════════ */
+  board.addEventListener('click', function (e) {
+    var card = e.target.closest('.card');
+    if (card) openModal(card.dataset.cardId);
+  });
+  board.addEventListener('keydown', function (e) {
+    if (e.key !== 'Enter' && e.key !== ' ') return;
+    var card = e.target.closest('.card');
+    if (!card) return;
+    e.preventDefault();
+    openModal(card.dataset.cardId);
+  });
+
+  controlsEl.addEventListener('pointerdown', function (e) {
+    var tile = e.target.closest('.tile');
+    if (tile && currentState) { activeKey = tile.dataset.key; syncDock(); }
+  });
+  controlsEl.addEventListener('focusin', function (e) {
+    var tile = e.target.closest('.tile');
+    if (tile && currentState) { activeKey = tile.dataset.key; syncDock(); }
+  });
+  controlsEl.addEventListener('input', function (e) {
+    if (e.target && e.target.type === 'range') handleInput(e.target);
+  });
+  controlsEl.addEventListener('click', function (e) {
+    var trackBtn = e.target.closest('[data-track]');
+    if (trackBtn) { handleTrack(trackBtn.dataset.track); return; }
+    var penBtn = e.target.closest('[data-pen]');
+    if (penBtn) togglePenalty(penBtn.dataset.pen);
+  });
+
+  library.addEventListener('click', function (e) {
+    if (e.target.closest('[data-lib-close]')) { closeLibrary(); return; }
+    var row = e.target.closest('[data-lib-id]');
+    if (row) openModal(row.dataset.libId);
+  });
+  document.getElementById('libraryClose').addEventListener('click', closeLibrary);
+  document.getElementById('openLibraryBtn').addEventListener('click', openLibrary);
+  libSearch.addEventListener('input', function () {
+    libState.query = libSearch.value;
+    renderLibraryList();
+  });
+  document.getElementById('libTabs').addEventListener('click', function (e) {
+    var btn = e.target.closest('[data-tab]');
+    if (!btn) return;
+    libState.tab = btn.dataset.tab;
+    updateStats();
+    renderLibraryList();
+  });
+
+  modal.addEventListener('click', function (e) {
+    if (e.target.closest('[data-close]')) closeModal();
+  });
+  document.getElementById('modalClose').addEventListener('click', closeModal);
+  document.getElementById('btnDone').addEventListener('click', closeModal);
+  btnRemove.addEventListener('click', removeCurrent);
+  document.getElementById('resetAllBtn').addEventListener('click', resetAll);
+  document.getElementById('lockBtn').addEventListener('click', lockPage);
+  document.getElementById('exportImageBtn').addEventListener('click', exportLongImage);
+  document.addEventListener('keydown', function (e) {
+    if (e.key !== 'Escape') return;
+    if (!modal.hidden) { closeModal(); return; }
+    if (!library.hidden) closeLibrary();
+  });
+
+  /* ══════════ init ══════════ */
+  buildControls();
+  applyPageLock();
+  renderLibraryList();
+})();
+</script>
+</body>
+</html>
