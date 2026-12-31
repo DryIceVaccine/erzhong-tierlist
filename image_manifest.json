@@ -1,7 +1,7 @@
 {
  "generatedAt": "2026-12-31",
  "policy": "wiki_cg > wiki_file > strict_chapter_search > game_visual",
- "count": 458,
+ "count": 518,
  "items": [
   {
    "id": "c_1a33267b3b",
@@ -1590,6 +1590,519 @@
    "url": "https://i0.hdslb.com/bfs/archive/2a4486c44f41bb1c82469a6759de6a62f8bc0312.jpg"
   },
   {
+   "id": "c_ec5c5aae99",
+   "game": "明日方舟",
+   "chapter": "活动「骑兵与猎人」",
+   "status": "chapter_search",
+   "title": "[明日方舟日服]骑兵与猎人活动pv",
+   "source": "chapter_search",
+   "url": "http://p8.qhimg.com/t01c051a45576f78f64.jpg?size=980x612"
+  },
+  {
+   "id": "c_998c512832",
+   "game": "明日方舟",
+   "chapter": "活动「火蓝之心」",
+   "status": "chapter_search",
+   "title": "【明日方舟】PV分析丨火蓝之心活动全分析",
+   "source": "chapter_search",
+   "url": "http://i0.hdslb.com/bfs/article/7394c0b69712ee7c138fe348a5b83de407aba70b.jpg"
+  },
+  {
+   "id": "c_e8a99df304",
+   "game": "明日方舟",
+   "chapter": "活动「喧闹法则」",
+   "status": "chapter_search",
+   "title": "明日方舟喧闹法则剧情CG原画插画4K壁纸像素放大调色",
+   "source": "chapter_search",
+   "url": "https://i0.hdslb.com/bfs/article/8c3d39c6204f7d200107e499dd966c3af6b0e2b9.jpg"
+  },
+  {
+   "id": "c_11ea6287f3",
+   "game": "明日方舟",
+   "chapter": "活动「沃伦姆德的薄暮」",
+   "status": "chapter_search",
+   "title": "【画质提升 CG优化第一期】 明日方舟 版本-沃伦姆德的薄暮",
+   "source": "chapter_search",
+   "url": "https://i0.hdslb.com/bfs/article/9a9ee1971c1c03330909f710f38469c7528867e2.jpg"
+  },
+  {
+   "id": "c_e78132cdd7",
+   "game": "明日方舟",
+   "chapter": "活动「密林悍将归来」",
+   "status": "chapter_search",
+   "title": "【明日方舟】 密林悍将归来CG图 PV图等 高清化",
+   "source": "chapter_search",
+   "url": "https://i0.hdslb.com/bfs/article/c4c54a07dd1b0b879cbd8a34b9d6a9a0372c2bae.png"
+  },
+  {
+   "id": "c_85f4b65076",
+   "game": "明日方舟",
+   "chapter": "活动「玛莉娅·临光」",
+   "status": "chapter_search",
+   "title": "《明日方舟》SideStory「玛莉娅·临光」活动宣传PV",
+   "source": "chapter_search",
+   "url": "http://p0.qhimg.com/t0190466c1205bf0962.jpg?size=960x600"
+  },
+  {
+   "id": "c_25ff370662",
+   "game": "明日方舟",
+   "chapter": "活动「孤岛风云」",
+   "status": "chapter_search",
+   "title": "明日方舟孤岛风云剧情CG原画插画4K壁纸像素放大调色",
+   "source": "chapter_search",
+   "url": "https://i0.hdslb.com/bfs/article/a8465217a32a2b43c81cf073cf4afd003d8cd91c.jpg"
+  },
+  {
+   "id": "c_2befa78473",
+   "game": "明日方舟",
+   "chapter": "活动「画中人」",
+   "status": "chapter_search",
+   "title": "明日方舟新活动画中人宣传PV介绍",
+   "source": "chapter_search",
+   "url": "https://img.duotegame.com/article/contents/2021/01/28/2021012811301054.png"
+  },
+  {
+   "id": "c_094a2ea514",
+   "game": "明日方舟",
+   "chapter": "活动「源石尘行动」",
+   "status": "chapter_search",
+   "title": "《明日方舟》x《彩虹六号 围攻》“源石尘行动”正式宣传视频发表",
+   "source": "chapter_search",
+   "url": "https://inews.gtimg.com/newsapp_bt/0/13229727069/1000"
+  },
+  {
+   "id": "c_a63ad84ee0",
+   "game": "明日方舟",
+   "chapter": "活动「遗尘漫步」",
+   "status": "chapter_search",
+   "title": "明日方舟4月皮肤+遗尘漫步剧情+皮肤4K壁纸CG图片像素放大",
+   "source": "chapter_search",
+   "url": "https://i0.hdslb.com/bfs/article/02790c38cf582afb9cf174ca57d44dae1eda6009.jpg"
+  },
+  {
+   "id": "c_125a29d20d",
+   "game": "明日方舟",
+   "chapter": "活动「多索雷斯假日」",
+   "status": "chapter_search",
+   "title": "明日方舟多索雷斯假日泳装活动PV:这水陈的颜值 完爆游戏立绘",
+   "source": "chapter_search",
+   "url": "https://video.kts.g.mi.com/ktv_1132878868_akY1QzN6QzZGRWJid0ErTjNxcUk3UT09_1641736185910.jpg"
+  },
+  {
+   "id": "c_060f5fddff",
+   "game": "明日方舟",
+   "chapter": "活动「风雪过境」",
+   "status": "chapter_search",
+   "title": "【明日方舟】英日韩第35期活动「风雪过境」活动PV附四合一同屏版+动画PV",
+   "source": "chapter_search",
+   "url": "http://p0.qhimg.com/t01af35acf720241e0a.jpg?size=1920x1080"
+  },
+  {
+   "id": "c_33973ba87c",
+   "game": "明日方舟",
+   "chapter": "活动「尘影余音」",
+   "status": "chapter_search",
+   "title": "《明日方舟》SideStory「尘影余音」活动宣传PV",
+   "source": "chapter_search",
+   "url": "https://i1.hdslb.com/bfs/archive/241719cdddfb747e13dd1100e84b5d62389d97a1.png@480w_270h_1c"
+  },
+  {
+   "id": "c_1459e1a248",
+   "game": "明日方舟",
+   "chapter": "活动「绿野幻梦」",
+   "status": "chapter_search",
+   "title": "《明日方舟》SideStory「绿野幻梦」活动宣传PV",
+   "source": "chapter_search",
+   "url": "https://i2.hdslb.com/bfs/archive/bdf8bc63adc76c2cd70bb63479dd1d4e1d99da23.png@480w_270h_1c"
+  },
+  {
+   "id": "c_60188b457d",
+   "game": "明日方舟",
+   "chapter": "活动「理想城：长夏狂欢季」",
+   "status": "chapter_search",
+   "title": "《明日方舟》SideStory「理想城:长夏狂欢季」活动先导PV",
+   "source": "chapter_search",
+   "url": "https://i2.hdslb.com/bfs/archive/d6141037c1797891fd31181ed9ebba160ec8d28e.png@480w_270h_1c"
+  },
+  {
+   "id": "c_df9f004ef3",
+   "game": "明日方舟",
+   "chapter": "活动「落叶逐火」",
+   "status": "chapter_search",
+   "title": "明日方舟联动活动【落叶逐火】限定剧情 · 尾声",
+   "source": "chapter_search",
+   "url": "https://i1.hdslb.com/bfs/archive/99914891e7422aedbdf79ab4f212346c4e509a8f.jpg"
+  },
+  {
+   "id": "c_d3a30efba6",
+   "game": "明日方舟",
+   "chapter": "活动「空想花庭」",
+   "status": "chapter_search",
+   "title": "明日方舟空想花庭活动宣传pv地址 明日方舟空想花庭活动宣传pv哪里看",
+   "source": "chapter_search",
+   "url": "https://images.downcodes.com/uploads/20230602/img_6479a17b99d5730.jpeg"
+  },
+  {
+   "id": "c_b77e3a9661",
+   "game": "明日方舟",
+   "chapter": "活动「崔林特尔梅之金」",
+   "status": "chapter_search",
+   "title": "这次的剧情CG图也太惊艳了吧!!![明日方舟崔林特尔梅之金剧情高清cg无水印]",
+   "source": "chapter_search",
+   "url": "http://p0.qhimg.com/t0160cac52d56f1e431.jpg?size=1728x1080"
+  },
+  {
+   "id": "c_bfebce02c7",
+   "game": "明日方舟",
+   "chapter": "活动「银心湖列车」",
+   "status": "chapter_search",
+   "title": "快来领取你的新年头像吧~#明日方舟银心湖列车 #明日方舟 #",
+   "source": "chapter_search",
+   "url": "https://i0.hdslb.com/bfs/archive/485f3e1b2ff0ba83a24eb61f92d3f401de2b11c5.jpg"
+  },
+  {
+   "id": "c_3d2ea32e30",
+   "game": "明日方舟",
+   "chapter": "活动「水晶箭行动」",
+   "status": "chapter_search",
+   "title": "音律联觉主视觉图.#明日方舟水晶箭行动 #明日方舟 #游戏内",
+   "source": "chapter_search",
+   "url": "https://img1.baidu.com/it/u=3403514535,3758653287&fm=253&app=138&f=JPEG?w=1422&h=800"
+  },
+  {
+   "id": "c_3bfaf1245d",
+   "game": "明日方舟",
+   "chapter": "活动「生路」",
+   "status": "game_visual",
+   "title": "【明日方舟/动态壁纸】雪下的恍惚,佣兵的过去~w新时装",
+   "source": "game_visual",
+   "url": "https://i0.hdslb.com/bfs/archive/435266dfde648dc49ae70f0763749778ea83f716.jpg"
+  },
+  {
+   "id": "c_b7864e6ffd",
+   "game": "明日方舟",
+   "chapter": "活动「太阳甩在身后」",
+   "status": "chapter_search",
+   "title": "【明日方舟/太阳甩在身后】as",
+   "source": "chapter_search",
+   "url": "https://i1.hdslb.com/bfs/archive/05eba58e6ab7895908733553e2d3cd447982f61e.jpg"
+  },
+  {
+   "id": "c_d1b078f901",
+   "game": "明日方舟",
+   "chapter": "活动「泰拉饭」",
+   "status": "chapter_search",
+   "title": "【狼谷录播】明日方舟《泰拉饭》【20240902】",
+   "source": "chapter_search",
+   "url": "https://i2.hdslb.com/bfs/archive/f26c15a1ef61cc181b81584ed937a4f185692dc0.jpg"
+  },
+  {
+   "id": "c_b4841539b5",
+   "game": "明日方舟",
+   "chapter": "活动「揭幕者们」",
+   "status": "chapter_search",
+   "title": "【明日方舟】「揭幕者们」pv-st-1 pv-tr-1 pv-1 pv-2 pv-3 剧情 关卡",
+   "source": "chapter_search",
+   "url": "https://i2.hdslb.com/bfs/archive/3bfee4fdb86200d52ef36965ee97b2fd69794743.jpg"
+  },
+  {
+   "id": "c_cf2e3280e3",
+   "game": "明日方舟",
+   "chapter": "活动「出苍白海」",
+   "status": "game_visual",
+   "title": "《明日方舟》SideStory「将进酒」活动宣传PV",
+   "source": "game_visual",
+   "url": "https://pic3.zhimg.com/v2-29fe7701d04af53ddf6cad41590d5ed8_1440w.jpg?source=172ae18b"
+  },
+  {
+   "id": "c_09a00772fd",
+   "game": "明日方舟",
+   "chapter": "活动「挽歌燃烧殆尽」",
+   "status": "chapter_search",
+   "title": "《明日方舟》sidestory「挽歌燃烧殆尽」活动宣传pv",
+   "source": "chapter_search",
+   "url": "https://picx.zhimg.com/v2-ca485b306c1d34ed6527664829f9e737_r.jpg?source=12a79843"
+  },
+  {
+   "id": "c_82af41a216",
+   "game": "明日方舟",
+   "chapter": "活动「红丝绒」",
+   "status": "chapter_search",
+   "title": "明日方舟SideStory红丝绒宣传PV发布",
+   "source": "chapter_search",
+   "url": "https://image.qieyou.com/editor/68396f740bb31.jpg"
+  },
+  {
+   "id": "c_89e73bfebc",
+   "game": "明日方舟",
+   "chapter": "活动「墟」",
+   "status": "game_visual",
+   "title": "【wallpaper engine】壁纸推荐 明日方舟",
+   "source": "game_visual",
+   "url": "https://i2.hdslb.com/bfs/archive/443c154321ee6e8d52f4ccdd9583bf3b82fdab7c.jpg"
+  },
+  {
+   "id": "c_73f017ddbf",
+   "game": "明日方舟",
+   "chapter": "活动「无忧梦呓」",
+   "status": "chapter_search",
+   "title": "组一辈子乐队! 《明日方舟》发布《Ave Mujica》联动PV\"无忧梦呓\"",
+   "source": "chapter_search",
+   "url": "https://img.3dmgame.com/uploads/images/news/20250828/1756352551_634263.png"
+  },
+  {
+   "id": "c_5e8190c9ce",
+   "game": "明日方舟",
+   "chapter": "活动「未许之地」",
+   "status": "chapter_search",
+   "title": "明日方舟 SS未许之地活动宣传pv来了,玩家:常驻卫戍协议!",
+   "source": "chapter_search",
+   "url": "https://inews.gtimg.com/news_bt/OxxpYrHcCvYbDfKJQqJBl_RoLNt8yYEvLVJn3gcE12mGUAA/641"
+  },
+  {
+   "id": "c_5d4f92b152",
+   "game": "明日方舟",
+   "chapter": "活动「雅赛努斯复仇记」",
+   "status": "chapter_search",
+   "title": "明日方舟雅赛努斯复仇记",
+   "source": "chapter_search",
+   "url": "https://media.9game.cn/gamebase/ieu-gdc-pre-process/images/20260115/7/7/544c230ef1a5d1f9994c67f15a8b05b8.jpg"
+  },
+  {
+   "id": "c_32c9565b60",
+   "game": "明日方舟",
+   "chapter": "活动「辞岁行」",
+   "status": "chapter_search",
+   "title": "《明日方舟》sidestory「辞岁行」活动宣传pv",
+   "source": "chapter_search",
+   "url": "https://i1.hdslb.com/bfs/archive/69a6c40bf0b51403a8081511265b13002aad3de0.jpg"
+  },
+  {
+   "id": "c_5dfc8c41bc",
+   "game": "明日方舟",
+   "chapter": "活动「人们，我们」",
+   "status": "game_visual",
+   "title": "《明日方舟》SideStory「将进酒」活动宣传PV",
+   "source": "game_visual",
+   "url": "https://pic3.zhimg.com/v2-29fe7701d04af53ddf6cad41590d5ed8_1440w.jpg?source=172ae18b"
+  },
+  {
+   "id": "c_0dc5197fe8",
+   "game": "明日方舟",
+   "chapter": "活动「昨日海」",
+   "status": "game_visual",
+   "title": "明日方舟壁纸特辑·第1弹",
+   "source": "game_visual",
+   "url": "http://i0.hdslb.com/bfs/article/b8f589b5754f0bc1695308caaeef9e59d5231102.jpg"
+  },
+  {
+   "id": "c_1a9fa23384",
+   "game": "明日方舟",
+   "chapter": "活动「月行水上」",
+   "status": "chapter_search",
+   "title": "明日方舟×女神异闻录 3 联动 PV 设计截图|明日方舟|月行水上|女神异闻录3|pv设计_新浪新闻",
+   "source": "chapter_search",
+   "url": "http://wx3.sinaimg.cn/middle/b9128e35ly1igm3587kyhj21hc0u0qhq.jpg"
+  },
+  {
+   "id": "c_24ec83fe4e",
+   "game": "明日方舟",
+   "chapter": "活动「泡影苍霆」",
+   "status": "chapter_search",
+   "title": "明日方舟X怪物猎人联动活动泡影苍霆预告",
+   "source": "chapter_search",
+   "url": "https://img2-tc.tapimg.com/moment/etag/FkM1dHttAtpUMdaaBgFJst6G285M_20260525114235.jpg/_tap_ugc.jpg"
+  },
+  {
+   "id": "c_0f07e354c2",
+   "game": "明日方舟",
+   "chapter": "活动「时间啊，向前！」",
+   "status": "chapter_search",
+   "title": "明日方舟时间啊向前活动材料",
+   "source": "chapter_search",
+   "url": "http://dl.kulemi.com/article/photo/202611102059469281919542818.png"
+  },
+  {
+   "id": "c_e8f99f2c3a",
+   "game": "明日方舟",
+   "chapter": "活动「星星不愿入睡」",
+   "status": "game_visual",
+   "title": "【画质提升 2.0】 明日方舟PV宣传图/封面 - 炎狱炎熔/克洛丝/年/夕 (水墨风)",
+   "source": "game_visual",
+   "url": "http://i0.hdslb.com/bfs/article/94b63a7ab5e799961b025dd049a56bf9e8586141.jpg"
+  },
+  {
+   "id": "c_578c3dd68a",
+   "game": "明日方舟",
+   "chapter": "活动「再造霸迩萨」",
+   "status": "game_visual",
+   "title": "【明日方舟】 密林悍将归来CG图 PV图等 高清化",
+   "source": "game_visual",
+   "url": "https://i0.hdslb.com/bfs/article/d943e03463de6dc181e5fa79b7045f9497596a32.png"
+  },
+  {
+   "id": "c_edacf7299e",
+   "game": "明日方舟",
+   "chapter": "故事集「战地秘闻」",
+   "status": "chapter_search",
+   "title": "【国风日服】你从未见过的船新PV 明日方舟战地秘闻-当悠星的动画遇见国服的PPT会发生什么",
+   "source": "chapter_search",
+   "url": "http://p0.qhimg.com/t11edbaaa6f196deda72a65bc47.jpg"
+  },
+  {
+   "id": "c_c6bbf912ec",
+   "game": "明日方舟",
+   "chapter": "故事集「洪炉示岁」",
+   "status": "chapter_search",
+   "title": "【日服】明日方舟「洪炉示岁」动画PV (45s版)【MCE汉化组】",
+   "source": "chapter_search",
+   "url": "https://i0.hdslb.com/bfs/archive/7db47cb78d8b619a71e28d5afc9beacbbf30cc6a.png@480w_270h_1c"
+  },
+  {
+   "id": "c_b266749b84",
+   "game": "明日方舟",
+   "chapter": "故事集「午间逸话」",
+   "status": "chapter_search",
+   "title": "明日方舟午间逸话PV放出,活动时间确定,新干员又是一个六星术士",
+   "source": "chapter_search",
+   "url": "https://pics3.baidu.com/feed/9358d109b3de9c82f8207eabe3b8bd0c19d84308.jpeg?token=cd8e8ba1e6e758a38c7f42bd8d1af2bf&s=168CF304D46B0505360838590300C0D0"
+  },
+  {
+   "id": "c_3587a60431",
+   "game": "明日方舟",
+   "chapter": "故事集「乌萨斯的孩子们」",
+   "status": "chapter_search",
+   "title": "《明日方舟》全新故事「乌萨斯的孩子们」活动宣传PV",
+   "source": "chapter_search",
+   "url": "https://i2.hdslb.com/bfs/archive/675f7505f3d1fe04248c5dd309e81afc01f55e7b.jpg@480w_270h_1c"
+  },
+  {
+   "id": "c_3ce9ecdf23",
+   "game": "明日方舟",
+   "chapter": "故事集「踏寻往昔之风」",
+   "status": "chapter_search",
+   "title": "如何评价明日方舟新故事集[踏寻往昔之风]?",
+   "source": "chapter_search",
+   "url": "https://picx.zhimg.com/v2-f9f54130f974760840841c0fb68e32bd_r.jpg?source=1def8aca"
+  },
+  {
+   "id": "c_d1b83a6492",
+   "game": "明日方舟",
+   "chapter": "故事集「此地之外」",
+   "status": "chapter_search",
+   "title": "《明日方舟》全新故事「此地之外」活动宣传PV",
+   "source": "chapter_search",
+   "url": "https://i0.hdslb.com/bfs/archive/3ebb2dd8e4e6adfa3f2a02295e9260c421222294.jpg@480w_270h_1c"
+  },
+  {
+   "id": "c_906f97f81c",
+   "game": "明日方舟",
+   "chapter": "故事集「灯火序曲」",
+   "status": "chapter_search",
+   "title": "明日方舟 故事集灯火序曲PV来了,卡涅利安长的和蜜蜡太像了!",
+   "source": "chapter_search",
+   "url": "https://inews.gtimg.com/newsapp_bt/0/13574854563/1000"
+  },
+  {
+   "id": "c_b7fc904c43",
+   "game": "明日方舟",
+   "chapter": "故事集「如我所见」",
+   "status": "chapter_search",
+   "title": "明日方舟 如我所见先导PV里出现好多老面孔,玩家:期待ACE的剧情",
+   "source": "chapter_search",
+   "url": "https://inews.gtimg.com/newsapp_bt/0/13737308417/1000"
+  },
+  {
+   "id": "c_520eac4d19",
+   "game": "明日方舟",
+   "chapter": "故事集「红松林」",
+   "status": "chapter_search",
+   "title": "明日方舟红松林故事集宣传pv 明日方舟红松林故事集宣传视频",
+   "source": "chapter_search",
+   "url": "https://img4.runjiapp.com/duoteimg/dtnew_newsup_img/202110/20211011131508_24268.png"
+  },
+  {
+   "id": "c_005ba24dfc",
+   "game": "明日方舟",
+   "chapter": "故事集「阴云火花」",
+   "status": "chapter_search",
+   "title": "《明日方舟》「阴云火花」PV 红刀哥语录",
+   "source": "chapter_search",
+   "url": "https://i0.hdslb.com/bfs/article/a0b8a80c303a33678aee07e88aec99320148e94c.jpg"
+  },
+  {
+   "id": "c_76402ac319",
+   "game": "明日方舟",
+   "chapter": "故事集「未尽篇章」",
+   "status": "chapter_search",
+   "title": "明日方舟:3分钟玩转故事集未尽篇章活动 平躺一周也能轻松毕业",
+   "source": "chapter_search",
+   "url": "https://img.18183.com/uploads/allimg/220722/471-220H2095003.png@!18183"
+  },
+  {
+   "id": "c_932ffcf816",
+   "game": "明日方舟",
+   "chapter": "故事集「日暮寻路」",
+   "status": "chapter_search",
+   "title": "【明日方舟】故事集「日暮寻路」立绘/服饰/CG/场景图记忆修复",
+   "source": "chapter_search",
+   "url": "https://i0.hdslb.com/bfs/article/3c4a9029be515cc087105bb1dcfd2ce1431aaf59.png"
+  },
+  {
+   "id": "c_c21db07e9d",
+   "game": "明日方舟",
+   "chapter": "故事集「好久不见」",
+   "status": "chapter_search",
+   "title": "《明日方舟》联动《罗小黑战记》《好久不见》宣传pv公告-",
+   "source": "chapter_search",
+   "url": "https://i1.hdslb.com/bfs/archive/0845a5b87cc1c17fb7a497680e84052d13ab8efc.jpg"
+  },
+  {
+   "id": "c_f0dec7dfb8",
+   "game": "明日方舟",
+   "chapter": "故事集「眠于树影之中」",
+   "status": "chapter_search",
+   "title": "【画质提升】明日方舟 眠于树影之中CG 全收录 4K画质提升",
+   "source": "chapter_search",
+   "url": "https://i0.hdslb.com/bfs/article/4f764166b358f9ce7699a0cc6db06eff6029822d.png"
+  },
+  {
+   "id": "c_dea347a618",
+   "game": "明日方舟",
+   "chapter": "故事集「去咧嘴谷」",
+   "status": "game_visual",
+   "title": "【画质提升 2.0】 明日方舟PV宣传图/封面 - 炎狱炎熔/克洛丝/年/夕 (水墨风)",
+   "source": "game_visual",
+   "url": "http://i0.hdslb.com/bfs/article/94b63a7ab5e799961b025dd049a56bf9e8586141.jpg"
+  },
+  {
+   "id": "c_8b554a248f",
+   "game": "明日方舟",
+   "chapter": "故事集「熔炉“还魂”记」",
+   "status": "game_visual",
+   "title": "【明日方舟】 密林悍将归来CG图 PV图等 高清化",
+   "source": "game_visual",
+   "url": "https://i0.hdslb.com/bfs/article/d943e03463de6dc181e5fa79b7045f9497596a32.png"
+  },
+  {
+   "id": "c_13476a9a9f",
+   "game": "明日方舟",
+   "chapter": "故事集「我们明日见」",
+   "status": "chapter_search",
+   "title": "《明日方舟》故事集新章:预约\"我们明日见\",揭秘更新盛宴!",
+   "source": "chapter_search",
+   "url": "http://pic.jcku.com/images/73/1d/90bd439c11268a32c90ccd9fe2713f8bc8ec1d73.jpg"
+  },
+  {
+   "id": "c_ed2c3bcf1a",
+   "game": "明日方舟",
+   "chapter": "故事集「镜中集」",
+   "status": "chapter_search",
+   "title": "明日方舟:全新故事集活动镜中集官方PV 雷子姐迎来了异格化",
+   "source": "chapter_search",
+   "url": "https://q9.itc.cn/images01/20250703/7c8cf7e96b424362b0ccb52a5ea8afae.jpeg"
+  },
+  {
    "id": "c_69c8305154",
    "game": "明日方舟",
    "chapter": "第1章「黑暗时代·下」",
@@ -1597,6 +2110,15 @@
    "title": "明日方舟第一章「黑暗时代」官方风章节宣传pv",
    "source": "chapter_search",
    "url": "https://i1.hdslb.com/bfs/archive/6f05178e3137f6cd1f20a81fbaa47c2f085a1dc8.jpg"
+  },
+  {
+   "id": "c_49edf1a36c",
+   "game": "明日方舟",
+   "chapter": "活动「直到大地变成一颗酸橙」",
+   "status": "game_visual",
+   "title": "明日方舟精品壁纸#1",
+   "source": "game_visual",
+   "url": "https://i0.hdslb.com/bfs/article/3ab816ea19b273c6016d51eea22ad2ff28cd3552.jpg"
   },
   {
    "id": "c_ef962031a0",
@@ -1678,6 +2200,15 @@
    "url": "http://i0.hdslb.com/bfs/article/b8f589b5754f0bc1695308caaeef9e59d5231102.jpg"
   },
   {
+   "id": "c_38cebf70eb",
+   "game": "明日方舟",
+   "chapter": "故事集「十字路口」",
+   "status": "game_visual",
+   "title": "【明日方舟/动态壁纸】雪下的恍惚,佣兵的过去~w新时装",
+   "source": "game-art-pool",
+   "url": "https://i0.hdslb.com/bfs/archive/435266dfde648dc49ae70f0763749778ea83f716.jpg"
+  },
+  {
    "id": "c_deedb13c49",
    "game": "明日方舟",
    "chapter": "第11章「淬火尘霾」",
@@ -1737,6 +2268,15 @@
    "status": "cached",
    "title": "",
    "source": "assets/c_09b5395776.jpg"
+  },
+  {
+   "id": "c_21b34bba75",
+   "game": "明日方舟",
+   "chapter": "活动「雪山降临1101」",
+   "status": "game_visual",
+   "title": "【明日方舟/动态壁纸】雪下的恍惚,佣兵的过去~w新时装",
+   "source": "game-art-pool",
+   "url": "https://i0.hdslb.com/bfs/archive/435266dfde648dc49ae70f0763749778ea83f716.jpg"
   },
   {
    "id": "c_2cd58f30ca",
