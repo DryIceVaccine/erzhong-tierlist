@@ -1055,7 +1055,7 @@
   var FLAG_META = {
     harm: { cls: 'flag-harm', badge: '价值观问题', w: 58 },
     consume: { cls: 'flag-consume', badge: '有毒点', w: 40 },
-    lore: { cls: 'flag-lore', badge: '吃书', w: 30 }
+    lore: { cls: 'flag-lore', badge: '吃书或OOC', w: 58 }
   };
   function activeFlags(pFlags) {
     return FLAG_ORDER.filter(function (k) { return Array.isArray(pFlags) && pFlags.indexOf(k) >= 0; });
