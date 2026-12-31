@@ -98,10 +98,7 @@
   .readonly-badge::before { content: ""; width: 6px; height: 6px; border-radius: 50%; background: var(--accent); }
   body.page-locked .card { cursor: default; }
   body.page-locked .card:hover { transform: none; }
-  body.page-locked .card:not(.is-critical):hover { border-color: rgba(244, 239, 228, .07); box-shadow: none; }
-  body.page-locked .card.is-critical:hover {
-    box-shadow: 0 0 0 1px rgba(126, 231, 135, .55) inset, 0 0 0 1px rgba(126, 231, 135, .55), 0 0 16px rgba(126, 231, 135, .22);
-  }
+  body.page-locked .card:not(.flag-lore):not(.flag-consume):not(.flag-harm):hover { border-color: rgba(244, 239, 228, .07); box-shadow: none; }
   .btn {
     display: inline-flex;
     align-items: center;
@@ -290,30 +287,56 @@
     border-color: color-mix(in srgb, var(--lane) 55%, transparent);
     box-shadow: 0 14px 30px rgba(0, 0, 0, .42);
   }
-  .card.is-critical {
+  .card.flag-lore {
+    border-color: #f3a63b;
+    box-shadow: 0 0 0 1px rgba(243, 166, 59, .5) inset, 0 0 0 1px rgba(243, 166, 59, .5), 0 0 14px rgba(243, 166, 59, .2);
+  }
+  .card.flag-lore:hover, .card.flag-lore:focus-visible {
+    border-color: #ffc46b;
+    box-shadow: 0 0 0 1px rgba(243, 166, 59, .68) inset, 0 0 0 1px rgba(243, 166, 59, .75), 0 0 20px rgba(243, 166, 59, .3), 0 14px 30px rgba(0, 0, 0, .42);
+  }
+  .card.flag-lore .card-score { color: #ffd08a; border-color: rgba(243, 166, 59, .5); }
+  .card.flag-consume {
+    border-color: #ff7a9c;
+    box-shadow: 0 0 0 1px rgba(255, 122, 156, .55) inset, 0 0 0 1px rgba(255, 122, 156, .55), 0 0 16px rgba(255, 122, 156, .22);
+  }
+  .card.flag-consume:hover, .card.flag-consume:focus-visible {
+    border-color: #ff9db6;
+    box-shadow: 0 0 0 1px rgba(255, 122, 156, .72) inset, 0 0 0 1px rgba(255, 122, 156, .8), 0 0 22px rgba(255, 122, 156, .34), 0 14px 30px rgba(0, 0, 0, .42);
+  }
+  .card.flag-consume .card-score { color: #ffc0d0; border-color: rgba(255, 122, 156, .5); }
+  .card.flag-harm {
     border-color: #7ee787;
     box-shadow: 0 0 0 1px rgba(126, 231, 135, .55) inset, 0 0 0 1px rgba(126, 231, 135, .55), 0 0 16px rgba(126, 231, 135, .22);
   }
-  .card.is-critical:hover, .card.is-critical:focus-visible { border-color: #a6ffb4; box-shadow: 0 0 0 1px rgba(126, 231, 135, .7) inset, 0 0 0 1px rgba(126, 231, 135, .8), 0 0 22px rgba(126, 231, 135, .36), 0 14px 30px rgba(0, 0, 0, .42); }
-  .card.is-critical .card-score { color: #8df09b; border-color: rgba(126, 231, 135, .5); }
-  .card.is-critical .card-title { padding-right: 60px; }
-  .card-crit {
+  .card.flag-harm:hover, .card.flag-harm:focus-visible {
+    border-color: #a6ffb4;
+    box-shadow: 0 0 0 1px rgba(126, 231, 135, .7) inset, 0 0 0 1px rgba(126, 231, 135, .8), 0 0 22px rgba(126, 231, 135, .36), 0 14px 30px rgba(0, 0, 0, .42);
+  }
+  .card.flag-harm .card-score { color: #8df09b; border-color: rgba(126, 231, 135, .5); }
+  .card-flags {
     position: absolute;
     right: 7px;
     bottom: 7px;
     z-index: 2;
+    display: flex;
+    gap: 4px;
+    flex-wrap: nowrap;
+    pointer-events: none;
+  }
+  .card-flag {
     padding: 2px 5px;
-    border: 1px solid #7ee787;
+    border: 1px solid;
     border-radius: 4px;
-    background: rgba(24, 60, 35, .88);
-    color: #b9ffc4;
     font-size: 9px;
     font-weight: 700;
     line-height: 1.25;
     letter-spacing: .02em;
     white-space: nowrap;
-    pointer-events: none;
   }
+  .card-flag--lore { border-color: #f3a63b; background: rgba(62, 40, 10, .9); color: #ffe3b8; }
+  .card-flag--consume { border-color: #ff7a9c; background: rgba(68, 20, 36, .9); color: #ffd3de; }
+  .card-flag--harm { border-color: #7ee787; background: rgba(24, 60, 35, .9); color: #b9ffc4; }
   .card-cover { position: relative; aspect-ratio: 16 / 9; overflow: hidden; background: #0d0f15; }
   .card-cover img { width: 100%; height: 100%; object-fit: cover; transition: transform .45s ease, filter .3s ease; filter: saturate(.92) brightness(.88); }
   .card:hover .card-cover img { transform: scale(1.055); filter: saturate(1.03) brightness(.98); }
@@ -689,6 +712,14 @@
   .pen-chip.is-on { border-color: rgba(255, 139, 151, .65); background: rgba(255, 139, 151, .1); color: #ffe9ec; }
   .pen-chip.is-on .check { border-color: #ff8b97; background: #ff8b97; }
   .pen-chip.is-on .check::after { content: ""; position: absolute; left: 3px; top: 0; width: 3px; height: 6px; border: solid #20070b; border-width: 0 2px 2px 0; transform: rotate(45deg); }
+  .pen-chip--lore:hover { border-color: rgba(243, 166, 59, .55); }
+  .pen-chip--lore.is-on { border-color: #f3a63b; background: rgba(243, 166, 59, .12); color: #ffe3b8; }
+  .pen-chip--lore.is-on .check { border-color: #f3a63b; background: #f3a63b; }
+  .pen-chip--lore.is-on .check::after { border-color: #1a1204; }
+  .pen-chip--consume:hover { border-color: rgba(255, 122, 156, .55); }
+  .pen-chip--consume.is-on { border-color: #ff7a9c; background: rgba(255, 122, 156, .12); color: #ffd3de; }
+  .pen-chip--consume.is-on .check { border-color: #ff7a9c; background: #ff7a9c; }
+  .pen-chip--consume.is-on .check::after { border-color: #2a0710; }
   .pen-chip--harm:hover { border-color: rgba(126, 231, 135, .55); }
   .pen-chip--harm.is-on { border-color: #7ee787; background: rgba(126, 231, 135, .12); color: #d9ffe0; }
   .pen-chip--harm.is-on .check { border-color: #7ee787; background: #7ee787; }
@@ -1018,6 +1049,25 @@
     { key: 'consume', label: '恶意消费角色 / 故意喂屎', short: '消费角色/喂屎' },
     { key: 'harm', label: '价值导向伤害', short: '价值导向伤害' }
   ];
+  var FLAG_ORDER = ['harm', 'consume', 'lore'];
+  var FLAG_META = {
+    harm: { cls: 'flag-harm', badge: '价值观问题', w: 58 },
+    consume: { cls: 'flag-consume', badge: '有毒点', w: 40 },
+    lore: { cls: 'flag-lore', badge: '吃书', w: 30 }
+  };
+  function activeFlags(pFlags) {
+    return FLAG_ORDER.filter(function (k) { return Array.isArray(pFlags) && pFlags.indexOf(k) >= 0; });
+  }
+  function flagsPad(fs) {
+    if (!fs.length) return 0;
+    return fs.reduce(function (a, k) { return a + FLAG_META[k].w + 4; }, 4);
+  }
+  function flagsHtml(fs) {
+    if (!fs.length) return '';
+    return '<span class="card-flags">' + fs.map(function (k) {
+      return '<span class="card-flag card-flag--' + k + '">' + FLAG_META[k].badge + '</span>';
+    }).join('') + '</span>';
+  }
 
   var LEVELS = ['崩坏', '差', '及格', '良好', '优秀', '神级'];
   var WIT_LEVELS = ['无', '弱', '良', '神'];
@@ -1316,15 +1366,17 @@
   function cardHtml(entry) {
     var item = entry.item;
     var meta = LANE_META[entry.lane] || LANE_META['T0'];
-    var crit = entry.state.pFlags && entry.state.pFlags.indexOf('harm') >= 0;
+    var flags = activeFlags(entry.state.pFlags);
+    var flagCls = flags.map(function (k) { return ' ' + FLAG_META[k].cls; }).join('');
     var attrs = pageLocked ? '' : ' tabindex="0" role="button" aria-label="编辑 ' + esc(item.game + ' ' + item.chapter) + ' 的评分"';
-    return '<article class="card' + (crit ? ' is-critical' : '') + '" data-card-id="' + item.id + '"' + attrs + '>' +
+    var pad = flagsPad(flags);
+    return '<article class="card' + flagCls + '" data-card-id="' + item.id + '"' + attrs + '>' +
       '<div class="card-cover">' + coverHtml(item) +
         '<span class="card-game">' + esc(item.game) + '</span>' +
         '<span class="card-score">S ' + fmt(entry.score) + '</span>' +
       '</div>' +
-      '<div class="card-body"><h3 class="card-title" title="' + esc(item.chapter) + '">' + esc(item.chapter) + '</h3></div>' +
-      (crit ? '<span class="card-crit">价值观问题</span>' : '') +
+      '<div class="card-body"><h3 class="card-title"' + (pad ? ' style="padding-right:' + pad + 'px"' : '') + ' title="' + esc(item.chapter) + '">' + esc(item.chapter) + '</h3></div>' +
+      flagsHtml(flags) +
     '</article>';
   }
 
@@ -1388,16 +1440,18 @@
     var st = normalizeState(item, ratings[id]);
     var scoreEl = card.querySelector('.card-score');
     if (scoreEl) scoreEl.textContent = 'S ' + fmt(compute(st).s);
-    var crit = st.pFlags.indexOf('harm') >= 0;
-    card.classList.toggle('is-critical', crit);
-    var badge = card.querySelector('.card-crit');
-    if (crit && !badge) {
-      badge = document.createElement('span');
-      badge.className = 'card-crit';
-      badge.textContent = '价值观问题';
-      card.appendChild(badge);
-    } else if (!crit && badge) {
-      badge.remove();
+    var flags = activeFlags(st.pFlags);
+    FLAG_ORDER.forEach(function (k) { card.classList.toggle(FLAG_META[k].cls, flags.indexOf(k) >= 0); });
+    var titleEl = card.querySelector('.card-title');
+    if (titleEl) titleEl.style.paddingRight = flags.length ? flagsPad(flags) + 'px' : '';
+    var holder = card.querySelector('.card-flags');
+    if (flags.length) {
+      if (!holder) { holder = document.createElement('span'); holder.className = 'card-flags'; card.appendChild(holder); }
+      holder.innerHTML = flags.map(function (k) {
+        return '<span class="card-flag card-flag--' + k + '">' + FLAG_META[k].badge + '</span>';
+      }).join('');
+    } else if (holder) {
+      holder.remove();
     }
   }
 
@@ -1452,7 +1506,7 @@
     var body;
     if (opts.chips) {
       body = '<div class="tile-pen-list">' + PENALTIES.map(function (p) {
-        return '<button type="button" class="pen-chip' + (p.key === 'harm' ? ' pen-chip--harm' : '') + '" data-pen="' + p.key + '" aria-pressed="false"><span class="check"></span>' + esc(p.short) + '</button>';
+        return '<button type="button" class="pen-chip pen-chip--' + p.key + '" data-pen="' + p.key + '" aria-pressed="false"><span class="check"></span>' + esc(p.short) + '</button>';
       }).join('') + '</div>';
     } else {
       body = '<input class="mini" id="slider-' + opts.key + '" data-key="' + opts.key + '" type="range" min="' + opts.min + '" max="' + opts.max + '" step="' + opts.step + '" value="' + opts.value + '" aria-label="' + esc(opts.title) + '">' +
@@ -1990,9 +2044,15 @@
     return canvas;
   }
 
+  var FLAG_DRAW = {
+    harm: { color: '#7ee787', bg: 'rgba(24,60,35,0.92)', ink: '#b9ffc4' },
+    consume: { color: '#ff7a9c', bg: 'rgba(68,20,36,0.92)', ink: '#ffd3de' },
+    lore: { color: '#f3a63b', bg: 'rgba(62,40,10,0.92)', ink: '#ffe3b8' }
+  };
+
   function drawExportCard(ctx, entry, L, x, y, w, coverH, h, img) {
     var item = entry.item;
-    var crit = entry.state.pFlags && entry.state.pFlags.indexOf('harm') >= 0;
+    var flags = activeFlags(entry.state.pFlags);
     var meta = LANE_META[entry.lane] || LANE_META['T0'];
 
     // card background
@@ -2034,9 +2094,9 @@
     ctx.fillRect(x, y + coverH * 0.42, w, coverH * 0.58);
     ctx.restore();
 
-    // border
+    // border（优先级 harm 绿 > consume 粉 > lore 琥珀）
     rrPath(ctx, x + 0.5, y + 0.5, w - 1, h - 1, 12);
-    if (crit) { ctx.strokeStyle = '#7ee787'; ctx.lineWidth = 2; }
+    if (flags.length) { ctx.strokeStyle = FLAG_DRAW[flags[0]].color; ctx.lineWidth = 2.5; }
     else { ctx.strokeStyle = 'rgba(244,239,228,0.10)'; ctx.lineWidth = 1; }
     ctx.stroke();
 
@@ -2071,30 +2131,43 @@
     ctx.textAlign = 'left';
     ctx.textBaseline = 'top';
 
+    // badges measure
+    ctx.font = '700 10px ' + FONT_SANS;
+    var badges = flags.map(function (k) {
+      var label = FLAG_META[k].badge;
+      return { key: k, label: label, w: ctx.measureText(label).width + 10 };
+    });
+    var badgesW = badges.reduce(function (acc, b) { return acc + b.w + 4; }, 0);
+    if (badges.length) badgesW -= 4;
+
     // title
     ctx.font = '600 13px ' + FONT_SANS;
     ctx.fillStyle = '#ece6d9';
-    var titleMaxW = w - 20 - (crit ? 66 : 0);
+    var titleMaxW = w - 20 - (badges.length ? badgesW + 10 : 0);
     var lines = wrapText(ctx, item.chapter, titleMaxW, 2);
     for (var i = 0; i < lines.length; i++) {
       ctx.fillText(lines[i], x + 10, y + coverH + 10 + i * 19);
     }
 
-    // critical badge
-    if (crit) {
+    // flag badges（右下角一排）
+    if (badges.length) {
       ctx.font = '700 10px ' + FONT_SANS;
-      var ct = '价值观问题';
-      var ctw = ctx.measureText(ct).width + 10, cth = 18;
-      rrPath(ctx, x + w - 7 - ctw, y + h - 7 - cth, ctw, cth, 4);
-      ctx.fillStyle = 'rgba(24,60,35,0.9)';
-      ctx.fill();
-      ctx.strokeStyle = '#7ee787';
-      ctx.lineWidth = 1;
-      ctx.stroke();
-      ctx.fillStyle = '#b9ffc4';
-      ctx.textAlign = 'center';
-      ctx.textBaseline = 'middle';
-      ctx.fillText(ct, x + w - 7 - ctw / 2, y + h - 7 - cth / 2 + 0.5);
+      var bx = x + w - 7 - badgesW;
+      var by = y + h - 7 - 18;
+      badges.forEach(function (b) {
+        var fc = FLAG_DRAW[b.key];
+        rrPath(ctx, bx, by, b.w, 18, 4);
+        ctx.fillStyle = fc.bg;
+        ctx.fill();
+        ctx.strokeStyle = fc.color;
+        ctx.lineWidth = 1;
+        ctx.stroke();
+        ctx.fillStyle = fc.ink;
+        ctx.textAlign = 'center';
+        ctx.textBaseline = 'middle';
+        ctx.fillText(b.label, bx + b.w / 2, by + 9.5);
+        bx += b.w + 4;
+      });
       ctx.textAlign = 'left';
       ctx.textBaseline = 'top';
     }
