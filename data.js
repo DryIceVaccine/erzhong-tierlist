@@ -271,7 +271,7 @@ window.TIER_DATA = {
           "id": "c_c660a8ae19",
           "game": "鸣潮",
           "chapter": "4.0「新联邦篇」（安娜/露希尔）",
-          "note": "2026-12 开门篇，社区直呼「年度篇章」；上线不足 1 个月，按「临时 T2」收录",
+          "note": "4.0 版本「归于暮乡的旧痂」新联邦篇；2026-12 开门篇，社区直呼「年度篇章」；上线不足 1 个月，按「临时 T2」收录",
           "tier": "T2",
           "image": "assets/c_c660a8ae19.jpg"
         },
@@ -303,7 +303,7 @@ window.TIER_DATA = {
           "id": "c_9550748947",
           "game": "战双",
           "chapter": "七周年「愿你生于明日」",
-          "note": "22 万字大决战，卡俄斯/生命树；2026-12 新章，按「临时 T2」收录",
+          "note": "主线第45章·七周年大决战，卡俄斯/生命树；2026-12 新章，按「临时 T2」收录",
           "tier": "T2",
           "image": "assets/c_9550748947.jpg"
         },
@@ -409,7 +409,7 @@ window.TIER_DATA = {
           "chapter": "周年活动「000」",
           "note": "天蓝三部曲终章，GBF 剧情巅峰之一",
           "tier": "T2",
-          "image": ""
+          "image": "assets/c_cb79060cc0.jpg"
         },
         {
           "id": "c_012ee9c355",
@@ -605,7 +605,7 @@ window.TIER_DATA = {
           "id": "c_0ccc51c861",
           "game": "绝区零",
           "chapter": "2.2（云霞/莱姆尼安空洞）",
-          "note": "2.x 第二次高峰，世界观推进；2.3 后急转直下",
+          "note": "主线第二季第三章 2.2「不要温和地走入那良夜」；2.x 第二次高峰，世界观推进；2.3 后急转直下",
           "tier": "T3",
           "image": "assets/c_0ccc51c861.jpg"
         },
@@ -829,14 +829,6 @@ window.TIER_DATA = {
       "title": "T6 中规中矩",
       "items": [
         {
-          "id": "c_a7bea78eff",
-          "game": "星穹铁道",
-          "chapter": "仙舟罗浮（1.x）",
-          "note": "社区不少人心中的主线低谷；云上五骁另有受众",
-          "tier": "T6",
-          "image": "assets/c_a7bea78eff.jpg"
-        },
-        {
           "id": "c_eafe14d9a1",
           "game": "终末地",
           "chapter": "1.0 四号谷地",
@@ -902,7 +894,7 @@ window.TIER_DATA = {
           "id": "c_f045783574",
           "game": "绝区零",
           "chapter": "2.5（小光/青冥剑）",
-          "note": "全章人物降智、主角肉身入洞、拖沓；「2.0 鬼门关」",
+          "note": "主线第二季第六章 2.5「微光引灯时」；全章人物降智、主角肉身入洞、拖沓；「2.0 鬼门关」",
           "tier": "T7",
           "image": "assets/c_f045783574.jpg"
         }
@@ -977,7 +969,7 @@ window.TIER_DATA = {
           "chapter": "序章「燃烧污染都市 冬木」",
           "note": "1部起点·教学序章",
           "tier": "待定档",
-          "image": ""
+          "image": "assets/c_1a33267b3b.jpg"
         },
         {
           "id": "c_83532b3f4f",
@@ -985,7 +977,7 @@ window.TIER_DATA = {
           "chapter": "第一特异点「邪龙百年战争 奥尔良」",
           "note": "1部·第1章",
           "tier": "待定档",
-          "image": ""
+          "image": "assets/c_83532b3f4f.jpg"
         },
         {
           "id": "c_08e0b1590b",
@@ -993,7 +985,7 @@ window.TIER_DATA = {
           "chapter": "第二特异点「永续疯狂帝国 七丘之城」",
           "note": "1部·第2章",
           "tier": "待定档",
-          "image": ""
+          "image": "assets/c_08e0b1590b.jpg"
         },
         {
           "id": "c_2037afb040",
@@ -1001,7 +993,7 @@ window.TIER_DATA = {
           "chapter": "第三特异点「封锁终局四海 俄刻阿诺斯」",
           "note": "1部·第3章",
           "tier": "待定档",
-          "image": ""
+          "image": "assets/c_2037afb040.jpg"
         },
         {
           "id": "c_fcebb024bb",
@@ -1009,7 +1001,7 @@ window.TIER_DATA = {
           "chapter": "第四特异点「死界魔雾都市 伦敦」",
           "note": "1部·第4章",
           "tier": "待定档",
-          "image": ""
+          "image": "assets/c_fcebb024bb.jpg"
         },
         {
           "id": "c_caf95b3660",
@@ -1017,7 +1009,7 @@ window.TIER_DATA = {
           "chapter": "第五特异点「北美神话大战 合众为一」",
           "note": "1部·第5章",
           "tier": "待定档",
-          "image": ""
+          "image": "assets/c_caf95b3660.jpg"
         },
         {
           "id": "c_b99e30ea96",
@@ -1025,7 +1017,7 @@ window.TIER_DATA = {
           "chapter": "第六特异点「神圣圆桌领域 卡美洛」",
           "note": "1部·第6章",
           "tier": "待定档",
-          "image": ""
+          "image": "assets/c_b99e30ea96.jpg"
         },
         {
           "id": "c_56661775c8",
@@ -1033,7 +1025,7 @@ window.TIER_DATA = {
           "chapter": "终局特异点「冠位时间神殿 所罗门」",
           "note": "1部终章，高燃群像",
           "tier": "待定档",
-          "image": ""
+          "image": "assets/c_56661775c8.jpg"
         },
         {
           "id": "c_f86bf3569a",
@@ -1041,7 +1033,7 @@ window.TIER_DATA = {
           "chapter": "1.5.1「恶性隔绝魔境 新宿」",
           "note": "断章·新宿",
           "tier": "待定档",
-          "image": ""
+          "image": "assets/c_f86bf3569a.jpg"
         },
         {
           "id": "c_44e7b5b10e",
@@ -1049,7 +1041,7 @@ window.TIER_DATA = {
           "chapter": "1.5.2「传承地底世界 雅戈泰」",
           "note": "断章·雅戈泰",
           "tier": "待定档",
-          "image": ""
+          "image": "assets/c_44e7b5b10e.jpg"
         },
         {
           "id": "c_63a19e0959",
@@ -1057,7 +1049,7 @@ window.TIER_DATA = {
           "chapter": "1.5.3「尸山血河舞台 下总国」",
           "note": "断章·下总国，剑豪群像",
           "tier": "待定档",
-          "image": ""
+          "image": "assets/c_63a19e0959.jpg"
         },
         {
           "id": "c_28fae0b900",
@@ -1065,7 +1057,7 @@ window.TIER_DATA = {
           "chapter": "1.5.4「禁忌降临庭园 塞勒姆」",
           "note": "断章·塞勒姆",
           "tier": "待定档",
-          "image": ""
+          "image": "assets/c_28fae0b900.jpg"
         },
         {
           "id": "c_9265b99272",
@@ -1073,7 +1065,7 @@ window.TIER_DATA = {
           "chapter": "第2部 序章「序／2017—2020 大统合世界」",
           "note": "2部起点",
           "tier": "待定档",
-          "image": ""
+          "image": "assets/c_9265b99272.jpg"
         },
         {
           "id": "c_bf40f58722",
@@ -1081,7 +1073,7 @@ window.TIER_DATA = {
           "chapter": "2.5.2「星间都市山脉 奥林波斯」",
           "note": "2.5 下篇，争议但必看",
           "tier": "待定档",
-          "image": ""
+          "image": "assets/c_bf40f58722.jpg"
         },
         {
           "id": "c_55e7718239",
@@ -1089,7 +1081,7 @@ window.TIER_DATA = {
           "chapter": "奏章I「虚数罗针内界 平面之月」",
           "note": "奏章第一幕",
           "tier": "待定档",
-          "image": ""
+          "image": "assets/c_55e7718239.jpg"
         },
         {
           "id": "c_ff8f71786e",
@@ -1097,7 +1089,7 @@ window.TIER_DATA = {
           "chapter": "奏章II「不可逆废弃孔 伊底」",
           "note": "奏章第二幕",
           "tier": "待定档",
-          "image": ""
+          "image": "assets/c_ff8f71786e.jpg"
         },
         {
           "id": "c_afaab5b37b",
@@ -1105,7 +1097,7 @@ window.TIER_DATA = {
           "chapter": "活动「深海电脑乐土 SE.RA.PH」",
           "note": "CCC联动，高口碑特殊章",
           "tier": "待定档",
-          "image": ""
+          "image": "assets/c_afaab5b37b.jpg"
         },
         {
           "id": "c_288526cc62",
@@ -1113,7 +1105,7 @@ window.TIER_DATA = {
           "chapter": "活动「虚数大海战 幻想急航 ～鹦鹉螺号上浮～」",
           "note": "高口碑活动章",
           "tier": "待定档",
-          "image": ""
+          "image": "assets/c_288526cc62.jpg"
         },
         {
           "id": "c_78217dc9d5",
@@ -1121,7 +1113,7 @@ window.TIER_DATA = {
           "chapter": "序章「黑暗时代·上」",
           "note": "主线·觉醒篇",
           "tier": "待定档",
-          "image": ""
+          "image": "assets/c_78217dc9d5.jpg"
         },
         {
           "id": "c_69c8305154",
@@ -1129,7 +1121,7 @@ window.TIER_DATA = {
           "chapter": "第1章「黑暗时代·下」",
           "note": "主线·觉醒篇",
           "tier": "待定档",
-          "image": ""
+          "image": "assets/c_69c8305154.jpg"
         },
         {
           "id": "c_ef962031a0",
@@ -1137,7 +1129,7 @@ window.TIER_DATA = {
           "chapter": "第2章「异卵同生」",
           "note": "主线·觉醒篇",
           "tier": "待定档",
-          "image": ""
+          "image": "assets/c_ef962031a0.jpg"
         },
         {
           "id": "c_ecb93255a7",
@@ -1145,7 +1137,7 @@ window.TIER_DATA = {
           "chapter": "第3章「二次呼吸」",
           "note": "主线·觉醒篇",
           "tier": "待定档",
-          "image": ""
+          "image": "assets/c_ecb93255a7.jpg"
         },
         {
           "id": "c_f29316887f",
@@ -1153,7 +1145,7 @@ window.TIER_DATA = {
           "chapter": "第4章「急性衰竭」",
           "note": "主线·幻灭篇",
           "tier": "待定档",
-          "image": ""
+          "image": "assets/c_f29316887f.jpg"
         },
         {
           "id": "c_b20dffeea3",
@@ -1161,7 +1153,7 @@ window.TIER_DATA = {
           "chapter": "第5章「靶向药物」",
           "note": "主线·幻灭篇",
           "tier": "待定档",
-          "image": ""
+          "image": "assets/c_b20dffeea3.jpg"
         },
         {
           "id": "c_388053d6ac",
@@ -1169,7 +1161,7 @@ window.TIER_DATA = {
           "chapter": "第6章「局部坏死」",
           "note": "主线·幻灭篇",
           "tier": "待定档",
-          "image": ""
+          "image": "assets/c_388053d6ac.jpg"
         },
         {
           "id": "c_ae1cda0859",
@@ -1177,7 +1169,7 @@ window.TIER_DATA = {
           "chapter": "第9章「风暴瞭望」",
           "note": "主线·残阳篇",
           "tier": "待定档",
-          "image": ""
+          "image": "assets/c_ae1cda0859.jpg"
         },
         {
           "id": "c_6d41b47a51",
@@ -1185,7 +1177,7 @@ window.TIER_DATA = {
           "chapter": "第10章「破碎日冕」",
           "note": "主线·残阳篇",
           "tier": "待定档",
-          "image": ""
+          "image": "assets/c_6d41b47a51.jpg"
         },
         {
           "id": "c_deedb13c49",
@@ -1193,7 +1185,7 @@ window.TIER_DATA = {
           "chapter": "第11章「淬火尘霾」",
           "note": "主线·残阳篇",
           "tier": "待定档",
-          "image": ""
+          "image": "assets/c_deedb13c49.jpg"
         },
         {
           "id": "c_3918305c70",
@@ -1201,7 +1193,7 @@ window.TIER_DATA = {
           "chapter": "第12章「惊霆无声」",
           "note": "主线·残阳篇",
           "tier": "待定档",
-          "image": ""
+          "image": "assets/c_3918305c70.jpg"
         },
         {
           "id": "c_c5a353522d",
@@ -1209,7 +1201,7 @@ window.TIER_DATA = {
           "chapter": "第13章「恶兆湍流」",
           "note": "主线·残阳篇",
           "tier": "待定档",
-          "image": ""
+          "image": "assets/c_c5a353522d.jpg"
         },
         {
           "id": "c_b8ba6a52f1",
@@ -1217,7 +1209,7 @@ window.TIER_DATA = {
           "chapter": "第14章「慈悲灯塔」",
           "note": "主线·残阳篇收束",
           "tier": "待定档",
-          "image": ""
+          "image": "assets/c_b8ba6a52f1.jpg"
         },
         {
           "id": "c_6f0e1b66e1",
@@ -1225,7 +1217,7 @@ window.TIER_DATA = {
           "chapter": "第15章「离解复合」",
           "note": "主线·裂变篇",
           "tier": "待定档",
-          "image": ""
+          "image": "assets/c_6f0e1b66e1.jpg"
         },
         {
           "id": "c_bec7bbd639",
@@ -1233,7 +1225,7 @@ window.TIER_DATA = {
           "chapter": "活动「生于黑夜」",
           "note": "佣兵/特蕾西娅前史，高口碑",
           "tier": "待定档",
-          "image": ""
+          "image": "assets/c_bec7bbd639.jpg"
         },
         {
           "id": "c_5e15fcc9bf",
@@ -1241,7 +1233,7 @@ window.TIER_DATA = {
           "chapter": "活动「覆潮之下」",
           "note": "深海线开篇，高口碑",
           "tier": "待定档",
-          "image": ""
+          "image": "assets/c_5e15fcc9bf.jpg"
         },
         {
           "id": "c_8780260d32",
@@ -1249,7 +1241,7 @@ window.TIER_DATA = {
           "chapter": "活动「愚人号」",
           "note": "深海线高峰，口碑极高",
           "tier": "待定档",
-          "image": ""
+          "image": "assets/c_8780260d32.jpg"
         },
         {
           "id": "c_e766ef6a50",
@@ -1257,7 +1249,7 @@ window.TIER_DATA = {
           "chapter": "活动「叙拉古人」",
           "note": "叙拉古群像，高口碑",
           "tier": "待定档",
-          "image": ""
+          "image": "assets/c_e766ef6a50.jpg"
         },
         {
           "id": "c_fbbfbf9e01",
@@ -1265,7 +1257,7 @@ window.TIER_DATA = {
           "chapter": "活动「火山旅梦」",
           "note": "莱茵/莱塔尼亚？口碑优秀",
           "tier": "待定档",
-          "image": ""
+          "image": "assets/c_fbbfbf9e01.jpg"
         },
         {
           "id": "c_bf6d592e15",
@@ -1273,7 +1265,7 @@ window.TIER_DATA = {
           "chapter": "活动「不义之财」",
           "note": "高口碑",
           "tier": "待定档",
-          "image": ""
+          "image": "assets/c_bf6d592e15.jpg"
         },
         {
           "id": "c_b16522e82c",
@@ -1281,7 +1273,7 @@ window.TIER_DATA = {
           "chapter": "活动「怀黍离」",
           "note": "大炎线，口碑优秀",
           "tier": "待定档",
-          "image": ""
+          "image": "assets/c_b16522e82c.jpg"
         },
         {
           "id": "c_ab29435bcc",
@@ -1289,7 +1281,7 @@ window.TIER_DATA = {
           "chapter": "活动「相见欢」",
           "note": "大炎线，2025 高口碑",
           "tier": "待定档",
-          "image": ""
+          "image": "assets/c_ab29435bcc.jpg"
         },
         {
           "id": "c_0ada1c1105",
@@ -1297,7 +1289,7 @@ window.TIER_DATA = {
           "chapter": "活动「追迹日落以西」",
           "note": "高口碑",
           "tier": "待定档",
-          "image": ""
+          "image": "assets/c_0ada1c1105.jpg"
         },
         {
           "id": "c_b35490fd3f",
@@ -1305,7 +1297,7 @@ window.TIER_DATA = {
           "chapter": "活动「众生行记」",
           "note": "2026 拉特兰线，口碑高",
           "tier": "待定档",
-          "image": ""
+          "image": "assets/c_b35490fd3f.jpg"
         },
         {
           "id": "c_f1db62005b",
@@ -1313,7 +1305,7 @@ window.TIER_DATA = {
           "chapter": "活动「吾导先路」",
           "note": "卡西米尔线",
           "tier": "待定档",
-          "image": ""
+          "image": "assets/c_f1db62005b.jpg"
         },
         {
           "id": "c_028a9fe097",
@@ -1321,7 +1313,7 @@ window.TIER_DATA = {
           "chapter": "活动「春分」",
           "note": "高口碑",
           "tier": "待定档",
-          "image": ""
+          "image": "assets/c_028a9fe097.jpg"
         },
         {
           "id": "c_6333151a4e",
@@ -1329,7 +1321,7 @@ window.TIER_DATA = {
           "chapter": "活动「将进酒」",
           "note": "岁线",
           "tier": "待定档",
-          "image": ""
+          "image": "assets/c_6333151a4e.jpg"
         },
         {
           "id": "c_d56c8d4732",
@@ -1337,7 +1329,7 @@ window.TIER_DATA = {
           "chapter": "活动「登临意」",
           "note": "岁线",
           "tier": "待定档",
-          "image": ""
+          "image": "assets/c_d56c8d4732.jpg"
         },
         {
           "id": "c_f4173f906c",
@@ -1345,7 +1337,7 @@ window.TIER_DATA = {
           "chapter": "第1章「黄昏少女的战舰」",
           "note": "第一部",
           "tier": "待定档",
-          "image": ""
+          "image": "assets/c_f4173f906c.jpg"
         },
         {
           "id": "c_425f7f5804",
@@ -1353,7 +1345,7 @@ window.TIER_DATA = {
           "chapter": "第2章「梦境中的声音」",
           "note": "第一部",
           "tier": "待定档",
-          "image": ""
+          "image": "assets/c_425f7f5804.jpg"
         },
         {
           "id": "c_e2c7b8c192",
@@ -1361,7 +1353,7 @@ window.TIER_DATA = {
           "chapter": "第3章「风色之诗」",
           "note": "第一部",
           "tier": "待定档",
-          "image": ""
+          "image": "assets/c_e2c7b8c192.jpg"
         },
         {
           "id": "c_7a7102651e",
@@ -1369,7 +1361,7 @@ window.TIER_DATA = {
           "chapter": "第4章「背叛是银色的微笑」",
           "note": "第一部",
           "tier": "待定档",
-          "image": ""
+          "image": "assets/c_7a7102651e.jpg"
         },
         {
           "id": "c_b2eddc84c1",
@@ -1377,7 +1369,7 @@ window.TIER_DATA = {
           "chapter": "第5章「雪原重逢」",
           "note": "第一部",
           "tier": "待定档",
-          "image": ""
+          "image": "assets/c_b2eddc84c1.jpg"
         },
         {
           "id": "c_f31d80a9d9",
@@ -1385,7 +1377,7 @@ window.TIER_DATA = {
           "chapter": "第6章「巴比伦的囚徒」",
           "note": "第一部",
           "tier": "待定档",
-          "image": ""
+          "image": "assets/c_f31d80a9d9.jpg"
         },
         {
           "id": "c_3a50abcdda",
@@ -1393,7 +1385,7 @@ window.TIER_DATA = {
           "chapter": "第7章「向天举起叛逆之剑」",
           "note": "第一部",
           "tier": "待定档",
-          "image": ""
+          "image": "assets/c_3a50abcdda.jpg"
         },
         {
           "id": "c_c2ff75cfd2",
@@ -1401,15 +1393,15 @@ window.TIER_DATA = {
           "chapter": "第8章「女王降临」",
           "note": "第一部",
           "tier": "待定档",
-          "image": ""
+          "image": "assets/c_c2ff75cfd2.jpg"
         },
         {
           "id": "c_2acce8c25e",
           "game": "崩坏3",
           "chapter": "第10章「自深海而来」",
-          "note": "第一部·自深海而来篇",
+          "note": "第一部·自深海而来篇，正式标题「深渊之下」",
           "tier": "待定档",
-          "image": ""
+          "image": "assets/c_2acce8c25e.jpg"
         },
         {
           "id": "c_f5584daf84",
@@ -1417,7 +1409,7 @@ window.TIER_DATA = {
           "chapter": "第11章「直到深海的尽头」",
           "note": "第一部",
           "tier": "待定档",
-          "image": ""
+          "image": "assets/c_f5584daf84.jpg"
         },
         {
           "id": "c_74f627c39c",
@@ -1425,7 +1417,7 @@ window.TIER_DATA = {
           "chapter": "第12章「光与影的彼岸」",
           "note": "第一部",
           "tier": "待定档",
-          "image": ""
+          "image": "assets/c_74f627c39c.jpg"
         },
         {
           "id": "c_4617af605b",
@@ -1433,7 +1425,7 @@ window.TIER_DATA = {
           "chapter": "第23章「一人的剧场」",
           "note": "第一部·布洛妮娅线",
           "tier": "待定档",
-          "image": ""
+          "image": "assets/c_4617af605b.jpg"
         },
         {
           "id": "c_691bf37589",
@@ -1441,7 +1433,7 @@ window.TIER_DATA = {
           "chapter": "第24章「千人的舞台」",
           "note": "第一部",
           "tier": "待定档",
-          "image": ""
+          "image": "assets/c_691bf37589.jpg"
         },
         {
           "id": "c_7a589fabbb",
@@ -1449,7 +1441,7 @@ window.TIER_DATA = {
           "chapter": "第26章「悲剧的诞生」",
           "note": "第一部",
           "tier": "待定档",
-          "image": ""
+          "image": "assets/c_7a589fabbb.jpg"
         },
         {
           "id": "c_a423470453",
@@ -1457,7 +1449,7 @@ window.TIER_DATA = {
           "chapter": "第27章「愚者的黄昏」",
           "note": "第一部",
           "tier": "待定档",
-          "image": ""
+          "image": "assets/c_a423470453.jpg"
         },
         {
           "id": "c_34933bd23b",
@@ -1465,7 +1457,7 @@ window.TIER_DATA = {
           "chapter": "第28章「意志的彼岸」",
           "note": "奥托线收束，高口碑",
           "tier": "待定档",
-          "image": ""
+          "image": "assets/c_34933bd23b.jpg"
         },
         {
           "id": "c_e09dab27d7",
@@ -1473,7 +1465,7 @@ window.TIER_DATA = {
           "chapter": "第29章「来自乐土」",
           "note": "往世乐土篇",
           "tier": "待定档",
-          "image": ""
+          "image": "assets/c_e09dab27d7.jpg"
         },
         {
           "id": "c_bcba14f89b",
@@ -1481,7 +1473,7 @@ window.TIER_DATA = {
           "chapter": "第30章「英雄们的葬礼」",
           "note": "往世乐土篇",
           "tier": "待定档",
-          "image": ""
+          "image": "assets/c_bcba14f89b.jpg"
         },
         {
           "id": "c_ead88266aa",
@@ -1489,7 +1481,7 @@ window.TIER_DATA = {
           "chapter": "第31章「致爱莉希雅」",
           "note": "往世乐土篇收束",
           "tier": "待定档",
-          "image": ""
+          "image": "assets/c_ead88266aa.jpg"
         },
         {
           "id": "c_37809ff361",
@@ -1497,7 +1489,7 @@ window.TIER_DATA = {
           "chapter": "第32章「世界的止境」",
           "note": "终焉篇",
           "tier": "待定档",
-          "image": ""
+          "image": "assets/c_37809ff361.jpg"
         },
         {
           "id": "c_b722c83e40",
@@ -1505,7 +1497,7 @@ window.TIER_DATA = {
           "chapter": "第33章「以真理之名」",
           "note": "终焉篇",
           "tier": "待定档",
-          "image": ""
+          "image": "assets/c_b722c83e40.jpg"
         },
         {
           "id": "c_aa816bc92d",
@@ -1513,7 +1505,7 @@ window.TIER_DATA = {
           "chapter": "第34章「月之始源与终焉」",
           "note": "终焉篇",
           "tier": "待定档",
-          "image": ""
+          "image": "assets/c_aa816bc92d.jpg"
         },
         {
           "id": "c_77a5fb79d2",
@@ -1521,7 +1513,7 @@ window.TIER_DATA = {
           "chapter": "第35章「然后，向着明天」",
           "note": "第一部终章",
           "tier": "待定档",
-          "image": ""
+          "image": "assets/c_77a5fb79d2.jpg"
         },
         {
           "id": "c_fca794ae92",
@@ -1529,7 +1521,7 @@ window.TIER_DATA = {
           "chapter": "第36章「启自长空」",
           "note": "第二部",
           "tier": "待定档",
-          "image": ""
+          "image": "assets/c_fca794ae92.jpg"
         },
         {
           "id": "c_f70583889e",
@@ -1537,7 +1529,7 @@ window.TIER_DATA = {
           "chapter": "第37章「盐雪沙痕」",
           "note": "第二部",
           "tier": "待定档",
-          "image": ""
+          "image": "assets/c_f70583889e.jpg"
         },
         {
           "id": "c_daca61724b",
@@ -1545,7 +1537,7 @@ window.TIER_DATA = {
           "chapter": "第38章「孤塔凋星」",
           "note": "第二部",
           "tier": "待定档",
-          "image": ""
+          "image": "assets/c_daca61724b.jpg"
         },
         {
           "id": "c_47c7263fb4",
@@ -1553,7 +1545,7 @@ window.TIER_DATA = {
           "chapter": "第39章「海的女儿」",
           "note": "第二部",
           "tier": "待定档",
-          "image": ""
+          "image": "assets/c_47c7263fb4.jpg"
         },
         {
           "id": "c_d91cd8292b",
@@ -1561,7 +1553,7 @@ window.TIER_DATA = {
           "chapter": "第40章「七常住果」",
           "note": "主线1.5部/第二部前夜",
           "tier": "待定档",
-          "image": ""
+          "image": "assets/c_d91cd8292b.jpg"
         },
         {
           "id": "c_4be023fa27",
@@ -1569,7 +1561,7 @@ window.TIER_DATA = {
           "chapter": "序章 第一幕「捕风的异乡人」",
           "note": "蒙德·魔神任务",
           "tier": "待定档",
-          "image": ""
+          "image": "assets/c_4be023fa27.jpg"
         },
         {
           "id": "c_9a4611bb5e",
@@ -1577,7 +1569,7 @@ window.TIER_DATA = {
           "chapter": "序章 第二幕「为了没有眼泪的明天」",
           "note": "蒙德·魔神任务",
           "tier": "待定档",
-          "image": ""
+          "image": "assets/c_9a4611bb5e.jpg"
         },
         {
           "id": "c_acb6e7a704",
@@ -1585,7 +1577,7 @@ window.TIER_DATA = {
           "chapter": "序章 第三幕「巨龙与自由之歌」",
           "note": "蒙德·魔神任务",
           "tier": "待定档",
-          "image": ""
+          "image": "assets/c_acb6e7a704.jpg"
         },
         {
           "id": "c_df14e31fd0",
@@ -1593,7 +1585,7 @@ window.TIER_DATA = {
           "chapter": "第一章 第一幕「浮世浮生千岩间」",
           "note": "璃月·魔神任务",
           "tier": "待定档",
-          "image": ""
+          "image": "assets/c_df14e31fd0.jpg"
         },
         {
           "id": "c_2c6bf32670",
@@ -1601,7 +1593,7 @@ window.TIER_DATA = {
           "chapter": "第一章 第二幕「辞行久远之躯」",
           "note": "璃月·魔神任务",
           "tier": "待定档",
-          "image": ""
+          "image": "assets/c_2c6bf32670.jpg"
         },
         {
           "id": "c_5446611692",
@@ -1609,7 +1601,7 @@ window.TIER_DATA = {
           "chapter": "第一章 第三幕「迫近的客星」",
           "note": "璃月·魔神任务",
           "tier": "待定档",
-          "image": ""
+          "image": "assets/c_5446611692.jpg"
         },
         {
           "id": "c_508aac588a",
@@ -1617,7 +1609,7 @@ window.TIER_DATA = {
           "chapter": "第一章 第四幕「我们终将重逢」",
           "note": "璃月·魔神任务",
           "tier": "待定档",
-          "image": ""
+          "image": "assets/c_508aac588a.jpg"
         },
         {
           "id": "c_a36a9d354a",
@@ -1625,7 +1617,7 @@ window.TIER_DATA = {
           "chapter": "第二章 序幕「振袖秋风问红叶」",
           "note": "稻妻·魔神任务",
           "tier": "待定档",
-          "image": ""
+          "image": "assets/c_a36a9d354a.jpg"
         },
         {
           "id": "c_2ba512d0fb",
@@ -1633,7 +1625,7 @@ window.TIER_DATA = {
           "chapter": "第二章 第一幕「不动鸣神，恒常乐土」",
           "note": "稻妻·魔神任务",
           "tier": "待定档",
-          "image": ""
+          "image": "assets/c_2ba512d0fb.jpg"
         },
         {
           "id": "c_25ebd8280d",
@@ -1641,7 +1633,7 @@ window.TIER_DATA = {
           "chapter": "第二章 第二幕「无念无想，泡影断灭」",
           "note": "稻妻·魔神任务",
           "tier": "待定档",
-          "image": ""
+          "image": "assets/c_25ebd8280d.jpg"
         },
         {
           "id": "c_9636529917",
@@ -1649,7 +1641,7 @@ window.TIER_DATA = {
           "chapter": "第二章 第三幕「千手百眼，天下人间」",
           "note": "稻妻·魔神任务",
           "tier": "待定档",
-          "image": ""
+          "image": "assets/c_9636529917.jpg"
         },
         {
           "id": "c_21b5884939",
@@ -1657,7 +1649,7 @@ window.TIER_DATA = {
           "chapter": "第二章 第四幕「回响渊底的安魂曲」",
           "note": "稻妻·魔神任务",
           "tier": "待定档",
-          "image": ""
+          "image": "assets/c_21b5884939.jpg"
         },
         {
           "id": "c_98eae6e8c3",
@@ -1665,7 +1657,7 @@ window.TIER_DATA = {
           "chapter": "第三章 第一幕「穿越烟帷与暗林」",
           "note": "须弥·魔神任务",
           "tier": "待定档",
-          "image": ""
+          "image": "assets/c_98eae6e8c3.jpg"
         },
         {
           "id": "c_eef18de0cf",
@@ -1673,7 +1665,7 @@ window.TIER_DATA = {
           "chapter": "第三章 第二幕「千朵玫瑰带来的黎明」",
           "note": "须弥·魔神任务",
           "tier": "待定档",
-          "image": ""
+          "image": "assets/c_eef18de0cf.jpg"
         },
         {
           "id": "c_d166a748a9",
@@ -1681,7 +1673,7 @@ window.TIER_DATA = {
           "chapter": "第三章 第三幕「迷梦与空幻与欺骗」",
           "note": "须弥·魔神任务",
           "tier": "待定档",
-          "image": ""
+          "image": "assets/c_d166a748a9.jpg"
         },
         {
           "id": "c_504c2ea889",
@@ -1689,7 +1681,7 @@ window.TIER_DATA = {
           "chapter": "第三章 第四幕「赤土之王与三朝圣者」",
           "note": "须弥·魔神任务",
           "tier": "待定档",
-          "image": ""
+          "image": "assets/c_504c2ea889.jpg"
         },
         {
           "id": "c_7a6c8f9bdf",
@@ -1697,7 +1689,7 @@ window.TIER_DATA = {
           "chapter": "第三章 第六幕「卡利贝尔」",
           "note": "须弥·魔神任务",
           "tier": "待定档",
-          "image": ""
+          "image": "assets/c_7a6c8f9bdf.jpg"
         },
         {
           "id": "c_f21e9d25c5",
@@ -1705,7 +1697,7 @@ window.TIER_DATA = {
           "chapter": "第四章 第一幕「白露与黑潮的序诗」",
           "note": "枫丹·魔神任务",
           "tier": "待定档",
-          "image": ""
+          "image": "assets/c_f21e9d25c5.jpg"
         },
         {
           "id": "c_5b57791717",
@@ -1713,7 +1705,7 @@ window.TIER_DATA = {
           "chapter": "第四章 第二幕「仿若无因飘落的轻雨」",
           "note": "枫丹·魔神任务",
           "tier": "待定档",
-          "image": ""
+          "image": "assets/c_5b57791717.jpg"
         },
         {
           "id": "c_e75a56c977",
@@ -1721,7 +1713,7 @@ window.TIER_DATA = {
           "chapter": "第四章 第三幕「向深水中的晨星」",
           "note": "枫丹·魔神任务",
           "tier": "待定档",
-          "image": ""
+          "image": "assets/c_e75a56c977.jpg"
         },
         {
           "id": "c_0b96b81e59",
@@ -1729,7 +1721,7 @@ window.TIER_DATA = {
           "chapter": "第四章 第四幕「谕示胎动的终焉之刻」",
           "note": "枫丹·魔神任务",
           "tier": "待定档",
-          "image": ""
+          "image": "assets/c_0b96b81e59.jpg"
         },
         {
           "id": "c_3b5920f21a",
@@ -1737,7 +1729,7 @@ window.TIER_DATA = {
           "chapter": "第四章 第六幕「睡前故事」",
           "note": "枫丹·魔神任务",
           "tier": "待定档",
-          "image": ""
+          "image": "assets/c_3b5920f21a.jpg"
         },
         {
           "id": "c_eef0a4f46c",
@@ -1745,7 +1737,7 @@ window.TIER_DATA = {
           "chapter": "第五章 第一幕「荣花与炎日之途」",
           "note": "纳塔·魔神任务",
           "tier": "待定档",
-          "image": ""
+          "image": "assets/c_eef0a4f46c.jpg"
         },
         {
           "id": "c_9223ba1f23",
@@ -1753,7 +1745,7 @@ window.TIER_DATA = {
           "chapter": "第五章 第二幕「黑石湮落白石下」",
           "note": "纳塔·魔神任务",
           "tier": "待定档",
-          "image": ""
+          "image": "assets/c_9223ba1f23.jpg"
         },
         {
           "id": "c_3c24011e79",
@@ -1761,7 +1753,7 @@ window.TIER_DATA = {
           "chapter": "第五章 第三幕「镜与谜烟的彼方」",
           "note": "纳塔·魔神任务",
           "tier": "待定档",
-          "image": ""
+          "image": "assets/c_3c24011e79.jpg"
         },
         {
           "id": "c_3bcaeef51a",
@@ -1769,7 +1761,7 @@ window.TIER_DATA = {
           "chapter": "第五章 第四幕「命定将焚的虹光」",
           "note": "纳塔·魔神任务",
           "tier": "待定档",
-          "image": ""
+          "image": "assets/c_3bcaeef51a.jpg"
         },
         {
           "id": "c_e09b1f754c",
@@ -1777,7 +1769,7 @@ window.TIER_DATA = {
           "chapter": "第五章 幕间「万火归一」",
           "note": "纳塔·魔神任务",
           "tier": "待定档",
-          "image": ""
+          "image": "assets/c_e09b1f754c.jpg"
         },
         {
           "id": "c_cf748cccb8",
@@ -1785,7 +1777,7 @@ window.TIER_DATA = {
           "chapter": "第五章 第五幕「炽烈的还魂诗」",
           "note": "纳塔·魔神任务",
           "tier": "待定档",
-          "image": ""
+          "image": "assets/c_cf748cccb8.jpg"
         },
         {
           "id": "c_f9d7d5e173",
@@ -1793,7 +1785,7 @@ window.TIER_DATA = {
           "chapter": "第五章 第六幕「你存在的时空」",
           "note": "纳塔·魔神任务",
           "tier": "待定档",
-          "image": ""
+          "image": "assets/c_f9d7d5e173.jpg"
         },
         {
           "id": "c_45ea54b986",
@@ -1801,7 +1793,7 @@ window.TIER_DATA = {
           "chapter": "空月之歌 序奏「归途」",
           "note": "挪德卡莱·魔神任务",
           "tier": "待定档",
-          "image": ""
+          "image": "assets/c_45ea54b986.jpg"
         },
         {
           "id": "c_5b16fd1e89",
@@ -1809,7 +1801,7 @@ window.TIER_DATA = {
           "chapter": "空月之歌 第一幕「雪浪与苍林之舞」",
           "note": "挪德卡莱·魔神任务",
           "tier": "待定档",
-          "image": ""
+          "image": "assets/c_5b16fd1e89.jpg"
         },
         {
           "id": "c_98d82524bf",
@@ -1817,7 +1809,7 @@ window.TIER_DATA = {
           "chapter": "空月之歌 第二幕「尘与灯的挽歌」",
           "note": "挪德卡莱·魔神任务",
           "tier": "待定档",
-          "image": ""
+          "image": "assets/c_98d82524bf.jpg"
         },
         {
           "id": "c_0ae703379e",
@@ -1825,7 +1817,7 @@ window.TIER_DATA = {
           "chapter": "空月之歌 第三幕「不存在的国土」",
           "note": "挪德卡莱·魔神任务",
           "tier": "待定档",
-          "image": ""
+          "image": "assets/c_0ae703379e.jpg"
         },
         {
           "id": "c_228fc65d0b",
@@ -1833,7 +1825,7 @@ window.TIER_DATA = {
           "chapter": "空月之歌 第四幕「回望湮灭的月光」",
           "note": "挪德卡莱·魔神任务",
           "tier": "待定档",
-          "image": ""
+          "image": "assets/c_228fc65d0b.jpg"
         },
         {
           "id": "c_c850a768d3",
@@ -1841,7 +1833,7 @@ window.TIER_DATA = {
           "chapter": "空月之歌 第五幕「终北的夜行诗」",
           "note": "挪德卡莱·魔神任务",
           "tier": "待定档",
-          "image": ""
+          "image": "assets/c_c850a768d3.jpg"
         },
         {
           "id": "c_52477ccb39",
@@ -1849,7 +1841,7 @@ window.TIER_DATA = {
           "chapter": "空月之歌 第六幕「散于晨雾的月芒」",
           "note": "挪德卡莱·魔神任务",
           "tier": "待定档",
-          "image": ""
+          "image": "assets/c_52477ccb39.jpg"
         },
         {
           "id": "c_29a0ff918d",
@@ -1857,7 +1849,7 @@ window.TIER_DATA = {
           "chapter": "空月之歌 第七幕「如果在冬夜，一个旅人」",
           "note": "挪德卡莱·魔神任务",
           "tier": "待定档",
-          "image": ""
+          "image": "assets/c_29a0ff918d.jpg"
         },
         {
           "id": "c_c9257041c7",
@@ -1865,7 +1857,7 @@ window.TIER_DATA = {
           "chapter": "空月之歌 第八幕「真实之月」",
           "note": "挪德卡莱·魔神任务",
           "tier": "待定档",
-          "image": ""
+          "image": "assets/c_c9257041c7.jpg"
         },
         {
           "id": "c_0ef51e1902",
@@ -1873,7 +1865,7 @@ window.TIER_DATA = {
           "chapter": "空月之歌 第九幕「身土坏空，五蕴识转」",
           "note": "挪德卡莱→须弥收束",
           "tier": "待定档",
-          "image": ""
+          "image": "assets/c_0ef51e1902.jpg"
         },
         {
           "id": "c_1057a06ebb",
@@ -1881,7 +1873,7 @@ window.TIER_DATA = {
           "chapter": "空月之歌 第十幕「虚空劫灰往世书」",
           "note": "空月之歌终幕",
           "tier": "待定档",
-          "image": ""
+          "image": "assets/c_1057a06ebb.jpg"
         },
         {
           "id": "c_36eea6f59a",
@@ -1889,7 +1881,7 @@ window.TIER_DATA = {
           "chapter": "第七章 第一幕「无神怜爱的雪国」",
           "note": "至冬·魔神任务",
           "tier": "待定档",
-          "image": ""
+          "image": "assets/c_36eea6f59a.jpg"
         },
         {
           "id": "c_e0e73c469c",
@@ -1897,7 +1889,7 @@ window.TIER_DATA = {
           "chapter": "第七章 第二幕「死魂灵的夜曲」",
           "note": "至冬·魔神任务",
           "tier": "待定档",
-          "image": ""
+          "image": "assets/c_e0e73c469c.jpg"
         },
         {
           "id": "c_685de7572a",
@@ -1905,7 +1897,7 @@ window.TIER_DATA = {
           "chapter": "第七章 第三幕「白夜似梦初醒」",
           "note": "至冬·魔神任务",
           "tier": "待定档",
-          "image": ""
+          "image": "assets/c_685de7572a.jpg"
         },
         {
           "id": "c_27649627ae",
@@ -1913,7 +1905,7 @@ window.TIER_DATA = {
           "chapter": "第七章 第四幕「往冥府的安魂歌」",
           "note": "至冬·魔神任务",
           "tier": "待定档",
-          "image": ""
+          "image": "assets/c_27649627ae.jpg"
         },
         {
           "id": "c_563b385ee8",
@@ -1921,7 +1913,7 @@ window.TIER_DATA = {
           "chapter": "第七章 第五幕「坏灭肇始之时」",
           "note": "至冬·魔神任务",
           "tier": "待定档",
-          "image": ""
+          "image": "assets/c_563b385ee8.jpg"
         },
         {
           "id": "c_71e4d4df53",
@@ -1929,7 +1921,7 @@ window.TIER_DATA = {
           "chapter": "第七章 第六幕「寄自彼岸的昨日」",
           "note": "至冬·魔神任务",
           "tier": "待定档",
-          "image": ""
+          "image": "assets/c_71e4d4df53.jpg"
         },
         {
           "id": "c_244cd29b84",
@@ -1937,7 +1929,7 @@ window.TIER_DATA = {
           "chapter": "第七章 第七幕「致无垢的黎明」",
           "note": "至冬·魔神任务",
           "tier": "待定档",
-          "image": ""
+          "image": "assets/c_244cd29b84.jpg"
         },
         {
           "id": "c_ce15efa47b",
@@ -1945,7 +1937,7 @@ window.TIER_DATA = {
           "chapter": "第七章 第八幕「她所眷爱的世界」",
           "note": "至冬终幕（争议）",
           "tier": "待定档",
-          "image": ""
+          "image": "assets/c_ce15efa47b.jpg"
         },
         {
           "id": "c_ded2429617",
@@ -1953,7 +1945,7 @@ window.TIER_DATA = {
           "chapter": "间章 第一幕「风起鹤归」",
           "note": "魔神任务间章",
           "tier": "待定档",
-          "image": ""
+          "image": "assets/c_ded2429617.jpg"
         },
         {
           "id": "c_cd5de470aa",
@@ -1961,7 +1953,7 @@ window.TIER_DATA = {
           "chapter": "间章 第二幕「危途疑踪」",
           "note": "魔神任务间章",
           "tier": "待定档",
-          "image": ""
+          "image": "assets/c_cd5de470aa.jpg"
         },
         {
           "id": "c_e61a7b6be7",
@@ -1969,7 +1961,7 @@ window.TIER_DATA = {
           "chapter": "间章 第三幕「倾落伽蓝」",
           "note": "魔神任务间章",
           "tier": "待定档",
-          "image": ""
+          "image": "assets/c_e61a7b6be7.jpg"
         },
         {
           "id": "c_b25bba28ce",
@@ -1977,7 +1969,7 @@ window.TIER_DATA = {
           "chapter": "间章 第四幕「悖理」",
           "note": "魔神任务间章",
           "tier": "待定档",
-          "image": ""
+          "image": "assets/c_b25bba28ce.jpg"
         },
         {
           "id": "c_4c765c0587",
@@ -1985,7 +1977,7 @@ window.TIER_DATA = {
           "chapter": "序幕「空间站『黑塔』」",
           "note": "开拓任务序幕",
           "tier": "待定档",
-          "image": ""
+          "image": "assets/c_4c765c0587.jpg"
         },
         {
           "id": "c_483d3a85e2",
@@ -1993,7 +1985,7 @@ window.TIER_DATA = {
           "chapter": "第一幕 雅利洛-VI 上「于枯索的冬夜里」",
           "note": "1.0·开拓任务",
           "tier": "待定档",
-          "image": ""
+          "image": "assets/c_483d3a85e2.jpg"
         },
         {
           "id": "c_c8b6787782",
@@ -2001,7 +1993,7 @@ window.TIER_DATA = {
           "chapter": "第一幕 雅利洛-VI 下「于曈昽的骄阳下」",
           "note": "1.0·开拓任务",
           "tier": "待定档",
-          "image": ""
+          "image": "assets/c_c8b6787782.jpg"
         },
         {
           "id": "c_833feef9b5",
@@ -2009,7 +2001,7 @@ window.TIER_DATA = {
           "chapter": "第二幕 仙舟罗浮「乘槎驭风仙窟游」",
           "note": "1.x·开拓任务",
           "tier": "待定档",
-          "image": ""
+          "image": "assets/c_833feef9b5.jpg"
         },
         {
           "id": "c_b8b623683b",
@@ -2017,7 +2009,7 @@ window.TIER_DATA = {
           "chapter": "第二幕 仙舟罗浮「云树百丈蔽重楼」",
           "note": "1.x·开拓任务",
           "tier": "待定档",
-          "image": ""
+          "image": "assets/c_b8b623683b.jpg"
         },
         {
           "id": "c_e49d14ab32",
@@ -2025,7 +2017,7 @@ window.TIER_DATA = {
           "chapter": "第二幕 仙舟罗浮「金鼎灵树，穷途梼杌」",
           "note": "1.x·开拓任务",
           "tier": "待定档",
-          "image": ""
+          "image": "assets/c_e49d14ab32.jpg"
         },
         {
           "id": "c_3e304a38e4",
@@ -2033,7 +2025,7 @@ window.TIER_DATA = {
           "chapter": "第二幕 仙舟罗浮「仙骸成空，大劫有终」",
           "note": "1.x·开拓任务",
           "tier": "待定档",
-          "image": ""
+          "image": "assets/c_3e304a38e4.jpg"
         },
         {
           "id": "c_4b65e36cc0",
@@ -2041,7 +2033,7 @@ window.TIER_DATA = {
           "chapter": "第二幕 仙舟罗浮「劫波渡尽战云收」",
           "note": "1.x·开拓任务",
           "tier": "待定档",
-          "image": ""
+          "image": "assets/c_4b65e36cc0.jpg"
         },
         {
           "id": "c_2dac1a64ed",
@@ -2049,7 +2041,7 @@ window.TIER_DATA = {
           "chapter": "第三幕 匹诺康尼「喧哗与骚动」",
           "note": "2.0·开拓任务",
           "tier": "待定档",
-          "image": ""
+          "image": "assets/c_2dac1a64ed.jpg"
         },
         {
           "id": "c_27f06bb9b5",
@@ -2057,7 +2049,7 @@ window.TIER_DATA = {
           "chapter": "第三幕 匹诺康尼「鸽群中的猫」",
           "note": "2.1·开拓任务",
           "tier": "待定档",
-          "image": ""
+          "image": "assets/c_27f06bb9b5.jpg"
         },
         {
           "id": "c_7ad883196e",
@@ -2065,7 +2057,7 @@ window.TIER_DATA = {
           "chapter": "第三幕 匹诺康尼「酒店关门之后」",
           "note": "2.2·开拓任务",
           "tier": "待定档",
-          "image": ""
+          "image": "assets/c_7ad883196e.jpg"
         },
         {
           "id": "c_38522f6407",
@@ -2073,7 +2065,7 @@ window.TIER_DATA = {
           "chapter": "第三幕 匹诺康尼「然后，在第八天…」",
           "note": "2.3·开拓任务",
           "tier": "待定档",
-          "image": ""
+          "image": "assets/c_38522f6407.jpg"
         },
         {
           "id": "c_51510cb5c0",
@@ -2081,7 +2073,7 @@ window.TIER_DATA = {
           "chapter": "第三幕 匹诺康尼「记忆是梦的开场白」",
           "note": "2.3·终末任务",
           "tier": "待定档",
-          "image": ""
+          "image": "assets/c_51510cb5c0.jpg"
         },
         {
           "id": "c_3335c00d04",
@@ -2089,7 +2081,7 @@ window.TIER_DATA = {
           "chapter": "第四幕 翁法罗斯「落木逐火英雄纪」",
           "note": "3.0–3.1·开拓任务",
           "tier": "待定档",
-          "image": ""
+          "image": "assets/c_3335c00d04.jpg"
         },
         {
           "id": "c_a571ad098d",
@@ -2097,7 +2089,7 @@ window.TIER_DATA = {
           "chapter": "第四幕 翁法罗斯「走过安眠地的花丛」",
           "note": "3.2·开拓任务",
           "tier": "待定档",
-          "image": ""
+          "image": "assets/c_a571ad098d.jpg"
         },
         {
           "id": "c_e0eebbb1fd",
@@ -2105,15 +2097,7 @@ window.TIER_DATA = {
           "chapter": "第四幕 翁法罗斯「在黎明升起时坠落」",
           "note": "3.3·开拓任务",
           "tier": "待定档",
-          "image": ""
-        },
-        {
-          "id": "c_d82ff16533",
-          "game": "星穹铁道",
-          "chapter": "第四幕 翁法罗斯「因为太阳将要毁伤」",
-          "note": "3.4·开拓任务",
-          "tier": "待定档",
-          "image": ""
+          "image": "assets/c_e0eebbb1fd.jpg"
         },
         {
           "id": "c_d219fb1cfb",
@@ -2121,7 +2105,7 @@ window.TIER_DATA = {
           "chapter": "第四幕 翁法罗斯「英雄未死之前」",
           "note": "3.5·开拓任务",
           "tier": "待定档",
-          "image": ""
+          "image": "assets/c_d219fb1cfb.jpg"
         },
         {
           "id": "c_be7901c076",
@@ -2129,7 +2113,7 @@ window.TIER_DATA = {
           "chapter": "第四幕 翁法罗斯「于长夜重返大地」",
           "note": "3.6·开拓任务",
           "tier": "待定档",
-          "image": ""
+          "image": "assets/c_be7901c076.jpg"
         },
         {
           "id": "c_134ef97d01",
@@ -2137,7 +2121,7 @@ window.TIER_DATA = {
           "chapter": "第四幕 翁法罗斯「成为昨日的明天」",
           "note": "3.7·开拓任务",
           "tier": "待定档",
-          "image": ""
+          "image": "assets/c_134ef97d01.jpg"
         },
         {
           "id": "c_5e137501df",
@@ -2145,7 +2129,7 @@ window.TIER_DATA = {
           "chapter": "第四幕 翁法罗斯「英雄啊，归以凡身向侵晨」",
           "note": "3.x·收束",
           "tier": "待定档",
-          "image": ""
+          "image": "assets/c_5e137501df.jpg"
         },
         {
           "id": "c_99f447fdad",
@@ -2153,7 +2137,7 @@ window.TIER_DATA = {
           "chapter": "第五幕 二相乐园「欢迎来到乐园」",
           "note": "4.0·开拓任务",
           "tier": "待定档",
-          "image": ""
+          "image": "assets/c_99f447fdad.jpg"
         },
         {
           "id": "c_c624f256de",
@@ -2161,7 +2145,7 @@ window.TIER_DATA = {
           "chapter": "第五幕 二相乐园「献给破晓的失控」",
           "note": "4.1·开拓任务",
           "tier": "待定档",
-          "image": ""
+          "image": "assets/c_c624f256de.jpg"
         },
         {
           "id": "c_4e22b94b14",
@@ -2169,7 +2153,7 @@ window.TIER_DATA = {
           "chapter": "第五幕 二相乐园「如是，众生欢笑不已」",
           "note": "4.2·开拓任务",
           "tier": "待定档",
-          "image": ""
+          "image": "assets/c_4e22b94b14.jpg"
         },
         {
           "id": "c_baa4dddd4b",
@@ -2177,7 +2161,7 @@ window.TIER_DATA = {
           "chapter": "第五幕 二相乐园「鸣的锣，响的钹」",
           "note": "4.3·开拓任务",
           "tier": "待定档",
-          "image": ""
+          "image": "assets/c_baa4dddd4b.jpg"
         },
         {
           "id": "c_419c249486",
@@ -2185,7 +2169,7 @@ window.TIER_DATA = {
           "chapter": "第五幕 二相乐园「鸣笛于归寂之时」",
           "note": "4.4·开拓任务",
           "tier": "待定档",
-          "image": ""
+          "image": "assets/c_419c249486.jpg"
         },
         {
           "id": "c_3147919791",
@@ -2193,7 +2177,7 @@ window.TIER_DATA = {
           "chapter": "第五幕 二相乐园「挥掷千星的筹码」",
           "note": "4.5·开拓任务",
           "tier": "待定档",
-          "image": ""
+          "image": "assets/c_3147919791.jpg"
         },
         {
           "id": "c_5cd928bd45",
@@ -2201,7 +2185,7 @@ window.TIER_DATA = {
           "chapter": "第五幕 二相乐园「月升之前，与兽共舞」",
           "note": "4.6·开拓任务",
           "tier": "待定档",
-          "image": ""
+          "image": "assets/c_5cd928bd45.jpg"
         },
         {
           "id": "c_d484fd821c",
@@ -2209,15 +2193,7 @@ window.TIER_DATA = {
           "chapter": "第五幕 二相乐园「此刻，将群星付之一笑」",
           "note": "4.7·开拓任务",
           "tier": "待定档",
-          "image": ""
-        },
-        {
-          "id": "c_72748ed67d",
-          "game": "星穹铁道",
-          "chapter": "第五幕 二相乐园「来自胶卷的旅客」",
-          "note": "4.8·开拓任务",
-          "tier": "待定档",
-          "image": ""
+          "image": "assets/c_d484fd821c.jpg"
         },
         {
           "id": "c_5d872ee475",
@@ -2225,7 +2201,7 @@ window.TIER_DATA = {
           "chapter": "1.2「天上月华人如愿」",
           "note": "1.x 过渡版本",
           "tier": "待定档",
-          "image": ""
+          "image": "assets/c_5d872ee475.jpg"
         },
         {
           "id": "c_b0c3ee77bc",
@@ -2233,7 +2209,7 @@ window.TIER_DATA = {
           "chapter": "1.4「暗夜叩响白昼之门」",
           "note": "椿·黑海岸前夜",
           "tier": "待定档",
-          "image": ""
+          "image": "assets/c_b0c3ee77bc.jpg"
         },
         {
           "id": "c_3837375316",
@@ -2241,7 +2217,7 @@ window.TIER_DATA = {
           "chapter": "2.0「致缄默以欢歌」",
           "note": "黎那汐塔开篇",
           "tier": "待定档",
-          "image": ""
+          "image": "assets/c_3837375316.jpg"
         },
         {
           "id": "c_16001edafc",
@@ -2249,7 +2225,7 @@ window.TIER_DATA = {
           "chapter": "2.1「飞鸟轻鸣，浪涛欢唱」",
           "note": "黎那汐塔·群岛",
           "tier": "待定档",
-          "image": ""
+          "image": "assets/c_16001edafc.jpg"
         },
         {
           "id": "c_7fb8d38624",
@@ -2257,7 +2233,7 @@ window.TIER_DATA = {
           "chapter": "2.3「焰行夏曲庆团圆」",
           "note": "周年庆活动向",
           "tier": "待定档",
-          "image": ""
+          "image": "assets/c_7fb8d38624.jpg"
         },
         {
           "id": "c_3127d855e9",
@@ -2265,7 +2241,7 @@ window.TIER_DATA = {
           "chapter": "3.2「于影中启明的决心」",
           "note": "拉海洛第三章第四幕",
           "tier": "待定档",
-          "image": ""
+          "image": "assets/c_3127d855e9.jpg"
         },
         {
           "id": "c_d38b037f7c",
@@ -2273,7 +2249,7 @@ window.TIER_DATA = {
           "chapter": "3.4「未选择的梦」",
           "note": "主线·洛瑟菈",
           "tier": "待定档",
-          "image": ""
+          "image": "assets/c_d38b037f7c.jpg"
         },
         {
           "id": "c_54dc8279fd",
@@ -2281,7 +2257,7 @@ window.TIER_DATA = {
           "chapter": "3.5「遗音扶剑，荡梦而歌」",
           "note": "瑝珑·梦州篇开篇",
           "tier": "待定档",
-          "image": ""
+          "image": "assets/c_54dc8279fd.jpg"
         },
         {
           "id": "c_da1531d212",
@@ -2289,15 +2265,7 @@ window.TIER_DATA = {
           "chapter": "3.6「蜃云灯影，凡尘剑心」",
           "note": "梦州篇",
           "tier": "待定档",
-          "image": ""
-        },
-        {
-          "id": "c_09013db233",
-          "game": "鸣潮",
-          "chapter": "4.0「归于暮乡的旧痂」",
-          "note": "新联邦开篇（2026-12）",
-          "tier": "待定档",
-          "image": ""
+          "image": "assets/c_da1531d212.jpg"
         },
         {
           "id": "c_9e39f5f921",
@@ -2305,7 +2273,7 @@ window.TIER_DATA = {
           "chapter": "序章「此即明日」",
           "note": "主线序幕",
           "tier": "待定档",
-          "image": ""
+          "image": "assets/c_9e39f5f921.jpg"
         },
         {
           "id": "c_658c0a693c",
@@ -2313,7 +2281,7 @@ window.TIER_DATA = {
           "chapter": "第一章「在我们的时代里」",
           "note": "1.0 主线",
           "tier": "待定档",
-          "image": ""
+          "image": "assets/c_658c0a693c.jpg"
         },
         {
           "id": "c_4e5124e374",
@@ -2321,7 +2289,7 @@ window.TIER_DATA = {
           "chapter": "第二章「夜色温柔」",
           "note": "1.0 主线",
           "tier": "待定档",
-          "image": ""
+          "image": "assets/c_4e5124e374.jpg"
         },
         {
           "id": "c_41e0a24fcd",
@@ -2329,7 +2297,7 @@ window.TIER_DATA = {
           "chapter": "第三章「故事一无所有」",
           "note": "1.0 主线",
           "tier": "待定档",
-          "image": ""
+          "image": "assets/c_41e0a24fcd.jpg"
         },
         {
           "id": "c_f4b211a489",
@@ -2337,7 +2305,7 @@ window.TIER_DATA = {
           "chapter": "第四章「老虎的金黄」",
           "note": "1.0 主线",
           "tier": "待定档",
-          "image": ""
+          "image": "assets/c_f4b211a489.jpg"
         },
         {
           "id": "c_4304eda844",
@@ -2345,7 +2313,7 @@ window.TIER_DATA = {
           "chapter": "第八章「忧郁的热带」",
           "note": "2.0 主线",
           "tier": "待定档",
-          "image": ""
+          "image": "assets/c_4304eda844.jpg"
         },
         {
           "id": "c_1d69f510bb",
@@ -2353,7 +2321,7 @@ window.TIER_DATA = {
           "chapter": "第十章「复乐园」",
           "note": "2.x 主线",
           "tier": "待定档",
-          "image": ""
+          "image": "assets/c_1d69f510bb.jpg"
         },
         {
           "id": "c_73ee3d69e8",
@@ -2361,7 +2329,7 @@ window.TIER_DATA = {
           "chapter": "第十一章「行于漫漫长路上」",
           "note": "3.0 主线",
           "tier": "待定档",
-          "image": ""
+          "image": "assets/c_73ee3d69e8.jpg"
         },
         {
           "id": "c_7979dcbc40",
@@ -2369,7 +2337,7 @@ window.TIER_DATA = {
           "chapter": "第十三章「他者的悲哀」",
           "note": "3.x 主线",
           "tier": "待定档",
-          "image": ""
+          "image": "assets/c_7979dcbc40.jpg"
         },
         {
           "id": "c_bb48cba852",
@@ -2377,7 +2345,7 @@ window.TIER_DATA = {
           "chapter": "第十四章「应门者」",
           "note": "4.0 主线",
           "tier": "待定档",
-          "image": ""
+          "image": "assets/c_bb48cba852.jpg"
         },
         {
           "id": "c_cf4d7d6b16",
@@ -2385,7 +2353,7 @@ window.TIER_DATA = {
           "chapter": "第十五章「荒野或仙境」",
           "note": "2026 主线",
           "tier": "待定档",
-          "image": ""
+          "image": "assets/c_cf4d7d6b16.jpg"
         },
         {
           "id": "c_35ab712d51",
@@ -2393,7 +2361,7 @@ window.TIER_DATA = {
           "chapter": "序章「兔与绳」",
           "note": "第一季·开端",
           "tier": "待定档",
-          "image": ""
+          "image": "assets/c_35ab712d51.jpg"
         },
         {
           "id": "c_324c3ea143",
@@ -2401,7 +2369,7 @@ window.TIER_DATA = {
           "chapter": "第一章「猫的失物」",
           "note": "第一季",
           "tier": "待定档",
-          "image": ""
+          "image": "assets/c_324c3ea143.jpg"
         },
         {
           "id": "c_7a1d2cb594",
@@ -2409,7 +2377,7 @@ window.TIER_DATA = {
           "chapter": "第二章「在空洞的中心呼唤……?」",
           "note": "第一季",
           "tier": "待定档",
-          "image": ""
+          "image": "assets/c_7a1d2cb594.jpg"
         },
         {
           "id": "c_13a9be7f0e",
@@ -2417,7 +2385,7 @@ window.TIER_DATA = {
           "chapter": "第三章「危楼夜寻踪」",
           "note": "第一季",
           "tier": "待定档",
-          "image": ""
+          "image": "assets/c_13a9be7f0e.jpg"
         },
         {
           "id": "c_0c712af7b2",
@@ -2425,7 +2393,7 @@ window.TIER_DATA = {
           "chapter": "第四章「火狱骑行」",
           "note": "1.3·第一季",
           "tier": "待定档",
-          "image": ""
+          "image": "assets/c_0c712af7b2.jpg"
         },
         {
           "id": "c_318dc940dd",
@@ -2433,7 +2401,7 @@ window.TIER_DATA = {
           "chapter": "第二季第一章 2.0「云霞同归处」",
           "note": "2.0·第二季开篇",
           "tier": "待定档",
-          "image": ""
+          "image": "assets/c_318dc940dd.jpg"
         },
         {
           "id": "c_f9a6aa0418",
@@ -2441,15 +2409,7 @@ window.TIER_DATA = {
           "chapter": "第二季第二章 2.1「迟吟的浪涌」",
           "note": "2.1·第二季",
           "tier": "待定档",
-          "image": ""
-        },
-        {
-          "id": "c_e23f929d2b",
-          "game": "绝区零",
-          "chapter": "第二季第三章 2.2「不要温和地走入那良夜」",
-          "note": "2.2·第二季",
-          "tier": "待定档",
-          "image": ""
+          "image": "assets/c_f9a6aa0418.jpg"
         },
         {
           "id": "c_a518dbe1f2",
@@ -2457,7 +2417,7 @@ window.TIER_DATA = {
           "chapter": "第二季第四章 2.3「可曾记得梦」",
           "note": "2.3·第二季",
           "tier": "待定档",
-          "image": ""
+          "image": "assets/c_a518dbe1f2.jpg"
         },
         {
           "id": "c_56562efb11",
@@ -2465,15 +2425,7 @@ window.TIER_DATA = {
           "chapter": "第二季第五章 2.4「将临未抵的深渊」",
           "note": "2.4·第二季",
           "tier": "待定档",
-          "image": ""
-        },
-        {
-          "id": "c_7157bf3d13",
-          "game": "绝区零",
-          "chapter": "第二季第六章 2.5「微光引灯时」",
-          "note": "2.5·第二季（争议）",
-          "tier": "待定档",
-          "image": ""
+          "image": "assets/c_56562efb11.jpg"
         },
         {
           "id": "c_0b30ce1be9",
@@ -2481,7 +2433,7 @@ window.TIER_DATA = {
           "chapter": "第二季·尾音 2.6「新·艾利都日落时」",
           "note": "2.6·第二季收束",
           "tier": "待定档",
-          "image": ""
+          "image": "assets/c_0b30ce1be9.jpg"
         },
         {
           "id": "c_6778865330",
@@ -2489,7 +2441,7 @@ window.TIER_DATA = {
           "chapter": "第三季第一章 3.0「某个梦游者的自白」",
           "note": "3.0·第三季开篇",
           "tier": "待定档",
-          "image": ""
+          "image": "assets/c_6778865330.jpg"
         },
         {
           "id": "c_8c71613dcb",
@@ -2497,7 +2449,7 @@ window.TIER_DATA = {
           "chapter": "第三季第二章 3.1「漫长的告别」",
           "note": "3.1·第三季",
           "tier": "待定档",
-          "image": ""
+          "image": "assets/c_8c71613dcb.jpg"
         },
         {
           "id": "c_d5cd5f4768",
@@ -2505,7 +2457,7 @@ window.TIER_DATA = {
           "chapter": "第三季第四章 3.3「重返天空的旅程」",
           "note": "3.3·第三季",
           "tier": "待定档",
-          "image": ""
+          "image": "assets/c_d5cd5f4768.jpg"
         },
         {
           "id": "c_94bd8aab17",
@@ -2513,7 +2465,7 @@ window.TIER_DATA = {
           "chapter": "第三季第五章 3.4「长日终尽」",
           "note": "3.4·第三季（2026-12）",
           "tier": "待定档",
-          "image": ""
+          "image": "assets/c_94bd8aab17.jpg"
         },
         {
           "id": "c_8140954e02",
@@ -2521,7 +2473,7 @@ window.TIER_DATA = {
           "chapter": "Vol.1 第1章「对策委员会奇妙的一天」",
           "note": "阿拜多斯篇",
           "tier": "待定档",
-          "image": ""
+          "image": "assets/c_8140954e02.jpg"
         },
         {
           "id": "c_8d8fbc343a",
@@ -2529,7 +2481,7 @@ window.TIER_DATA = {
           "chapter": "Vol.1 第2章「遗失的与没有被放弃的东西」",
           "note": "阿拜多斯篇",
           "tier": "待定档",
-          "image": ""
+          "image": "assets/c_8d8fbc343a.jpg"
         },
         {
           "id": "c_e37b3e8939",
@@ -2537,7 +2489,7 @@ window.TIER_DATA = {
           "chapter": "Vol.1 第3章「梦留下的足迹」",
           "note": "阿拜多斯篇",
           "tier": "待定档",
-          "image": ""
+          "image": "assets/c_e37b3e8939.jpg"
         },
         {
           "id": "c_143a8d8ecc",
@@ -2545,7 +2497,7 @@ window.TIER_DATA = {
           "chapter": "Vol.2 第1章「复古式浪漫」",
           "note": "游戏开发部篇",
           "tier": "待定档",
-          "image": ""
+          "image": "assets/c_143a8d8ecc.jpg"
         },
         {
           "id": "c_090dd5d3fd",
@@ -2553,7 +2505,7 @@ window.TIER_DATA = {
           "chapter": "Vol.2 第2章「友情、勇气与光的浪漫」",
           "note": "游戏开发部篇",
           "tier": "待定档",
-          "image": ""
+          "image": "assets/c_090dd5d3fd.jpg"
         },
         {
           "id": "c_a74ad323e9",
@@ -2561,7 +2513,7 @@ window.TIER_DATA = {
           "chapter": "Vol.3 第1章「补课部，正式开始！」",
           "note": "伊甸园条约篇",
           "tier": "待定档",
-          "image": ""
+          "image": "assets/c_a74ad323e9.jpg"
         },
         {
           "id": "c_2ca21b9965",
@@ -2569,7 +2521,7 @@ window.TIER_DATA = {
           "chapter": "Vol.3 第2章「无法证明的命题」",
           "note": "伊甸园条约篇",
           "tier": "待定档",
-          "image": ""
+          "image": "assets/c_2ca21b9965.jpg"
         },
         {
           "id": "c_1d5a21428e",
@@ -2577,7 +2529,7 @@ window.TIER_DATA = {
           "chapter": "Vol.3 第3章「我们的故事」",
           "note": "伊甸园条约篇",
           "tier": "待定档",
-          "image": ""
+          "image": "assets/c_1d5a21428e.jpg"
         },
         {
           "id": "c_e327ad8703",
@@ -2585,7 +2537,7 @@ window.TIER_DATA = {
           "chapter": "Vol.3 第4章「献予泯没众神的垂怜经」",
           "note": "伊甸园条约篇",
           "tier": "待定档",
-          "image": ""
+          "image": "assets/c_e327ad8703.jpg"
         },
         {
           "id": "c_88f9096171",
@@ -2593,7 +2545,7 @@ window.TIER_DATA = {
           "chapter": "Vol.4 第1章「RABBIT小队，作战开始！」",
           "note": "卡班诺的兔子篇",
           "tier": "待定档",
-          "image": ""
+          "image": "assets/c_88f9096171.jpg"
         },
         {
           "id": "c_cf60dab930",
@@ -2601,7 +2553,7 @@ window.TIER_DATA = {
           "chapter": "Vol.4 第2章「我们是RABBIT小队！」",
           "note": "卡班诺的兔子篇",
           "tier": "待定档",
-          "image": ""
+          "image": "assets/c_cf60dab930.jpg"
         },
         {
           "id": "c_1169c47dfb",
@@ -2609,7 +2561,7 @@ window.TIER_DATA = {
           "chapter": "Vol.5 第1章「等待绽放之日」",
           "note": "百花缭乱篇",
           "tier": "待定档",
-          "image": ""
+          "image": "assets/c_1169c47dfb.jpg"
         },
         {
           "id": "c_13b6b68ab4",
@@ -2617,7 +2569,7 @@ window.TIER_DATA = {
           "chapter": "Vol.5 第2章「致独自努力绽放的你」",
           "note": "百花缭乱篇",
           "tier": "待定档",
-          "image": ""
+          "image": "assets/c_13b6b68ab4.jpg"
         },
         {
           "id": "c_f40949ebda",
@@ -2625,7 +2577,7 @@ window.TIER_DATA = {
           "chapter": "最终篇 第1章「夏莱争夺战」",
           "note": "最终篇",
           "tier": "待定档",
-          "image": ""
+          "image": "assets/c_f40949ebda.jpg"
         },
         {
           "id": "c_16db66a911",
@@ -2633,7 +2585,7 @@ window.TIER_DATA = {
           "chapter": "最终篇 第2章「虚妄圣所攻略战」",
           "note": "最终篇",
           "tier": "待定档",
-          "image": ""
+          "image": "assets/c_16db66a911.jpg"
         },
         {
           "id": "c_afded0660d",
@@ -2641,7 +2593,7 @@ window.TIER_DATA = {
           "chapter": "最终篇 第3章「阿特拉哈西斯方舟占领战」",
           "note": "最终篇",
           "tier": "待定档",
-          "image": ""
+          "image": "assets/c_afded0660d.jpg"
         },
         {
           "id": "c_f942e8df57",
@@ -2649,7 +2601,7 @@ window.TIER_DATA = {
           "chapter": "最终篇 第4章「弗雷纳帕提斯决战」",
           "note": "最终篇",
           "tier": "待定档",
-          "image": ""
+          "image": "assets/c_f942e8df57.jpg"
         },
         {
           "id": "c_bcac605dd6",
@@ -2657,7 +2609,7 @@ window.TIER_DATA = {
           "chapter": "Ex.神名十文字篇 第1章「Snake of Wisdom」",
           "note": "Ex 篇",
           "tier": "待定档",
-          "image": ""
+          "image": "assets/c_bcac605dd6.jpg"
         },
         {
           "id": "c_ae0dfa72cc",
@@ -2665,7 +2617,7 @@ window.TIER_DATA = {
           "chapter": "Ex.神名十文字篇 第2章「Flaming Sword」",
           "note": "Ex 篇",
           "tier": "待定档",
-          "image": ""
+          "image": "assets/c_ae0dfa72cc.jpg"
         },
         {
           "id": "c_5d96886d38",
@@ -2673,7 +2625,7 @@ window.TIER_DATA = {
           "chapter": "Ex.神名十文字篇 第3章「合一之空」",
           "note": "Ex 篇",
           "tier": "待定档",
-          "image": ""
+          "image": "assets/c_5d96886d38.jpg"
         },
         {
           "id": "c_c9546d5c5b",
@@ -2681,7 +2633,7 @@ window.TIER_DATA = {
           "chapter": "Vol.6 第1章「Sights Beyond the Boundary」",
           "note": "逝去时光的圣歌",
           "tier": "待定档",
-          "image": ""
+          "image": "assets/c_c9546d5c5b.jpg"
         },
         {
           "id": "c_2f4b93aa2c",
@@ -2689,7 +2641,7 @@ window.TIER_DATA = {
           "chapter": "Vol.6 第2章「Saying Goodbye to Yesterday」",
           "note": "逝去时光的圣歌",
           "tier": "待定档",
-          "image": ""
+          "image": "assets/c_2f4b93aa2c.jpg"
         },
         {
           "id": "c_54b74b2afb",
@@ -2697,7 +2649,7 @@ window.TIER_DATA = {
           "chapter": "Vol.6 第3章「Ecclesia for the Future Left Behind」",
           "note": "逝去时光的圣歌",
           "tier": "待定档",
-          "image": ""
+          "image": "assets/c_54b74b2afb.jpg"
         },
         {
           "id": "c_e3be61e907",
@@ -2705,7 +2657,7 @@ window.TIER_DATA = {
           "chapter": "第二部 序章",
           "note": "Act 2·2026",
           "tier": "待定档",
-          "image": ""
+          "image": "assets/c_e3be61e907.jpg"
         },
         {
           "id": "c_881c345ec6",
@@ -2713,7 +2665,7 @@ window.TIER_DATA = {
           "chapter": "第二部 Vol.0 第1章「On A Spring Day When Almond Blossoms Bloom」",
           "note": "联邦学生会篇",
           "tier": "待定档",
-          "image": ""
+          "image": "assets/c_881c345ec6.jpg"
         },
         {
           "id": "c_07eccf1629",
@@ -2721,7 +2673,7 @@ window.TIER_DATA = {
           "chapter": "第二部 Ex. 第1章「正午的阳炎」",
           "note": "Lore Pursuit 篇",
           "tier": "待定档",
-          "image": ""
+          "image": "assets/c_07eccf1629.jpg"
         },
         {
           "id": "c_aceaff11cc",
@@ -2729,7 +2681,7 @@ window.TIER_DATA = {
           "chapter": "第二部 Ex. 第2章「潜藏于铁桶中的东西」",
           "note": "Lore Pursuit 篇",
           "tier": "待定档",
-          "image": ""
+          "image": "assets/c_aceaff11cc.jpg"
         },
         {
           "id": "c_a6fe9605e4",
@@ -2737,7 +2689,7 @@ window.TIER_DATA = {
           "chapter": "第二部 Vol.1 第1章「Make Gehenna Great Again」",
           "note": "炎与影篇",
           "tier": "待定档",
-          "image": ""
+          "image": "assets/c_a6fe9605e4.jpg"
         },
         {
           "id": "c_da6eace316",
@@ -2745,7 +2697,7 @@ window.TIER_DATA = {
           "chapter": "第二部 Vol.1 第2章「We Who Become Flames」",
           "note": "炎与影篇",
           "tier": "待定档",
-          "image": ""
+          "image": "assets/c_da6eace316.jpg"
         },
         {
           "id": "c_a0c36dfcb5",
@@ -2753,7 +2705,7 @@ window.TIER_DATA = {
           "chapter": "第二部 Vol.2 第1章「映入眼中的水平线」",
           "note": "2026-09 最新",
           "tier": "待定档",
-          "image": ""
+          "image": "assets/c_a0c36dfcb5.jpg"
         },
         {
           "id": "c_6f752e7eae",
@@ -2761,7 +2713,7 @@ window.TIER_DATA = {
           "chapter": "Canto I「The Outcast」",
           "note": "第一部·开局",
           "tier": "待定档",
-          "image": ""
+          "image": "assets/c_6f752e7eae.jpg"
         },
         {
           "id": "c_9ee42b2c76",
@@ -2769,7 +2721,7 @@ window.TIER_DATA = {
           "chapter": "Canto II「The Unloving」",
           "note": "开局·世界观建立",
           "tier": "待定档",
-          "image": ""
+          "image": "assets/c_9ee42b2c76.jpg"
         },
         {
           "id": "c_766f8409ad",
@@ -2777,7 +2729,7 @@ window.TIER_DATA = {
           "chapter": "序章「走向灭亡的世界与入队仪式」",
           "note": "序章",
           "tier": "待定档",
-          "image": ""
+          "image": "assets/c_766f8409ad.jpg"
         },
         {
           "id": "c_a37a688e36",
@@ -2785,7 +2737,7 @@ window.TIER_DATA = {
           "chapter": "第3章「创造出来的手指和稻穗之海」",
           "note": "第3章·30G",
           "tier": "待定档",
-          "image": ""
+          "image": "assets/c_a37a688e36.jpg"
         },
         {
           "id": "c_dcb87d8f71",
@@ -2793,7 +2745,7 @@ window.TIER_DATA = {
           "chapter": "第4章前篇「各自的选择和新的早晨」",
           "note": "第4章前篇",
           "tier": "待定档",
-          "image": ""
+          "image": "assets/c_dcb87d8f71.jpg"
         },
         {
           "id": "c_f88468bd8d",
@@ -2801,7 +2753,7 @@ window.TIER_DATA = {
           "chapter": "断章I「遥远的海色」",
           "note": "断章",
           "tier": "待定档",
-          "image": ""
+          "image": "assets/c_f88468bd8d.jpg"
         },
         {
           "id": "c_b9c6eb723d",
@@ -2809,7 +2761,7 @@ window.TIER_DATA = {
           "chapter": "第4章后篇「结冻的气息和爆发的感情」",
           "note": "第4章后篇，双线叙事",
           "tier": "待定档",
-          "image": ""
+          "image": "assets/c_b9c6eb723d.jpg"
         },
         {
           "id": "c_2cd58f30ca",
@@ -2817,7 +2769,7 @@ window.TIER_DATA = {
           "chapter": "序章",
           "note": "主线起点",
           "tier": "待定档",
-          "image": ""
+          "image": "assets/c_2cd58f30ca.jpg"
         },
         {
           "id": "c_117d2bceb0",
@@ -2825,7 +2777,7 @@ window.TIER_DATA = {
           "chapter": "01 涂鸦艺术",
           "note": "主线01",
           "tier": "待定档",
-          "image": ""
+          "image": "assets/c_117d2bceb0.jpg"
         },
         {
           "id": "c_e523e0c80f",
@@ -2833,7 +2785,7 @@ window.TIER_DATA = {
           "chapter": "02 苦刑之旅",
           "note": "主线02",
           "tier": "待定档",
-          "image": ""
+          "image": "assets/c_e523e0c80f.jpg"
         },
         {
           "id": "c_2479538bb3",
@@ -2841,7 +2793,7 @@ window.TIER_DATA = {
           "chapter": "03 终末展览",
           "note": "主线03",
           "tier": "待定档",
-          "image": ""
+          "image": "assets/c_2479538bb3.jpg"
         },
         {
           "id": "c_f207f7d01f",
@@ -2849,7 +2801,7 @@ window.TIER_DATA = {
           "chapter": "04 遗忘黄沙",
           "note": "主线04",
           "tier": "待定档",
-          "image": ""
+          "image": "assets/c_f207f7d01f.jpg"
         },
         {
           "id": "c_24d9ab119f",
@@ -2857,7 +2809,7 @@ window.TIER_DATA = {
           "chapter": "05 破碎幻影",
           "note": "主线05",
           "tier": "待定档",
-          "image": ""
+          "image": "assets/c_24d9ab119f.jpg"
         },
         {
           "id": "c_05ed764b3b",
@@ -2865,7 +2817,7 @@ window.TIER_DATA = {
           "chapter": "06 合金浸染",
           "note": "主线06",
           "tier": "待定档",
-          "image": ""
+          "image": "assets/c_05ed764b3b.jpg"
         },
         {
           "id": "c_bd82207737",
@@ -2873,7 +2825,7 @@ window.TIER_DATA = {
           "chapter": "07 逆元坍塌",
           "note": "主线07",
           "tier": "待定档",
-          "image": ""
+          "image": "assets/c_bd82207737.jpg"
         },
         {
           "id": "c_e1c48ef3db",
@@ -2881,7 +2833,7 @@ window.TIER_DATA = {
           "chapter": "08 噬暗",
           "note": "主线08",
           "tier": "待定档",
-          "image": ""
+          "image": "assets/c_e1c48ef3db.jpg"
         },
         {
           "id": "c_e84cd9fced",
@@ -2889,7 +2841,7 @@ window.TIER_DATA = {
           "chapter": "09 黑星坠落",
           "note": "主线09",
           "tier": "待定档",
-          "image": ""
+          "image": "assets/c_e84cd9fced.jpg"
         },
         {
           "id": "c_7e875a9d24",
@@ -2897,7 +2849,7 @@ window.TIER_DATA = {
           "chapter": "10 永久列车",
           "note": "主线10",
           "tier": "待定档",
-          "image": ""
+          "image": "assets/c_7e875a9d24.jpg"
         },
         {
           "id": "c_d756367c6a",
@@ -2905,7 +2857,7 @@ window.TIER_DATA = {
           "chapter": "11 九龙夜航",
           "note": "主线11",
           "tier": "待定档",
-          "image": ""
+          "image": "assets/c_d756367c6a.jpg"
         },
         {
           "id": "c_4210d566f9",
@@ -2913,7 +2865,7 @@ window.TIER_DATA = {
           "chapter": "12 九龙环城",
           "note": "主线12",
           "tier": "待定档",
-          "image": ""
+          "image": "assets/c_4210d566f9.jpg"
         },
         {
           "id": "c_98d41e4387",
@@ -2921,7 +2873,7 @@ window.TIER_DATA = {
           "chapter": "13 终焉福音",
           "note": "主线13",
           "tier": "待定档",
-          "image": ""
+          "image": "assets/c_98d41e4387.jpg"
         },
         {
           "id": "c_bfbc5b5673",
@@ -2929,7 +2881,7 @@ window.TIER_DATA = {
           "chapter": "14 视线囚笼",
           "note": "主线14",
           "tier": "待定档",
-          "image": ""
+          "image": "assets/c_bfbc5b5673.jpg"
         },
         {
           "id": "c_233e4370f3",
@@ -2937,7 +2889,7 @@ window.TIER_DATA = {
           "chapter": "15 绝海星火",
           "note": "主线15",
           "tier": "待定档",
-          "image": ""
+          "image": "assets/c_233e4370f3.jpg"
         },
         {
           "id": "c_c21c43ff3e",
@@ -2945,7 +2897,7 @@ window.TIER_DATA = {
           "chapter": "16 永夜胎动",
           "note": "主线16",
           "tier": "待定档",
-          "image": ""
+          "image": "assets/c_c21c43ff3e.jpg"
         },
         {
           "id": "c_12b3d1b765",
@@ -2953,7 +2905,7 @@ window.TIER_DATA = {
           "chapter": "18 曙星致意",
           "note": "主线18",
           "tier": "待定档",
-          "image": ""
+          "image": "assets/c_12b3d1b765.jpg"
         },
         {
           "id": "c_a27162b35d",
@@ -2961,7 +2913,7 @@ window.TIER_DATA = {
           "chapter": "19 空晓界限",
           "note": "主线19",
           "tier": "待定档",
-          "image": ""
+          "image": "assets/c_a27162b35d.jpg"
         },
         {
           "id": "c_1001385e50",
@@ -2969,7 +2921,7 @@ window.TIER_DATA = {
           "chapter": "20 烬海异途",
           "note": "主线20",
           "tier": "待定档",
-          "image": ""
+          "image": "assets/c_1001385e50.jpg"
         },
         {
           "id": "c_21f6d914b0",
@@ -2977,7 +2929,7 @@ window.TIER_DATA = {
           "chapter": "22 创绘映想",
           "note": "主线22",
           "tier": "待定档",
-          "image": ""
+          "image": "assets/c_21f6d914b0.jpg"
         },
         {
           "id": "c_6f18b2300d",
@@ -2985,7 +2937,7 @@ window.TIER_DATA = {
           "chapter": "23 凛桎鸣渊",
           "note": "主线23",
           "tier": "待定档",
-          "image": ""
+          "image": "assets/c_6f18b2300d.jpg"
         },
         {
           "id": "c_d82cbe4be8",
@@ -2993,7 +2945,7 @@ window.TIER_DATA = {
           "chapter": "24 萦森歧路",
           "note": "主线24",
           "tier": "待定档",
-          "image": ""
+          "image": "assets/c_d82cbe4be8.jpg"
         },
         {
           "id": "c_6190f065cd",
@@ -3001,7 +2953,7 @@ window.TIER_DATA = {
           "chapter": "25 爝火长明",
           "note": "主线25",
           "tier": "待定档",
-          "image": ""
+          "image": "assets/c_6190f065cd.jpg"
         },
         {
           "id": "c_3fa30ffb24",
@@ -3009,7 +2961,7 @@ window.TIER_DATA = {
           "chapter": "28 络勾陈",
           "note": "主线28",
           "tier": "待定档",
-          "image": ""
+          "image": "assets/c_3fa30ffb24.jpg"
         },
         {
           "id": "c_b96bbf3e3b",
@@ -3017,7 +2969,7 @@ window.TIER_DATA = {
           "chapter": "29 源解信标",
           "note": "主线29",
           "tier": "待定档",
-          "image": ""
+          "image": "assets/c_b96bbf3e3b.jpg"
         },
         {
           "id": "c_20ac2fc28d",
@@ -3025,7 +2977,7 @@ window.TIER_DATA = {
           "chapter": "30 镜像星尘",
           "note": "主线30",
           "tier": "待定档",
-          "image": ""
+          "image": "assets/c_20ac2fc28d.jpg"
         },
         {
           "id": "c_382c0d984f",
@@ -3033,7 +2985,7 @@ window.TIER_DATA = {
           "chapter": "31 剪身成蝶",
           "note": "主线31",
           "tier": "待定档",
-          "image": ""
+          "image": "assets/c_382c0d984f.jpg"
         },
         {
           "id": "c_2a5bbe488d",
@@ -3041,7 +2993,7 @@ window.TIER_DATA = {
           "chapter": "32 遥行循星",
           "note": "主线32",
           "tier": "待定档",
-          "image": ""
+          "image": "assets/c_2a5bbe488d.jpg"
         },
         {
           "id": "c_75ccd5c255",
@@ -3049,7 +3001,7 @@ window.TIER_DATA = {
           "chapter": "33 锈夜逐光",
           "note": "主线33",
           "tier": "待定档",
-          "image": ""
+          "image": "assets/c_75ccd5c255.jpg"
         },
         {
           "id": "c_ccd7bcdde9",
@@ -3057,7 +3009,7 @@ window.TIER_DATA = {
           "chapter": "34 梦赴光寥之乡",
           "note": "主线34",
           "tier": "待定档",
-          "image": ""
+          "image": "assets/c_ccd7bcdde9.jpg"
         },
         {
           "id": "c_c90c3be2b6",
@@ -3065,7 +3017,7 @@ window.TIER_DATA = {
           "chapter": "35 覆海离声",
           "note": "主线35",
           "tier": "待定档",
-          "image": ""
+          "image": "assets/c_c90c3be2b6.jpg"
         },
         {
           "id": "c_6e6cdc0a53",
@@ -3073,7 +3025,7 @@ window.TIER_DATA = {
           "chapter": "36 溯梦归途",
           "note": "主线36",
           "tier": "待定档",
-          "image": ""
+          "image": "assets/c_6e6cdc0a53.jpg"
         },
         {
           "id": "c_42de5cb907",
@@ -3081,7 +3033,7 @@ window.TIER_DATA = {
           "chapter": "37 眠于厄寐之境",
           "note": "主线37",
           "tier": "待定档",
-          "image": ""
+          "image": "assets/c_42de5cb907.jpg"
         },
         {
           "id": "c_415f325503",
@@ -3089,7 +3041,7 @@ window.TIER_DATA = {
           "chapter": "38 推想视限",
           "note": "主线38",
           "tier": "待定档",
-          "image": ""
+          "image": "assets/c_415f325503.jpg"
         },
         {
           "id": "c_9403f0b00d",
@@ -3097,7 +3049,7 @@ window.TIER_DATA = {
           "chapter": "39 冬冕的凋亡",
           "note": "主线39",
           "tier": "待定档",
-          "image": ""
+          "image": "assets/c_9403f0b00d.jpg"
         },
         {
           "id": "c_14fb5e25d5",
@@ -3105,15 +3057,7 @@ window.TIER_DATA = {
           "chapter": "44 流光抛诸寰宇",
           "note": "主线44",
           "tier": "待定档",
-          "image": ""
-        },
-        {
-          "id": "c_cfd8dfeda9",
-          "game": "战双",
-          "chapter": "45 愿你生于明日",
-          "note": "主线45·七周年",
-          "tier": "待定档",
-          "image": ""
+          "image": "assets/c_14fb5e25d5.jpg"
         },
         {
           "id": "c_11a8d1d34b",
@@ -3121,7 +3065,7 @@ window.TIER_DATA = {
           "chapter": "浮点纪实「游云鲸梦」",
           "note": "人气支线",
           "tier": "待定档",
-          "image": ""
+          "image": "assets/c_11a8d1d34b.jpg"
         },
         {
           "id": "c_3fa26b3d25",
@@ -3129,7 +3073,7 @@ window.TIER_DATA = {
           "chapter": "浮点纪实「枯朽为灯」",
           "note": "高口碑",
           "tier": "待定档",
-          "image": ""
+          "image": "assets/c_3fa26b3d25.jpg"
         },
         {
           "id": "c_ba5a09dcf0",
@@ -3137,7 +3081,7 @@ window.TIER_DATA = {
           "chapter": "浮点纪实「未语庭言」",
           "note": "高口碑",
           "tier": "待定档",
-          "image": ""
+          "image": "assets/c_ba5a09dcf0.jpg"
         },
         {
           "id": "c_d83093c8a0",
@@ -3145,7 +3089,7 @@ window.TIER_DATA = {
           "chapter": "浮点纪实「暮往长离」",
           "note": "高口碑",
           "tier": "待定档",
-          "image": ""
+          "image": "assets/c_d83093c8a0.jpg"
         },
         {
           "id": "c_8aa8568d18",
@@ -3153,7 +3097,7 @@ window.TIER_DATA = {
           "chapter": "主线「怒海狂砂」",
           "note": "砂海线·世界观",
           "tier": "待定档",
-          "image": ""
+          "image": "assets/c_8aa8568d18.jpg"
         },
         {
           "id": "c_5059f92ba9",
@@ -3161,7 +3105,7 @@ window.TIER_DATA = {
           "chapter": "活动「瑰异奇妙夜」",
           "note": "高口碑活动",
           "tier": "待定档",
-          "image": ""
+          "image": "assets/c_5059f92ba9.jpg"
         },
         {
           "id": "c_73bda8f924",
@@ -3169,7 +3113,7 @@ window.TIER_DATA = {
           "chapter": "活动「飞跃狄斯卡」",
           "note": "东洲线",
           "tier": "待定档",
-          "image": ""
+          "image": "assets/c_73bda8f924.jpg"
         },
         {
           "id": "c_da862062de",
@@ -3177,7 +3121,7 @@ window.TIER_DATA = {
           "chapter": "活动「祀日赋」",
           "note": "东洲线",
           "tier": "待定档",
-          "image": ""
+          "image": "assets/c_da862062de.jpg"
         },
         {
           "id": "c_f1dedda8c0",
@@ -3185,7 +3129,7 @@ window.TIER_DATA = {
           "chapter": "活动「霄色夜曲」",
           "note": "暗潮线",
           "tier": "待定档",
-          "image": ""
+          "image": "assets/c_f1dedda8c0.jpg"
         },
         {
           "id": "c_8c081e9076",
@@ -3193,7 +3137,7 @@ window.TIER_DATA = {
           "chapter": "活动「完美投票」",
           "note": "暗潮线",
           "tier": "待定档",
-          "image": ""
+          "image": "assets/c_8c081e9076.jpg"
         },
         {
           "id": "c_934660f87f",
@@ -3201,7 +3145,7 @@ window.TIER_DATA = {
           "chapter": "活动「沉溺无忧海」",
           "note": "暗潮线",
           "tier": "待定档",
-          "image": ""
+          "image": "assets/c_934660f87f.jpg"
         },
         {
           "id": "c_f296bc2829",
@@ -3209,7 +3153,7 @@ window.TIER_DATA = {
           "chapter": "活动「幽零风暴」",
           "note": "暗潮线",
           "tier": "待定档",
-          "image": ""
+          "image": "assets/c_f296bc2829.jpg"
         },
         {
           "id": "c_8fbd2e4ada",
@@ -3217,7 +3161,7 @@ window.TIER_DATA = {
           "chapter": "活动「无匪之地」",
           "note": "海拉砂海线",
           "tier": "待定档",
-          "image": ""
+          "image": "assets/c_8fbd2e4ada.jpg"
         },
         {
           "id": "c_c1dc6fd133",
@@ -3225,7 +3169,7 @@ window.TIER_DATA = {
           "chapter": "活动「浮生夜话」",
           "note": "东洲线",
           "tier": "待定档",
-          "image": ""
+          "image": "assets/c_c1dc6fd133.jpg"
         },
         {
           "id": "c_5a88830e96",
@@ -3233,7 +3177,7 @@ window.TIER_DATA = {
           "chapter": "活动「恒沙的箴言」",
           "note": "海拉砂海线",
           "tier": "待定档",
-          "image": ""
+          "image": "assets/c_5a88830e96.jpg"
         },
         {
           "id": "c_31bc42ede3",
@@ -3241,7 +3185,7 @@ window.TIER_DATA = {
           "chapter": "活动「蚀日的烙痕」",
           "note": "海拉砂海线",
           "tier": "待定档",
-          "image": ""
+          "image": "assets/c_31bc42ede3.jpg"
         },
         {
           "id": "c_f16f8f1b08",
@@ -3249,7 +3193,7 @@ window.TIER_DATA = {
           "chapter": "活动「折梅听雪录」",
           "note": "东洲线",
           "tier": "待定档",
-          "image": ""
+          "image": "assets/c_f16f8f1b08.jpg"
         },
         {
           "id": "c_334191d027",
@@ -3257,7 +3201,7 @@ window.TIER_DATA = {
           "chapter": "活动「如蜜夜」",
           "note": "隐香线",
           "tier": "待定档",
-          "image": ""
+          "image": "assets/c_334191d027.jpg"
         },
         {
           "id": "c_f24f0370ce",
@@ -3265,7 +3209,7 @@ window.TIER_DATA = {
           "chapter": "活动「困戮荒屿」",
           "note": "残锋线",
           "tier": "待定档",
-          "image": ""
+          "image": "assets/c_f24f0370ce.jpg"
         },
         {
           "id": "c_f6ed0ef61f",
@@ -3273,7 +3217,7 @@ window.TIER_DATA = {
           "chapter": "1.3 主线",
           "note": "版本主线（待补评价）",
           "tier": "待定档",
-          "image": ""
+          "image": "assets/c_f6ed0ef61f.jpg"
         },
         {
           "id": "c_d96e821998",
@@ -3281,7 +3225,7 @@ window.TIER_DATA = {
           "chapter": "1.5 主线",
           "note": "版本主线（待补评价）",
           "tier": "待定档",
-          "image": ""
+          "image": "assets/c_d96e821998.jpg"
         },
         {
           "id": "c_966bd922b5",
@@ -3289,7 +3233,7 @@ window.TIER_DATA = {
           "chapter": "1.5「再会于数海」",
           "note": "口碑回暖章",
           "tier": "待定档",
-          "image": ""
+          "image": "assets/c_966bd922b5.jpg"
         },
         {
           "id": "c_9ffd6c8190",
@@ -3297,7 +3241,479 @@ window.TIER_DATA = {
           "chapter": "1.6「嘉年华不妙夜」",
           "note": "口碑回暖章",
           "tier": "待定档",
-          "image": ""
+          "image": "assets/c_9ffd6c8190.jpg"
+        },
+        {
+          "id": "c_5efd1b5ade",
+          "game": "战双",
+          "chapter": "外篇 EX00「极地暗流」",
+          "note": "战双外篇旧闻 EX00，单章独立剧情",
+          "tier": "待定档",
+          "image": "assets/c_5efd1b5ade.jpg"
+        },
+        {
+          "id": "c_07f3c59786",
+          "game": "战双",
+          "chapter": "外篇 EX01「湛蓝曙日」",
+          "note": "战双外篇旧闻 EX01，单章独立剧情",
+          "tier": "待定档",
+          "image": "assets/c_07f3c59786.jpg"
+        },
+        {
+          "id": "c_8f8e7858b1",
+          "game": "战双",
+          "chapter": "外篇 EX02「重返极夜」",
+          "note": "战双外篇旧闻 EX02，单章独立剧情",
+          "tier": "待定档",
+          "image": "assets/c_8f8e7858b1.jpg"
+        },
+        {
+          "id": "c_681406f3e8",
+          "game": "战双",
+          "chapter": "外篇 EX03「古铭遗章」",
+          "note": "战双外篇旧闻 EX03，单章独立剧情",
+          "tier": "待定档",
+          "image": "assets/c_681406f3e8.jpg"
+        },
+        {
+          "id": "c_7db6138ff0",
+          "game": "战双",
+          "chapter": "外篇 EX04「咏叹回声」",
+          "note": "战双外篇旧闻 EX04，单章独立剧情",
+          "tier": "待定档",
+          "image": "assets/c_7db6138ff0.jpg"
+        },
+        {
+          "id": "c_36b092f3ac",
+          "game": "战双",
+          "chapter": "外篇 EX05「迷境刻痕」",
+          "note": "战双外篇旧闻 EX05，单章独立剧情",
+          "tier": "待定档",
+          "image": "assets/c_36b092f3ac.jpg"
+        },
+        {
+          "id": "c_f13421aa70",
+          "game": "崩坏3",
+          "chapter": "第13章「长夜暗空」",
+          "note": "第一部·流星划过黑夜",
+          "tier": "待定档",
+          "image": "assets/c_f13421aa70.jpg"
+        },
+        {
+          "id": "c_eecb8a3212",
+          "game": "崩坏3",
+          "chapter": "第14章「黑暗破晓」",
+          "note": "第一部·流星划过黑夜",
+          "tier": "待定档",
+          "image": "assets/c_eecb8a3212.jpg"
+        },
+        {
+          "id": "c_08ec3e8934",
+          "game": "崩坏3",
+          "chapter": "第15章「迷途沙尘」",
+          "note": "第一部·献予昨日的挽歌",
+          "tier": "待定档",
+          "image": "assets/c_08ec3e8934.jpg"
+        },
+        {
+          "id": "c_3b6fa1c430",
+          "game": "崩坏3",
+          "chapter": "第16章「暴雨将至」",
+          "note": "第一部·献予昨日的挽歌",
+          "tier": "待定档",
+          "image": "assets/c_3b6fa1c430.jpg"
+        },
+        {
+          "id": "c_9fbd98f88c",
+          "game": "崩坏3",
+          "chapter": "第17章「当雷鸣划破长空」",
+          "note": "第一部·献予昨日的挽歌",
+          "tier": "待定档",
+          "image": "assets/c_9fbd98f88c.jpg"
+        },
+        {
+          "id": "c_8343fd6223",
+          "game": "崩坏3",
+          "chapter": "第18章「凝自冰霜」",
+          "note": "第一部·桔梗在此沉睡",
+          "tier": "待定档",
+          "image": "assets/c_8343fd6223.jpg"
+        },
+        {
+          "id": "c_9f872ac55b",
+          "game": "崩坏3",
+          "chapter": "第19章「融于岩隙」",
+          "note": "第一部·桔梗在此沉睡",
+          "tier": "待定档",
+          "image": "assets/c_9f872ac55b.jpg"
+        },
+        {
+          "id": "c_25f463e7b7",
+          "game": "崩坏3",
+          "chapter": "第20章「千年之羽」",
+          "note": "第一部·太虚梦华录",
+          "tier": "待定档",
+          "image": "assets/c_25f463e7b7.jpg"
+        },
+        {
+          "id": "c_54a0db0212",
+          "game": "崩坏3",
+          "chapter": "第21章「新生之翼」",
+          "note": "符华线，太虚梦华录",
+          "tier": "待定档",
+          "image": "assets/c_54a0db0212.jpg"
+        },
+        {
+          "id": "c_46733304a0",
+          "game": "崩坏3",
+          "chapter": "第22章「与我一人」",
+          "note": "太虚梦华录",
+          "tier": "待定档",
+          "image": "assets/c_46733304a0.jpg"
+        },
+        {
+          "id": "c_7a4f75f4e8",
+          "game": "崩坏3",
+          "chapter": "第九章间章1「天穹的追猎者」",
+          "note": "第一部·间章",
+          "tier": "待定档",
+          "image": "assets/c_7a4f75f4e8.jpg"
+        },
+        {
+          "id": "c_cd4b3dc22e",
+          "game": "崩坏3",
+          "chapter": "第九章间章2「蛇从黑暗中行来」",
+          "note": "第一部·间章",
+          "tier": "待定档",
+          "image": "assets/c_cd4b3dc22e.jpg"
+        },
+        {
+          "id": "c_646ed3270f",
+          "game": "崩坏3",
+          "chapter": "第十一章间章「虚空之穹，孤独之月」",
+          "note": "第一部·间章",
+          "tier": "待定档",
+          "image": "assets/c_646ed3270f.jpg"
+        },
+        {
+          "id": "c_8b36646bb7",
+          "game": "崩坏3",
+          "chapter": "间章「不灭之刃」",
+          "note": "第一部·阿波卡利斯如是说",
+          "tier": "待定档",
+          "image": "assets/c_8b36646bb7.jpg"
+        },
+        {
+          "id": "c_6a5e6511df",
+          "game": "崩坏3",
+          "chapter": "间章「圣痕计划」",
+          "note": "第一部·跨越终焉之日",
+          "tier": "待定档",
+          "image": "assets/c_6a5e6511df.jpg"
+        },
+        {
+          "id": "c_0a9eb1f894",
+          "game": "崩坏3",
+          "chapter": "往世乐土 第一章「在无限的暗影之中」",
+          "note": "往世乐土",
+          "tier": "待定档",
+          "image": "assets/c_0a9eb1f894.jpg"
+        },
+        {
+          "id": "c_a33f38046a",
+          "game": "崩坏3",
+          "chapter": "往世乐土 第二章「致世界上的另一个我」",
+          "note": "往世乐土",
+          "tier": "待定档",
+          "image": "assets/c_a33f38046a.jpg"
+        },
+        {
+          "id": "c_cef47ecfab",
+          "game": "崩坏3",
+          "chapter": "往世乐土 第三章「愿时光永驻此刻，愿明日——」",
+          "note": "往世乐土",
+          "tier": "待定档",
+          "image": "assets/c_cef47ecfab.jpg"
+        },
+        {
+          "id": "c_89c281e5b2",
+          "game": "无期迷途",
+          "chapter": "主线第1章",
+          "note": "狄斯城主线·单章",
+          "tier": "待定档",
+          "image": "assets/c_89c281e5b2.jpg"
+        },
+        {
+          "id": "c_b06fb7ba64",
+          "game": "无期迷途",
+          "chapter": "主线第2章",
+          "note": "狄斯城主线·单章",
+          "tier": "待定档",
+          "image": "assets/c_b06fb7ba64.jpg"
+        },
+        {
+          "id": "c_937ff4e8bc",
+          "game": "无期迷途",
+          "chapter": "主线第3章",
+          "note": "狄斯城主线·单章",
+          "tier": "待定档",
+          "image": "assets/c_937ff4e8bc.jpg"
+        },
+        {
+          "id": "c_fb8bda5e78",
+          "game": "无期迷途",
+          "chapter": "主线第4章",
+          "note": "狄斯城主线·单章",
+          "tier": "待定档",
+          "image": "assets/c_fb8bda5e78.jpg"
+        },
+        {
+          "id": "c_0ab7e6fb6a",
+          "game": "无期迷途",
+          "chapter": "主线第5章",
+          "note": "狄斯城主线·单章",
+          "tier": "待定档",
+          "image": "assets/c_0ab7e6fb6a.jpg"
+        },
+        {
+          "id": "c_9c02f508cd",
+          "game": "无期迷途",
+          "chapter": "主线第6章",
+          "note": "狄斯城主线·单章",
+          "tier": "待定档",
+          "image": "assets/c_9c02f508cd.jpg"
+        },
+        {
+          "id": "c_ba77049af3",
+          "game": "无期迷途",
+          "chapter": "主线第7章",
+          "note": "狄斯城主线·单章",
+          "tier": "待定档",
+          "image": "assets/c_ba77049af3.jpg"
+        },
+        {
+          "id": "c_2f874bc4b8",
+          "game": "无期迷途",
+          "chapter": "主线第8章",
+          "note": "狄斯城主线·单章",
+          "tier": "待定档",
+          "image": "assets/c_2f874bc4b8.jpg"
+        },
+        {
+          "id": "c_b76c3b441e",
+          "game": "无期迷途",
+          "chapter": "主线第9章",
+          "note": "狄斯城主线·单章",
+          "tier": "待定档",
+          "image": "assets/c_b76c3b441e.jpg"
+        },
+        {
+          "id": "c_2771727c36",
+          "game": "无期迷途",
+          "chapter": "主线第10章",
+          "note": "狄斯城主线·单章",
+          "tier": "待定档",
+          "image": "assets/c_2771727c36.jpg"
+        },
+        {
+          "id": "c_041574ab6b",
+          "game": "无期迷途",
+          "chapter": "主线第11章",
+          "note": "狄斯城主线·单章",
+          "tier": "待定档",
+          "image": "assets/c_041574ab6b.jpg"
+        },
+        {
+          "id": "c_8c2a738849",
+          "game": "无期迷途",
+          "chapter": "主线第12章",
+          "note": "狄斯城主线·单章",
+          "tier": "待定档",
+          "image": "assets/c_8c2a738849.jpg"
+        },
+        {
+          "id": "c_329e9aaf9d",
+          "game": "无期迷途",
+          "chapter": "主线第13章",
+          "note": "狄斯城主线·单章",
+          "tier": "待定档",
+          "image": "assets/c_329e9aaf9d.jpg"
+        },
+        {
+          "id": "c_abb0a488d5",
+          "game": "无期迷途",
+          "chapter": "主线「暗涌」N1",
+          "note": "主线「暗涌」单章",
+          "tier": "待定档",
+          "image": "assets/c_abb0a488d5.jpg"
+        },
+        {
+          "id": "c_93fc4465f7",
+          "game": "无期迷途",
+          "chapter": "主线「暗涌」N2",
+          "note": "主线「暗涌」单章",
+          "tier": "待定档",
+          "image": "assets/c_93fc4465f7.jpg"
+        },
+        {
+          "id": "c_83c9f9151f",
+          "game": "无期迷途",
+          "chapter": "主线「碎金盛宴」N3",
+          "note": "主线「碎金盛宴」单章",
+          "tier": "待定档",
+          "image": "assets/c_83c9f9151f.jpg"
+        },
+        {
+          "id": "c_72282f54b5",
+          "game": "无期迷途",
+          "chapter": "主线「碎金盛宴」N4",
+          "note": "主线「碎金盛宴」单章",
+          "tier": "待定档",
+          "image": "assets/c_72282f54b5.jpg"
+        },
+        {
+          "id": "c_7de7d06436",
+          "game": "无期迷途",
+          "chapter": "主线「残锋」N5",
+          "note": "主线「残锋」单章",
+          "tier": "待定档",
+          "image": "assets/c_7de7d06436.jpg"
+        },
+        {
+          "id": "c_25131e97e8",
+          "game": "无期迷途",
+          "chapter": "主线「残锋」N6",
+          "note": "主线「残锋」单章",
+          "tier": "待定档",
+          "image": "assets/c_25131e97e8.jpg"
+        },
+        {
+          "id": "c_b487cfff56",
+          "game": "无期迷途",
+          "chapter": "主线「岐行至破晓」N7",
+          "note": "主线「岐行至破晓」单章",
+          "tier": "待定档",
+          "image": "assets/c_b487cfff56.jpg"
+        },
+        {
+          "id": "c_207bc3ff3f",
+          "game": "无期迷途",
+          "chapter": "主线「岐行至破晓」N8",
+          "note": "主线「岐行至破晓」单章",
+          "tier": "待定档",
+          "image": "assets/c_207bc3ff3f.jpg"
+        },
+        {
+          "id": "c_1529d65fb7",
+          "game": "无期迷途",
+          "chapter": "主线「苍蓝穹顶」N9",
+          "note": "主线「苍蓝穹顶」单章",
+          "tier": "待定档",
+          "image": "assets/c_1529d65fb7.jpg"
+        },
+        {
+          "id": "c_1c8b2760f6",
+          "game": "无期迷途",
+          "chapter": "主线「苍蓝穹顶」N10",
+          "note": "主线「苍蓝穹顶」单章",
+          "tier": "待定档",
+          "image": "assets/c_1c8b2760f6.jpg"
+        },
+        {
+          "id": "c_e79b9c11f0",
+          "game": "无期迷途",
+          "chapter": "主线「绝响」N11",
+          "note": "主线「绝响」单章",
+          "tier": "待定档",
+          "image": "assets/c_e79b9c11f0.jpg"
+        },
+        {
+          "id": "c_d533f35a8f",
+          "game": "无期迷途",
+          "chapter": "主线「绝响」N12",
+          "note": "主线「绝响」单章",
+          "tier": "待定档",
+          "image": "assets/c_d533f35a8f.jpg"
+        },
+        {
+          "id": "c_6c579c6c8d",
+          "game": "无期迷途",
+          "chapter": "主线「恩慈余光」S1",
+          "note": "主线「恩慈余光」单章",
+          "tier": "待定档",
+          "image": "assets/c_6c579c6c8d.jpg"
+        },
+        {
+          "id": "c_942b248ce2",
+          "game": "无期迷途",
+          "chapter": "主线「恩慈余光」S2",
+          "note": "主线「恩慈余光」单章",
+          "tier": "待定档",
+          "image": "assets/c_942b248ce2.jpg"
+        },
+        {
+          "id": "c_f96c63dc30",
+          "game": "异环",
+          "chapter": "1.1 版本主线",
+          "note": "开服后章节",
+          "tier": "待定档",
+          "image": "assets/c_f96c63dc30.jpg"
+        },
+        {
+          "id": "c_374d822d3d",
+          "game": "异环",
+          "chapter": "1.2 版本主线",
+          "note": "开服后章节",
+          "tier": "待定档",
+          "image": "assets/c_374d822d3d.jpg"
+        },
+        {
+          "id": "c_f2e663d855",
+          "game": "异环",
+          "chapter": "1.3 版本主线",
+          "note": "开服后章节",
+          "tier": "待定档",
+          "image": "assets/c_f2e663d855.jpg"
+        },
+        {
+          "id": "c_7f377b11af",
+          "game": "异环",
+          "chapter": "1.4 版本主线",
+          "note": "开服后章节",
+          "tier": "待定档",
+          "image": "assets/c_7f377b11af.jpg"
+        },
+        {
+          "id": "c_ebdc2ccaf4",
+          "game": "终末地",
+          "chapter": "1.2「北部禁区」",
+          "note": "剧情开始有爆点；「北部禁区」被认为对得起明日方舟四字",
+          "tier": "待定档",
+          "image": "assets/c_ebdc2ccaf4.jpg"
+        },
+        {
+          "id": "c_e364548982",
+          "game": "坎公骑冠剑",
+          "chapter": "世界10",
+          "note": "第一季情感高潮",
+          "tier": "待定档",
+          "image": "assets/c_e364548982.jpg"
+        },
+        {
+          "id": "c_850aa473c8",
+          "game": "坎公骑冠剑",
+          "chapter": "世界11",
+          "note": "第一季情感高潮",
+          "tier": "待定档",
+          "image": "assets/c_850aa473c8.jpg"
+        },
+        {
+          "id": "c_ee114285ab",
+          "game": "FGO",
+          "chapter": "奏章序幕「Ordeal Call」",
+          "note": "奏章篇序章，承接2部终章前后",
+          "tier": "待定档",
+          "image": "assets/c_ee114285ab.jpg"
         }
       ]
     },
@@ -3336,22 +3752,6 @@ window.TIER_DATA = {
           "note": "新版本，尚无稳定共识",
           "tier": "待观察",
           "image": "assets/c_1cc61ed55b.jpg"
-        },
-        {
-          "id": "c_2443e156f1",
-          "game": "鸣潮",
-          "chapter": "4.0 新联邦篇（2026-12）",
-          "note": "社区高开香槟，「3.1/3.8 级」；上线不足 1 个月，已按临时 T2 收录",
-          "tier": "待观察",
-          "image": "assets/c_2443e156f1.jpg"
-        },
-        {
-          "id": "c_5802970767",
-          "game": "战双",
-          "chapter": "七周年「愿你生于明日」（2026-12）",
-          "note": "22 万字 + 全语音 + 新战斗，老玩家评价高；上线不足 1 个月，临时 T2",
-          "tier": "待观察",
-          "image": "assets/c_5802970767.jpg"
         }
       ]
     }
