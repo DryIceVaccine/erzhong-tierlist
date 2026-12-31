@@ -3714,6 +3714,486 @@ window.TIER_DATA = {
           "note": "奏章篇序章，承接2部终章前后",
           "tier": "待定档",
           "image": "assets/c_ee114285ab.jpg"
+        },
+        {
+          "id": "c_ec5c5aae99",
+          "game": "明日方舟",
+          "chapter": "活动「骑兵与猎人」",
+          "note": "2019 SideStory，单章活动剧情",
+          "tier": "待定档",
+          "image": "assets/c_ec5c5aae99.jpg"
+        },
+        {
+          "id": "c_998c512832",
+          "game": "明日方舟",
+          "chapter": "活动「火蓝之心」",
+          "note": "2019 SideStory，单章活动剧情",
+          "tier": "待定档",
+          "image": "assets/c_998c512832.jpg"
+        },
+        {
+          "id": "c_e8a99df304",
+          "game": "明日方舟",
+          "chapter": "活动「喧闹法则」",
+          "note": "2019 SideStory，单章活动剧情",
+          "tier": "待定档",
+          "image": "assets/c_e8a99df304.jpg"
+        },
+        {
+          "id": "c_11ea6287f3",
+          "game": "明日方舟",
+          "chapter": "活动「沃伦姆德的薄暮」",
+          "note": "2020 SideStory，单章活动剧情",
+          "tier": "待定档",
+          "image": "assets/c_11ea6287f3.jpg"
+        },
+        {
+          "id": "c_e78132cdd7",
+          "game": "明日方舟",
+          "chapter": "活动「密林悍将归来」",
+          "note": "2020 SideStory，单章活动剧情",
+          "tier": "待定档",
+          "image": "assets/c_e78132cdd7.jpg"
+        },
+        {
+          "id": "c_85f4b65076",
+          "game": "明日方舟",
+          "chapter": "活动「玛莉娅·临光」",
+          "note": "2020 SideStory，单章活动剧情",
+          "tier": "待定档",
+          "image": "assets/c_85f4b65076.jpg"
+        },
+        {
+          "id": "c_25ff370662",
+          "game": "明日方舟",
+          "chapter": "活动「孤岛风云」",
+          "note": "2020 SideStory，单章活动剧情",
+          "tier": "待定档",
+          "image": "assets/c_25ff370662.jpg"
+        },
+        {
+          "id": "c_2befa78473",
+          "game": "明日方舟",
+          "chapter": "活动「画中人」",
+          "note": "2021 SideStory，单章活动剧情",
+          "tier": "待定档",
+          "image": "assets/c_2befa78473.jpg"
+        },
+        {
+          "id": "c_094a2ea514",
+          "game": "明日方舟",
+          "chapter": "活动「源石尘行动」",
+          "note": "2021 联动，单章活动剧情",
+          "tier": "待定档",
+          "image": "assets/c_094a2ea514.jpg"
+        },
+        {
+          "id": "c_a63ad84ee0",
+          "game": "明日方舟",
+          "chapter": "活动「遗尘漫步」",
+          "note": "2021 SideStory，单章活动剧情",
+          "tier": "待定档",
+          "image": "assets/c_a63ad84ee0.jpg"
+        },
+        {
+          "id": "c_125a29d20d",
+          "game": "明日方舟",
+          "chapter": "活动「多索雷斯假日」",
+          "note": "2021 SideStory，单章活动剧情",
+          "tier": "待定档",
+          "image": "assets/c_125a29d20d.jpg"
+        },
+        {
+          "id": "c_060f5fddff",
+          "game": "明日方舟",
+          "chapter": "活动「风雪过境」",
+          "note": "2021 SideStory，单章活动剧情",
+          "tier": "待定档",
+          "image": "assets/c_060f5fddff.jpg"
+        },
+        {
+          "id": "c_33973ba87c",
+          "game": "明日方舟",
+          "chapter": "活动「尘影余音」",
+          "note": "2022 SideStory，单章活动剧情",
+          "tier": "待定档",
+          "image": "assets/c_33973ba87c.jpg"
+        },
+        {
+          "id": "c_1459e1a248",
+          "game": "明日方舟",
+          "chapter": "活动「绿野幻梦」",
+          "note": "2022 SideStory，单章活动剧情",
+          "tier": "待定档",
+          "image": "assets/c_1459e1a248.jpg"
+        },
+        {
+          "id": "c_60188b457d",
+          "game": "明日方舟",
+          "chapter": "活动「理想城：长夏狂欢季」",
+          "note": "2022 SideStory，单章活动剧情",
+          "tier": "待定档",
+          "image": "assets/c_60188b457d.jpg"
+        },
+        {
+          "id": "c_df9f004ef3",
+          "game": "明日方舟",
+          "chapter": "活动「落叶逐火」",
+          "note": "2023 SideStory，单章活动剧情",
+          "tier": "待定档",
+          "image": "assets/c_df9f004ef3.jpg"
+        },
+        {
+          "id": "c_d3a30efba6",
+          "game": "明日方舟",
+          "chapter": "活动「空想花庭」",
+          "note": "2023 SideStory，单章活动剧情",
+          "tier": "待定档",
+          "image": "assets/c_d3a30efba6.jpg"
+        },
+        {
+          "id": "c_b77e3a9661",
+          "game": "明日方舟",
+          "chapter": "活动「崔林特尔梅之金」",
+          "note": "2023 SideStory，单章活动剧情",
+          "tier": "待定档",
+          "image": "assets/c_b77e3a9661.jpg"
+        },
+        {
+          "id": "c_bfebce02c7",
+          "game": "明日方舟",
+          "chapter": "活动「银心湖列车」",
+          "note": "2023 SideStory，单章活动剧情",
+          "tier": "待定档",
+          "image": "assets/c_bfebce02c7.jpg"
+        },
+        {
+          "id": "c_3d2ea32e30",
+          "game": "明日方舟",
+          "chapter": "活动「水晶箭行动」",
+          "note": "2024 联动，单章活动剧情",
+          "tier": "待定档",
+          "image": "assets/c_3d2ea32e30.jpg"
+        },
+        {
+          "id": "c_3bfaf1245d",
+          "game": "明日方舟",
+          "chapter": "活动「生路」",
+          "note": "2024 SideStory，单章活动剧情",
+          "tier": "待定档",
+          "image": "assets/c_3bfaf1245d.jpg"
+        },
+        {
+          "id": "c_b7864e6ffd",
+          "game": "明日方舟",
+          "chapter": "活动「太阳甩在身后」",
+          "note": "2024 SideStory，单章活动剧情",
+          "tier": "待定档",
+          "image": "assets/c_b7864e6ffd.jpg"
+        },
+        {
+          "id": "c_d1b078f901",
+          "game": "明日方舟",
+          "chapter": "活动「泰拉饭」",
+          "note": "2024 联动，单章活动剧情",
+          "tier": "待定档",
+          "image": "assets/c_d1b078f901.jpg"
+        },
+        {
+          "id": "c_b4841539b5",
+          "game": "明日方舟",
+          "chapter": "活动「揭幕者们」",
+          "note": "2024 SideStory，单章活动剧情",
+          "tier": "待定档",
+          "image": "assets/c_b4841539b5.jpg"
+        },
+        {
+          "id": "c_cf2e3280e3",
+          "game": "明日方舟",
+          "chapter": "活动「出苍白海」",
+          "note": "2024 SideStory，单章活动剧情",
+          "tier": "待定档",
+          "image": "assets/c_cf2e3280e3.jpg"
+        },
+        {
+          "id": "c_09a00772fd",
+          "game": "明日方舟",
+          "chapter": "活动「挽歌燃烧殆尽」",
+          "note": "2025 SideStory，单章活动剧情",
+          "tier": "待定档",
+          "image": "assets/c_09a00772fd.jpg"
+        },
+        {
+          "id": "c_82af41a216",
+          "game": "明日方舟",
+          "chapter": "活动「红丝绒」",
+          "note": "2025 SideStory，单章活动剧情",
+          "tier": "待定档",
+          "image": "assets/c_82af41a216.jpg"
+        },
+        {
+          "id": "c_89e73bfebc",
+          "game": "明日方舟",
+          "chapter": "活动「墟」",
+          "note": "2025 SideStory，单章活动剧情",
+          "tier": "待定档",
+          "image": "assets/c_89e73bfebc.jpg"
+        },
+        {
+          "id": "c_73f017ddbf",
+          "game": "明日方舟",
+          "chapter": "活动「无忧梦呓」",
+          "note": "2025 SideStory，单章活动剧情",
+          "tier": "待定档",
+          "image": "assets/c_73f017ddbf.jpg"
+        },
+        {
+          "id": "c_21b34bba75",
+          "game": "明日方舟",
+          "chapter": "活动「雪山降临1101」",
+          "note": "2025 SideStory，单章活动剧情",
+          "tier": "待定档",
+          "image": "assets/c_21b34bba75.jpg"
+        },
+        {
+          "id": "c_5e8190c9ce",
+          "game": "明日方舟",
+          "chapter": "活动「未许之地」",
+          "note": "2025 SideStory，单章活动剧情",
+          "tier": "待定档",
+          "image": "assets/c_5e8190c9ce.jpg"
+        },
+        {
+          "id": "c_5d4f92b152",
+          "game": "明日方舟",
+          "chapter": "活动「雅赛努斯复仇记」",
+          "note": "2026 SideStory，单章活动剧情",
+          "tier": "待定档",
+          "image": "assets/c_5d4f92b152.jpg"
+        },
+        {
+          "id": "c_32c9565b60",
+          "game": "明日方舟",
+          "chapter": "活动「辞岁行」",
+          "note": "2026 春节，单章活动剧情",
+          "tier": "待定档",
+          "image": "assets/c_32c9565b60.jpg"
+        },
+        {
+          "id": "c_5dfc8c41bc",
+          "game": "明日方舟",
+          "chapter": "活动「人们，我们」",
+          "note": "2026 SideStory，单章活动剧情",
+          "tier": "待定档",
+          "image": "assets/c_5dfc8c41bc.jpg"
+        },
+        {
+          "id": "c_0dc5197fe8",
+          "game": "明日方舟",
+          "chapter": "活动「昨日海」",
+          "note": "2026 SideStory，单章活动剧情",
+          "tier": "待定档",
+          "image": "assets/c_0dc5197fe8.jpg"
+        },
+        {
+          "id": "c_1a9fa23384",
+          "game": "明日方舟",
+          "chapter": "活动「月行水上」",
+          "note": "2026 SideStory，单章活动剧情",
+          "tier": "待定档",
+          "image": "assets/c_1a9fa23384.jpg"
+        },
+        {
+          "id": "c_49edf1a36c",
+          "game": "明日方舟",
+          "chapter": "活动「直到大地变成一颗酸橙」",
+          "note": "2026 SideStory，单章活动剧情",
+          "tier": "待定档",
+          "image": "assets/c_49edf1a36c.jpg"
+        },
+        {
+          "id": "c_24ec83fe4e",
+          "game": "明日方舟",
+          "chapter": "活动「泡影苍霆」",
+          "note": "2026 SideStory，单章活动剧情",
+          "tier": "待定档",
+          "image": "assets/c_24ec83fe4e.jpg"
+        },
+        {
+          "id": "c_0f07e354c2",
+          "game": "明日方舟",
+          "chapter": "活动「时间啊，向前！」",
+          "note": "2026 感谢庆典，单章活动剧情",
+          "tier": "待定档",
+          "image": "assets/c_0f07e354c2.jpg"
+        },
+        {
+          "id": "c_e8f99f2c3a",
+          "game": "明日方舟",
+          "chapter": "活动「星星不愿入睡」",
+          "note": "2026 SideStory，单章活动剧情",
+          "tier": "待定档",
+          "image": "assets/c_e8f99f2c3a.jpg"
+        },
+        {
+          "id": "c_578c3dd68a",
+          "game": "明日方舟",
+          "chapter": "活动「再造霸迩萨」",
+          "note": "2026-12 新活动，单章活动剧情",
+          "tier": "待定档",
+          "image": "assets/c_578c3dd68a.jpg"
+        },
+        {
+          "id": "c_edacf7299e",
+          "game": "明日方舟",
+          "chapter": "故事集「战地秘闻」",
+          "note": "2019 故事集，单章",
+          "tier": "待定档",
+          "image": "assets/c_edacf7299e.jpg"
+        },
+        {
+          "id": "c_c6bbf912ec",
+          "game": "明日方舟",
+          "chapter": "故事集「洪炉示岁」",
+          "note": "2020 故事集，单章",
+          "tier": "待定档",
+          "image": "assets/c_c6bbf912ec.jpg"
+        },
+        {
+          "id": "c_b266749b84",
+          "game": "明日方舟",
+          "chapter": "故事集「午间逸话」",
+          "note": "2020 故事集，单章",
+          "tier": "待定档",
+          "image": "assets/c_b266749b84.jpg"
+        },
+        {
+          "id": "c_3587a60431",
+          "game": "明日方舟",
+          "chapter": "故事集「乌萨斯的孩子们」",
+          "note": "2020 故事集，单章",
+          "tier": "待定档",
+          "image": "assets/c_3587a60431.jpg"
+        },
+        {
+          "id": "c_3ce9ecdf23",
+          "game": "明日方舟",
+          "chapter": "故事集「踏寻往昔之风」",
+          "note": "2020 故事集，单章",
+          "tier": "待定档",
+          "image": "assets/c_3ce9ecdf23.jpg"
+        },
+        {
+          "id": "c_d1b83a6492",
+          "game": "明日方舟",
+          "chapter": "故事集「此地之外」",
+          "note": "2021 故事集，单章",
+          "tier": "待定档",
+          "image": "assets/c_d1b83a6492.jpg"
+        },
+        {
+          "id": "c_906f97f81c",
+          "game": "明日方舟",
+          "chapter": "故事集「灯火序曲」",
+          "note": "2021 故事集，单章",
+          "tier": "待定档",
+          "image": "assets/c_906f97f81c.jpg"
+        },
+        {
+          "id": "c_b7fc904c43",
+          "game": "明日方舟",
+          "chapter": "故事集「如我所见」",
+          "note": "2021 故事集，单章",
+          "tier": "待定档",
+          "image": "assets/c_b7fc904c43.jpg"
+        },
+        {
+          "id": "c_520eac4d19",
+          "game": "明日方舟",
+          "chapter": "故事集「红松林」",
+          "note": "2021 故事集，单章",
+          "tier": "待定档",
+          "image": "assets/c_520eac4d19.jpg"
+        },
+        {
+          "id": "c_005ba24dfc",
+          "game": "明日方舟",
+          "chapter": "故事集「阴云火花」",
+          "note": "2022 故事集，单章",
+          "tier": "待定档",
+          "image": "assets/c_005ba24dfc.jpg"
+        },
+        {
+          "id": "c_76402ac319",
+          "game": "明日方舟",
+          "chapter": "故事集「未尽篇章」",
+          "note": "2022 故事集，单章",
+          "tier": "待定档",
+          "image": "assets/c_76402ac319.jpg"
+        },
+        {
+          "id": "c_932ffcf816",
+          "game": "明日方舟",
+          "chapter": "故事集「日暮寻路」",
+          "note": "2022 故事集，单章",
+          "tier": "待定档",
+          "image": "assets/c_932ffcf816.jpg"
+        },
+        {
+          "id": "c_c21db07e9d",
+          "game": "明日方舟",
+          "chapter": "故事集「好久不见」",
+          "note": "2022 故事集，单章",
+          "tier": "待定档",
+          "image": "assets/c_c21db07e9d.jpg"
+        },
+        {
+          "id": "c_f0dec7dfb8",
+          "game": "明日方舟",
+          "chapter": "故事集「眠于树影之中」",
+          "note": "2023 故事集，单章",
+          "tier": "待定档",
+          "image": "assets/c_f0dec7dfb8.jpg"
+        },
+        {
+          "id": "c_dea347a618",
+          "game": "明日方舟",
+          "chapter": "故事集「去咧嘴谷」",
+          "note": "2024 故事集，单章",
+          "tier": "待定档",
+          "image": "assets/c_dea347a618.jpg"
+        },
+        {
+          "id": "c_8b554a248f",
+          "game": "明日方舟",
+          "chapter": "故事集「熔炉“还魂”记」",
+          "note": "2024 故事集，单章",
+          "tier": "待定档",
+          "image": "assets/c_8b554a248f.jpg"
+        },
+        {
+          "id": "c_13476a9a9f",
+          "game": "明日方舟",
+          "chapter": "故事集「我们明日见」",
+          "note": "2025 故事集，单章",
+          "tier": "待定档",
+          "image": "assets/c_13476a9a9f.jpg"
+        },
+        {
+          "id": "c_ed2c3bcf1a",
+          "game": "明日方舟",
+          "chapter": "故事集「镜中集」",
+          "note": "2025 故事集，单章",
+          "tier": "待定档",
+          "image": "assets/c_ed2c3bcf1a.jpg"
+        },
+        {
+          "id": "c_38cebf70eb",
+          "game": "明日方舟",
+          "chapter": "故事集「十字路口」",
+          "note": "2026 故事集，单章",
+          "tier": "待定档",
+          "image": "assets/c_38cebf70eb.jpg"
         }
       ]
     },
