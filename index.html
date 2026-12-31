@@ -95,6 +95,7 @@
     letter-spacing: .06em;
     white-space: nowrap;
   }
+  .readonly-badge[hidden] { display: none; }
   .readonly-badge::before { content: ""; width: 6px; height: 6px; border-radius: 50%; background: var(--accent); }
   body.page-locked .card { cursor: default; }
   body.page-locked .card:hover { transform: none; }
@@ -316,12 +317,13 @@
   .card.flag-harm .card-score { color: #8df09b; border-color: rgba(126, 231, 135, .5); }
   .card-flags {
     position: absolute;
-    right: 7px;
-    bottom: 7px;
+    top: 8px;
+    right: 8px;
     z-index: 2;
     display: flex;
+    flex-direction: column;
+    align-items: flex-end;
     gap: 4px;
-    flex-wrap: nowrap;
     pointer-events: none;
   }
   .card-flag {
@@ -1058,10 +1060,6 @@
   function activeFlags(pFlags) {
     return FLAG_ORDER.filter(function (k) { return Array.isArray(pFlags) && pFlags.indexOf(k) >= 0; });
   }
-  function flagsPad(fs) {
-    if (!fs.length) return 0;
-    return fs.reduce(function (a, k) { return a + FLAG_META[k].w + 4; }, 4);
-  }
   function flagsHtml(fs) {
     if (!fs.length) return '';
     return '<span class="card-flags">' + fs.map(function (k) {
@@ -1369,13 +1367,12 @@
     var flags = activeFlags(entry.state.pFlags);
     var flagCls = flags.map(function (k) { return ' ' + FLAG_META[k].cls; }).join('');
     var attrs = pageLocked ? '' : ' tabindex="0" role="button" aria-label="编辑 ' + esc(item.game + ' ' + item.chapter) + ' 的评分"';
-    var pad = flagsPad(flags);
     return '<article class="card' + flagCls + '" data-card-id="' + item.id + '"' + attrs + '>' +
       '<div class="card-cover">' + coverHtml(item) +
         '<span class="card-game">' + esc(item.game) + '</span>' +
         '<span class="card-score">S ' + fmt(entry.score) + '</span>' +
       '</div>' +
-      '<div class="card-body"><h3 class="card-title"' + (pad ? ' style="padding-right:' + pad + 'px"' : '') + ' title="' + esc(item.chapter) + '">' + esc(item.chapter) + '</h3></div>' +
+      '<div class="card-body"><h3 class="card-title" title="' + esc(item.chapter) + '">' + esc(item.chapter) + '</h3></div>' +
       flagsHtml(flags) +
     '</article>';
   }
@@ -1442,8 +1439,6 @@
     if (scoreEl) scoreEl.textContent = 'S ' + fmt(compute(st).s);
     var flags = activeFlags(st.pFlags);
     FLAG_ORDER.forEach(function (k) { card.classList.toggle(FLAG_META[k].cls, flags.indexOf(k) >= 0); });
-    var titleEl = card.querySelector('.card-title');
-    if (titleEl) titleEl.style.paddingRight = flags.length ? flagsPad(flags) + 'px' : '';
     var holder = card.querySelector('.card-flags');
     if (flags.length) {
       if (!holder) { holder = document.createElement('span'); holder.className = 'card-flags'; card.appendChild(holder); }
@@ -2131,32 +2126,16 @@
     ctx.textAlign = 'left';
     ctx.textBaseline = 'top';
 
-    // badges measure
-    ctx.font = '700 10px ' + FONT_SANS;
-    var badges = flags.map(function (k) {
-      var label = FLAG_META[k].badge;
-      return { key: k, label: label, w: ctx.measureText(label).width + 10 };
-    });
-    var badgesW = badges.reduce(function (acc, b) { return acc + b.w + 4; }, 0);
-    if (badges.length) badgesW -= 4;
-
-    // title
-    ctx.font = '600 13px ' + FONT_SANS;
-    ctx.fillStyle = '#ece6d9';
-    var titleMaxW = w - 20 - (badges.length ? badgesW + 10 : 0);
-    var lines = wrapText(ctx, item.chapter, titleMaxW, 2);
-    for (var i = 0; i < lines.length; i++) {
-      ctx.fillText(lines[i], x + 10, y + coverH + 10 + i * 19);
-    }
-
-    // flag badges（右下角一排）
-    if (badges.length) {
+    // flag badges（右上角竖排，不遮挡标题）
+    if (flags.length) {
       ctx.font = '700 10px ' + FONT_SANS;
-      var bx = x + w - 7 - badgesW;
-      var by = y + h - 7 - 18;
-      badges.forEach(function (b) {
-        var fc = FLAG_DRAW[b.key];
-        rrPath(ctx, bx, by, b.w, 18, 4);
+      var by = y + 8;
+      flags.slice().reverse().forEach(function (k) {
+        var label = FLAG_META[k].badge;
+        var bw = ctx.measureText(label).width + 10;
+        var bx = x + w - 8 - bw;
+        var fc = FLAG_DRAW[k];
+        rrPath(ctx, bx, by, bw, 18, 4);
         ctx.fillStyle = fc.bg;
         ctx.fill();
         ctx.strokeStyle = fc.color;
@@ -2165,11 +2144,19 @@
         ctx.fillStyle = fc.ink;
         ctx.textAlign = 'center';
         ctx.textBaseline = 'middle';
-        ctx.fillText(b.label, bx + b.w / 2, by + 9.5);
-        bx += b.w + 4;
+        ctx.fillText(label, bx + bw / 2, by + 9.5);
+        by += 22;
       });
       ctx.textAlign = 'left';
       ctx.textBaseline = 'top';
+    }
+
+    // title
+    ctx.font = '600 13px ' + FONT_SANS;
+    ctx.fillStyle = '#ece6d9';
+    var lines = wrapText(ctx, item.chapter, w - 20, 2);
+    for (var i = 0; i < lines.length; i++) {
+      ctx.fillText(lines[i], x + 10, y + coverH + 10 + i * 19);
     }
   }
 
