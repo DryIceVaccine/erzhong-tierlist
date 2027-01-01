@@ -4194,6 +4194,582 @@ window.TIER_DATA = {
           "note": "2026 故事集，单章",
           "tier": "待定档",
           "image": "assets/c_38cebf70eb.jpg"
+        },
+        {
+          "id": "c_2c1c18e82e",
+          "game": "胜利女神：妮姬",
+          "chapter": "第0章「堕落」",
+          "note": "主线第0章，第一部 方舟与地面",
+          "tier": "待定档",
+          "image": "assets/c_2c1c18e82e.jpg"
+        },
+        {
+          "id": "c_c4fcb95984",
+          "game": "胜利女神：妮姬",
+          "chapter": "第1章「侵蚀」",
+          "note": "主线第1章，第一部 方舟与地面",
+          "tier": "待定档",
+          "image": "assets/c_c4fcb95984.jpg"
+        },
+        {
+          "id": "c_f2c40d2706",
+          "game": "胜利女神：妮姬",
+          "chapter": "第2章「认知」",
+          "note": "主线第2章，第一部 方舟与地面",
+          "tier": "待定档",
+          "image": "assets/c_f2c40d2706.jpg"
+        },
+        {
+          "id": "c_ad2eb5e750",
+          "game": "胜利女神：妮姬",
+          "chapter": "第3章「感知」",
+          "note": "主线第3章，第一部 方舟与地面",
+          "tier": "待定档",
+          "image": "assets/c_ad2eb5e750.jpg"
+        },
+        {
+          "id": "c_8c27c3000a",
+          "game": "胜利女神：妮姬",
+          "chapter": "第4章「献花」",
+          "note": "主线第4章，第一部 方舟与地面",
+          "tier": "待定档",
+          "image": "assets/c_8c27c3000a.jpg"
+        },
+        {
+          "id": "c_9ced0b7a11",
+          "game": "胜利女神：妮姬",
+          "chapter": "第5章「幻象」",
+          "note": "主线第5章，第一部 方舟与地面",
+          "tier": "待定档",
+          "image": "assets/c_9ced0b7a11.jpg"
+        },
+        {
+          "id": "c_8ffd4c3c0b",
+          "game": "胜利女神：妮姬",
+          "chapter": "第6章「朝拜」",
+          "note": "主线第6章，第一部 方舟与地面",
+          "tier": "待定档",
+          "image": "assets/c_8ffd4c3c0b.jpg"
+        },
+        {
+          "id": "c_e34c699830",
+          "game": "胜利女神：妮姬",
+          "chapter": "第7章「重逢」",
+          "note": "主线第7章，第一部 方舟与地面",
+          "tier": "待定档",
+          "image": "assets/c_e34c699830.jpg"
+        },
+        {
+          "id": "c_6c70b3ea2c",
+          "game": "胜利女神：妮姬",
+          "chapter": "第8章「矛盾」",
+          "note": "主线第8章，第一部 方舟与地面",
+          "tier": "待定档",
+          "image": "assets/c_6c70b3ea2c.jpg"
+        },
+        {
+          "id": "c_8715d02f85",
+          "game": "胜利女神：妮姬",
+          "chapter": "第9章「秘密」",
+          "note": "主线第9章，第一部 方舟与地面",
+          "tier": "待定档",
+          "image": "assets/c_8715d02f85.jpg"
+        },
+        {
+          "id": "c_58dc8932b4",
+          "game": "胜利女神：妮姬",
+          "chapter": "第10章「同伴」",
+          "note": "主线第10章，第一部 方舟与地面",
+          "tier": "待定档",
+          "image": "assets/c_58dc8932b4.jpg"
+        },
+        {
+          "id": "c_2e453059e3",
+          "game": "胜利女神：妮姬",
+          "chapter": "第11章「最强」",
+          "note": "主线第11章，第一部 方舟与地面",
+          "tier": "待定档",
+          "image": "assets/c_2e453059e3.jpg"
+        },
+        {
+          "id": "c_121138bf81",
+          "game": "胜利女神：妮姬",
+          "chapter": "第12章「故乡」",
+          "note": "主线第12章，第一部 方舟与地面",
+          "tier": "待定档",
+          "image": "assets/c_121138bf81.jpg"
+        },
+        {
+          "id": "c_e8640833e3",
+          "game": "胜利女神：妮姬",
+          "chapter": "第13章「回归」",
+          "note": "主线第13章，第一部 方舟与地面",
+          "tier": "待定档",
+          "image": "assets/c_e8640833e3.jpg"
+        },
+        {
+          "id": "c_268bd5af08",
+          "game": "胜利女神：妮姬",
+          "chapter": "第14章「旅行」",
+          "note": "主线第14章，第二部 地面远征",
+          "tier": "待定档",
+          "image": "assets/c_268bd5af08.jpg"
+        },
+        {
+          "id": "c_8b2d5f60d1",
+          "game": "胜利女神：妮姬",
+          "chapter": "第15章「幸运」",
+          "note": "主线第15章，第二部 地面远征",
+          "tier": "待定档",
+          "image": "assets/c_8b2d5f60d1.jpg"
+        },
+        {
+          "id": "c_b7da138a03",
+          "game": "胜利女神：妮姬",
+          "chapter": "第16章「烙印」",
+          "note": "主线第16章，第二部 地面远征",
+          "tier": "待定档",
+          "image": "assets/c_b7da138a03.jpg"
+        },
+        {
+          "id": "c_bbf4aaa926",
+          "game": "胜利女神：妮姬",
+          "chapter": "第17章「目标」",
+          "note": "主线第17章，第二部 地面远征",
+          "tier": "待定档",
+          "image": "assets/c_bbf4aaa926.jpg"
+        },
+        {
+          "id": "c_2dbc0e0345",
+          "game": "胜利女神：妮姬",
+          "chapter": "第18章「英雄」",
+          "note": "主线第18章，第二部 地面远征",
+          "tier": "待定档",
+          "image": "assets/c_2dbc0e0345.jpg"
+        },
+        {
+          "id": "c_ec8af45cba",
+          "game": "胜利女神：妮姬",
+          "chapter": "第19章「乐园」",
+          "note": "主线第19章，第二部 地面远征",
+          "tier": "待定档",
+          "image": "assets/c_ec8af45cba.jpg"
+        },
+        {
+          "id": "c_806f1044d0",
+          "game": "胜利女神：妮姬",
+          "chapter": "第20章「火龙」",
+          "note": "主线第20章，第二部 地面远征",
+          "tier": "待定档",
+          "image": "assets/c_806f1044d0.jpg"
+        },
+        {
+          "id": "c_6d8a44777b",
+          "game": "胜利女神：妮姬",
+          "chapter": "第21章「巨鲸」",
+          "note": "主线第21章，第二部 地面远征",
+          "tier": "待定档",
+          "image": "assets/c_6d8a44777b.jpg"
+        },
+        {
+          "id": "c_524cf355bf",
+          "game": "胜利女神：妮姬",
+          "chapter": "第22章「侵略」",
+          "note": "主线第22章，第二部 地面远征",
+          "tier": "待定档",
+          "image": "assets/c_524cf355bf.jpg"
+        },
+        {
+          "id": "c_4bfa037359",
+          "game": "胜利女神：妮姬",
+          "chapter": "第23章「监狱」",
+          "note": "主线第23章，第二部 地面远征",
+          "tier": "待定档",
+          "image": "assets/c_4bfa037359.jpg"
+        },
+        {
+          "id": "c_af567ed9a2",
+          "game": "胜利女神：妮姬",
+          "chapter": "第24章「驱逐」",
+          "note": "主线第24章，第二部 地面远征",
+          "tier": "待定档",
+          "image": "assets/c_af567ed9a2.jpg"
+        },
+        {
+          "id": "c_cad8474198",
+          "game": "胜利女神：妮姬",
+          "chapter": "第25章「追踪」",
+          "note": "主线第25章，第二部 地面远征",
+          "tier": "待定档",
+          "image": "assets/c_cad8474198.jpg"
+        },
+        {
+          "id": "c_9bd1226096",
+          "game": "胜利女神：妮姬",
+          "chapter": "第26章「回到故乡」",
+          "note": "主线第26章，第二部 地面远征",
+          "tier": "待定档",
+          "image": "assets/c_9bd1226096.jpg"
+        },
+        {
+          "id": "c_cc49d223cc",
+          "game": "胜利女神：妮姬",
+          "chapter": "第27章「探索」",
+          "note": "主线第27章，第二部 地面远征",
+          "tier": "待定档",
+          "image": "assets/c_cc49d223cc.jpg"
+        },
+        {
+          "id": "c_73878b864b",
+          "game": "胜利女神：妮姬",
+          "chapter": "第28章「未知」",
+          "note": "主线第28章，第二部 地面远征",
+          "tier": "待定档",
+          "image": "assets/c_73878b864b.jpg"
+        },
+        {
+          "id": "c_3cac0ab2aa",
+          "game": "胜利女神：妮姬",
+          "chapter": "第29章「营救」",
+          "note": "主线第29章，第二部 地面远征",
+          "tier": "待定档",
+          "image": "assets/c_3cac0ab2aa.jpg"
+        },
+        {
+          "id": "c_c32bb87223",
+          "game": "胜利女神：妮姬",
+          "chapter": "第30章「宝物」",
+          "note": "主线第30章，第二部 地面远征",
+          "tier": "待定档",
+          "image": "assets/c_c32bb87223.jpg"
+        },
+        {
+          "id": "c_a669824292",
+          "game": "胜利女神：妮姬",
+          "chapter": "第31章「魔兽」",
+          "note": "主线第31章，第三部 灰姑娘与四兽",
+          "tier": "待定档",
+          "image": "assets/c_a669824292.jpg"
+        },
+        {
+          "id": "c_a5865c849b",
+          "game": "胜利女神：妮姬",
+          "chapter": "第32章「前行」",
+          "note": "主线第32章，第三部 灰姑娘与四兽",
+          "tier": "待定档",
+          "image": "assets/c_a5865c849b.jpg"
+        },
+        {
+          "id": "c_85453613b9",
+          "game": "胜利女神：妮姬",
+          "chapter": "第33章「冲突」",
+          "note": "主线第33章，第三部 灰姑娘与四兽",
+          "tier": "待定档",
+          "image": "assets/c_85453613b9.jpg"
+        },
+        {
+          "id": "c_f4efd8a38f",
+          "game": "胜利女神：妮姬",
+          "chapter": "第34章「继承」",
+          "note": "主线第34章，第三部 灰姑娘与四兽",
+          "tier": "待定档",
+          "image": "assets/c_f4efd8a38f.jpg"
+        },
+        {
+          "id": "c_485546c69a",
+          "game": "胜利女神：妮姬",
+          "chapter": "第35章「对话」",
+          "note": "主线第35章，第三部 灰姑娘与四兽",
+          "tier": "待定档",
+          "image": "assets/c_485546c69a.jpg"
+        },
+        {
+          "id": "c_3871faf4c4",
+          "game": "胜利女神：妮姬",
+          "chapter": "第36章「背叛」",
+          "note": "主线第36章，第三部 灰姑娘与四兽",
+          "tier": "待定档",
+          "image": "assets/c_3871faf4c4.jpg"
+        },
+        {
+          "id": "c_17071ac321",
+          "game": "胜利女神：妮姬",
+          "chapter": "第37章「奋战」",
+          "note": "主线第37章，第三部 灰姑娘与四兽",
+          "tier": "待定档",
+          "image": "assets/c_17071ac321.jpg"
+        },
+        {
+          "id": "c_f117c11c08",
+          "game": "胜利女神：妮姬",
+          "chapter": "第38章「贪食」",
+          "note": "主线第38章，第三部 灰姑娘与四兽",
+          "tier": "待定档",
+          "image": "assets/c_f117c11c08.jpg"
+        },
+        {
+          "id": "c_1404270df8",
+          "game": "胜利女神：妮姬",
+          "chapter": "第39章「人子」",
+          "note": "主线第39章，第三部 灰姑娘与四兽",
+          "tier": "待定档",
+          "image": "assets/c_1404270df8.jpg"
+        },
+        {
+          "id": "c_0def119870",
+          "game": "胜利女神：妮姬",
+          "chapter": "第40章「选择」",
+          "note": "主线第40章，第三部 灰姑娘与四兽",
+          "tier": "待定档",
+          "image": "assets/c_0def119870.jpg"
+        },
+        {
+          "id": "c_d9deca9113",
+          "game": "胜利女神：妮姬",
+          "chapter": "第41章「诞生」",
+          "note": "主线第41章，第三部 灰姑娘与四兽",
+          "tier": "待定档",
+          "image": "assets/c_d9deca9113.jpg"
+        },
+        {
+          "id": "c_30757fa5da",
+          "game": "胜利女神：妮姬",
+          "chapter": "第42章「唯一」",
+          "note": "主线第42章，第三部 灰姑娘与四兽",
+          "tier": "待定档",
+          "image": "assets/c_30757fa5da.jpg"
+        },
+        {
+          "id": "c_9eb925e03e",
+          "game": "胜利女神：妮姬",
+          "chapter": "第43章「钥匙」",
+          "note": "主线第43章，第四部 钥匙与起义",
+          "tier": "待定档",
+          "image": "assets/c_9eb925e03e.jpg"
+        },
+        {
+          "id": "c_8f0afeeb7e",
+          "game": "胜利女神：妮姬",
+          "chapter": "第44章「行动」",
+          "note": "主线第44章，第四部 钥匙与起义",
+          "tier": "待定档",
+          "image": "assets/c_8f0afeeb7e.jpg"
+        },
+        {
+          "id": "c_faa4a8acdf",
+          "game": "胜利女神：妮姬",
+          "chapter": "第45章「代价」",
+          "note": "主线第45章，第四部 钥匙与起义",
+          "tier": "待定档",
+          "image": "assets/c_faa4a8acdf.jpg"
+        },
+        {
+          "id": "c_b81dc9311a",
+          "game": "胜利女神：妮姬",
+          "chapter": "第46章「新生」",
+          "note": "主线第46章，第四部 钥匙与起义",
+          "tier": "待定档",
+          "image": "assets/c_b81dc9311a.jpg"
+        },
+        {
+          "id": "c_9fba81e880",
+          "game": "胜利女神：妮姬",
+          "chapter": "第47章「开战」",
+          "note": "主线第47章，第五部 最终决战",
+          "tier": "待定档",
+          "image": "assets/c_9fba81e880.jpg"
+        },
+        {
+          "id": "c_dea715e483",
+          "game": "胜利女神：妮姬",
+          "chapter": "第48章「重生」",
+          "note": "主线第48章，第五部 最终决战",
+          "tier": "待定档",
+          "image": "assets/c_dea715e483.jpg"
+        },
+        {
+          "id": "c_1f9929e7fb",
+          "game": "胜利女神：妮姬",
+          "chapter": "第49章「决战」",
+          "note": "主线第49章，第五部 最终决战",
+          "tier": "待定档",
+          "image": "assets/c_1f9929e7fb.jpg"
+        },
+        {
+          "id": "c_01e70d7078",
+          "game": "胜利女神：妮姬",
+          "chapter": "第50章「启程」",
+          "note": "主线第50章，第五部 最终决战",
+          "tier": "待定档",
+          "image": "assets/c_01e70d7078.jpg"
+        },
+        {
+          "id": "c_e413378943",
+          "game": "胜利女神：妮姬",
+          "chapter": "周年「RED ASH」",
+          "note": "1 周年活动剧情，小红帽与女神部队前史，高口碑",
+          "tier": "待定档",
+          "image": "assets/c_e413378943.jpg"
+        },
+        {
+          "id": "c_64a9a28bcc",
+          "game": "胜利女神：妮姬",
+          "chapter": "周年「LAST KINGDOM」",
+          "note": "1.5 周年活动剧情，王国的过去",
+          "tier": "待定档",
+          "image": "assets/c_64a9a28bcc.jpg"
+        },
+        {
+          "id": "c_e6a8e2e6c5",
+          "game": "胜利女神：妮姬",
+          "chapter": "周年「OLD TALES」",
+          "note": "2 周年活动剧情，灰姑娘/第二代童话，高口碑",
+          "tier": "待定档",
+          "image": "assets/c_e6a8e2e6c5.jpg"
+        },
+        {
+          "id": "c_f32550e56f",
+          "game": "胜利女神：妮姬",
+          "chapter": "周年「UNBREAKABLE SPHERE」",
+          "note": "2.5 周年活动剧情，四兽篇",
+          "tier": "待定档",
+          "image": "assets/c_f32550e56f.jpg"
+        },
+        {
+          "id": "c_4b07ae6f05",
+          "game": "胜利女神：妮姬",
+          "chapter": "周年「GODDESS FALL」",
+          "note": "3 周年活动剧情，女神部队覆灭与莉莉维丝",
+          "tier": "待定档",
+          "image": "assets/c_4b07ae6f05.jpg"
+        },
+        {
+          "id": "c_99fc305aa5",
+          "game": "胜利女神：妮姬",
+          "chapter": "周年「STAR ANIS」",
+          "note": "3.5 周年活动剧情，阿妮斯与 T.T. STAR，第三次地面收复战前奏",
+          "tier": "待定档",
+          "image": "assets/c_99fc305aa5.jpg"
+        },
+        {
+          "id": "c_debaf05fe2",
+          "game": "胜利女神：妮姬",
+          "chapter": "周年「MARIA-ɳ」",
+          "note": "4 周年活动剧情，玛丽安与指挥官前史",
+          "tier": "待定档",
+          "image": "assets/c_debaf05fe2.jpg"
+        },
+        {
+          "id": "c_72d6c279bf",
+          "game": "胜利女神：妮姬",
+          "chapter": "番外「Second Affection」",
+          "note": "番外篇，主线衍生分支",
+          "tier": "待定档",
+          "image": "assets/c_72d6c279bf.jpg"
+        },
+        {
+          "id": "c_50da01d510",
+          "game": "胜利女神：妮姬",
+          "chapter": "番外「WORDLESS」",
+          "note": "番外篇，尤妮与米哈拉",
+          "tier": "待定档",
+          "image": "assets/c_50da01d510.jpg"
+        },
+        {
+          "id": "c_e628bc1aa1",
+          "game": "胜利女神：妮姬",
+          "chapter": "番外「MUDFISH」",
+          "note": "番外篇，小美人鱼的孤独漂流",
+          "tier": "待定档",
+          "image": "assets/c_e628bc1aa1.jpg"
+        },
+        {
+          "id": "c_be1b6ac459",
+          "game": "胜利女神：妮姬",
+          "chapter": "活动「NEW YEAR, NEW SWORD」",
+          "note": "新年活动，红莲与姐姐的往事",
+          "tier": "待定档",
+          "image": "assets/c_be1b6ac459.jpg"
+        },
+        {
+          "id": "c_dfab01b876",
+          "game": "胜利女神：妮姬",
+          "chapter": "活动「FOOTSTEP, WALK, RUN」",
+          "note": "拉毗继承一切、向前迈步前讲述的过去",
+          "tier": "待定档",
+          "image": "assets/c_dfab01b876.jpg"
+        },
+        {
+          "id": "c_61c5a0d2c6",
+          "game": "胜利女神：妮姬",
+          "chapter": "活动「BRAND NEW YEAR」",
+          "note": "新年活动",
+          "tier": "待定档",
+          "image": "assets/c_61c5a0d2c6.jpg"
+        },
+        {
+          "id": "c_7a10fcc0bc",
+          "game": "胜利女神：妮姬",
+          "chapter": "活动「GREAT VILLAIN UNION」",
+          "note": "2026 德雷克主题活动",
+          "tier": "待定档",
+          "image": "assets/c_7a10fcc0bc.jpg"
+        },
+        {
+          "id": "c_5a2498e173",
+          "game": "胜利女神：妮姬",
+          "chapter": "活动「COIN RUSH SHOWDOWN」",
+          "note": "2026-09 兔女郎活动",
+          "tier": "待定档",
+          "image": "assets/c_5a2498e173.jpg"
+        },
+        {
+          "id": "c_5274939ccb",
+          "game": "胜利女神：妮姬",
+          "chapter": "活动「License to Kill」",
+          "note": "EX 活动，执刑许可",
+          "tier": "待定档",
+          "image": "assets/c_5274939ccb.jpg"
+        },
+        {
+          "id": "c_1337827104",
+          "game": "胜利女神：妮姬",
+          "chapter": "活动「BOW-WOW PARADISE」",
+          "note": "2025-07 汪汪乐园",
+          "tier": "待定档",
+          "image": "assets/c_1337827104.jpg"
+        },
+        {
+          "id": "c_3567f260db",
+          "game": "胜利女神：妮姬",
+          "chapter": "活动「DIRTY BACKYARD」",
+          "note": "2026-06 牡丹黑道线",
+          "tier": "待定档",
+          "image": "assets/c_3567f260db.jpg"
+        },
+        {
+          "id": "c_acb9ec9366",
+          "game": "胜利女神：妮姬",
+          "chapter": "活动「KILL THE LORD」",
+          "note": "2026-08 D：杀手妻子",
+          "tier": "待定档",
+          "image": "assets/c_acb9ec9366.jpg"
+        },
+        {
+          "id": "c_b2e9cfb85b",
+          "game": "胜利女神：妮姬",
+          "chapter": "活动「JUVENILE DAYS」",
+          "note": "2026-08 爱因主题活动",
+          "tier": "待定档",
+          "image": "assets/c_b2e9cfb85b.jpg"
+        },
+        {
+          "id": "c_30a72e59de",
+          "game": "胜利女神：妮姬",
+          "chapter": "活动「TRUE FLAVOR」",
+          "note": "2026-11 克劳斯特主题活动",
+          "tier": "待定档",
+          "image": "assets/c_30a72e59de.jpg"
         }
       ]
     },
