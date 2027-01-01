@@ -1,7 +1,7 @@
 {
  "generatedAt": "2026-12-31",
  "policy": "wiki_cg > wiki_file > strict_chapter_search > game_visual",
- "count": 518,
+ "count": 640,
  "items": [
   {
    "id": "c_1a33267b3b",
@@ -4341,232 +4341,193 @@
    "source": "assets/c_482a97dc47.jpg"
   },
   {
-   "id": "c_cb79060cc0",
-   "game": "碧蓝幻想",
-   "chapter": "周年活动「000」",
-   "status": "chapter_search",
-   "title": "碧蓝幻想 3周年活动PV",
-   "source": "chapter_search",
-   "url": "https://i1.hdslb.com/bfs/archive/93c01840dd6eba44b38c79179d7f2d865ddb650f.jpg@480w_270h_1c"
+   "id": "c_e413378943",
+   "game": "胜利女神：妮姬",
+   "chapter": "周年「RED ASH」",
+   "status": "wiki_nikke",
+   "title": "Red_Ash_splash_1.jpg",
+   "source": "nikke.fandom.com",
+   "url": "https://static.wikia.nocookie.net/nikke-goddess-of-victory-international/images/5/51/Red_Ash_splash_1.jpg/revision/latest?cb=20231028154835"
   },
   {
-   "id": "c_012ee9c355",
-   "game": "赛马娘",
-   "chapter": "主线「梦想光辉将永世传承」",
-   "status": "cached",
-   "title": "",
-   "source": "assets/c_012ee9c355.jpg"
+   "id": "c_64a9a28bcc",
+   "game": "胜利女神：妮姬",
+   "chapter": "周年「LAST KINGDOM」",
+   "status": "wiki_nikke",
+   "title": "Last_Kingdom_Cutscene_03.png",
+   "source": "nikke.fandom.com",
+   "url": "https://static.wikia.nocookie.net/nikke-goddess-of-victory-international/images/0/0c/Last_Kingdom_Cutscene_03.png/revision/latest?cb=20240425135418"
   },
   {
-   "id": "c_94dd099b1f",
-   "game": "白银之城",
-   "chapter": "后续「无染睡美人」",
-   "status": "cached",
-   "title": "",
-   "source": "assets/c_94dd099b1f.jpg"
+   "id": "c_e6a8e2e6c5",
+   "game": "胜利女神：妮姬",
+   "chapter": "周年「OLD TALES」",
+   "status": "wiki_nikke",
+   "title": "Old_Tales_splash_2.jpg",
+   "source": "nikke.fandom.com",
+   "url": "https://static.wikia.nocookie.net/nikke-goddess-of-victory-international/images/0/06/Old_Tales_splash_2.jpg/revision/latest?cb=20241028191055"
   },
   {
-   "id": "c_b4a796d6cb",
-   "game": "白银之城",
-   "chapter": "第一章「焚尽灰姑娘」",
-   "status": "cached",
-   "title": "",
-   "source": "assets/c_b4a796d6cb.jpg"
+   "id": "c_f32550e56f",
+   "game": "胜利女神：妮姬",
+   "chapter": "周年「UNBREAKABLE SPHERE」",
+   "status": "wiki_nikke",
+   "title": "Unbreakable_Sphere_splash_1.jpg",
+   "source": "nikke.fandom.com",
+   "url": "https://static.wikia.nocookie.net/nikke-goddess-of-victory-international/images/d/d1/Unbreakable_Sphere_splash_1.jpg/revision/latest?cb=20250419120523"
   },
   {
-   "id": "c_eafe14d9a1",
-   "game": "终末地",
-   "chapter": "1.0 四号谷地",
-   "status": "cached",
-   "title": "",
-   "source": "assets/c_eafe14d9a1.jpg"
+   "id": "c_4b07ae6f05",
+   "game": "胜利女神：妮姬",
+   "chapter": "周年「GODDESS FALL」",
+   "status": "wiki_nikke",
+   "title": "Goddess_Fall_Event_Title.png",
+   "source": "nikke.fandom.com",
+   "url": "https://static.wikia.nocookie.net/nikke-goddess-of-victory-international/images/4/4e/Goddess_Fall_Event_Title.png/revision/latest?cb=20251106133107"
   },
   {
-   "id": "c_75d5237b65",
-   "game": "终末地",
-   "chapter": "1.1 清波寨",
-   "status": "cached",
-   "title": "",
-   "source": "assets/c_75d5237b65.jpg"
+   "id": "c_99fc305aa5",
+   "game": "胜利女神：妮姬",
+   "chapter": "周年「STAR ANIS」",
+   "status": "wiki_nikke",
+   "title": "Star_Anis_splash_1.jpg",
+   "source": "nikke.fandom.com",
+   "url": "https://static.wikia.nocookie.net/nikke-goddess-of-victory-international/images/e/e0/Star_Anis_splash_1.jpg/revision/latest?cb=20260418114515"
   },
   {
-   "id": "c_ebdc2ccaf4",
-   "game": "终末地",
-   "chapter": "1.2「北部禁区」",
-   "status": "game_visual",
-   "title": "明日方舟:终末地再次测试pv公开!国服国际服测试同步开启!",
-   "source": "game_visual",
-   "url": "https://i0.hdslb.com/bfs/archive/3932fab1e96ef1f5c7126734ad6bff2d4a4c0502.jpg"
+   "id": "c_debaf05fe2",
+   "game": "胜利女神：妮姬",
+   "chapter": "周年「MARIA-ɳ」",
+   "status": "wiki_nikke",
+   "title": "MARIA-n_splash_1.jpg",
+   "source": "nikke.fandom.com",
+   "url": "https://static.wikia.nocookie.net/nikke-goddess-of-victory-international/images/4/44/MARIA-n_splash_1.jpg/revision/latest?cb=20261025005402"
   },
   {
-   "id": "c_f6ed0ef61f",
-   "game": "终末地",
-   "chapter": "1.3 主线",
-   "status": "game_visual",
-   "title": "《明日方舟:终末地》公开新PV / 10月国产网络游戏版号发放",
-   "source": "game_visual",
-   "url": "https://n.sinaimg.cn/sinakd20231027s/581/w883h498/20231027/4360-dd6f2d4f7b036e0a4ae5563cc687d231.png"
+   "id": "c_72d6c279bf",
+   "game": "胜利女神：妮姬",
+   "chapter": "番外「Second Affection」",
+   "status": "wiki_nikke",
+   "title": "Storyline_Second_Affection.png",
+   "source": "nikke.fandom.com",
+   "url": "https://static.wikia.nocookie.net/nikke-goddess-of-victory-international/images/e/ea/Storyline_Second_Affection.png/revision/latest?cb=20251215144514"
   },
   {
-   "id": "c_93f0e4e70f",
-   "game": "终末地",
-   "chapter": "1.4",
-   "status": "cached",
-   "title": "",
-   "source": "assets/c_93f0e4e70f.jpg"
+   "id": "c_50da01d510",
+   "game": "胜利女神：妮姬",
+   "chapter": "番外「WORDLESS」",
+   "status": "wiki_nikke",
+   "title": "Wordless_splash_1.jpg",
+   "source": "nikke.fandom.com",
+   "url": "https://static.wikia.nocookie.net/nikke-goddess-of-victory-international/images/7/70/Wordless_splash_1.jpg/revision/latest?cb=20241016121306"
   },
   {
-   "id": "c_d96e821998",
-   "game": "终末地",
-   "chapter": "1.5 主线",
-   "status": "game_visual",
-   "title": "明日方舟:终末地》概念pv公开!3d即时策略rpg玩法_",
-   "source": "game_visual",
-   "url": "https://i2.hdslb.com/bfs/archive/74849f50a644e7f69ef0e43ed74491176bfe362c.jpg"
+   "id": "c_e628bc1aa1",
+   "game": "胜利女神：妮姬",
+   "chapter": "番外「MUDFISH」",
+   "status": "wiki_nikke",
+   "title": "Storyline_Mudfish.png",
+   "source": "nikke.fandom.com",
+   "url": "https://static.wikia.nocookie.net/nikke-goddess-of-victory-international/images/7/7a/Storyline_Mudfish.png/revision/latest?cb=20251215145158"
   },
   {
-   "id": "c_944731afc5",
-   "game": "终末地",
-   "chapter": "1.6",
-   "status": "cached",
-   "title": "",
-   "source": "assets/c_944731afc5.jpg"
+   "id": "c_be1b6ac459",
+   "game": "胜利女神：妮姬",
+   "chapter": "活动「NEW YEAR, NEW SWORD」",
+   "status": "wiki_nikke",
+   "title": "New_Year,_New_Sword_Promo_splash.jpg",
+   "source": "nikke.fandom.com",
+   "url": "https://static.wikia.nocookie.net/nikke-goddess-of-victory-international/images/d/d9/New_Year%2C_New_Sword_Promo_splash.jpg/revision/latest?cb=20231226032440"
   },
   {
-   "id": "c_5bceec6d7d",
-   "game": "蓝色星原",
-   "chapter": "第一章（夏露露村—灾陨者战）",
-   "status": "cached",
-   "title": "",
-   "source": "assets/c_5bceec6d7d.jpg"
+   "id": "c_dfab01b876",
+   "game": "胜利女神：妮姬",
+   "chapter": "活动「FOOTSTEP, WALK, RUN」",
+   "status": "wiki_nikke",
+   "title": "Footstep,_Walk,_Run_splash_1.jpg",
+   "source": "nikke.fandom.com",
+   "url": "https://static.wikia.nocookie.net/nikke-goddess-of-victory-international/images/e/ef/Footstep%2C_Walk%2C_Run_splash_1.jpg/revision/latest?cb=20241223123259"
   },
   {
-   "id": "c_9b1558b76d",
-   "game": "蓝色星原",
-   "chapter": "第一章前期（夏露露村日常）",
-   "status": "cached",
-   "title": "",
-   "source": "assets/c_9b1558b76d.jpg"
+   "id": "c_61c5a0d2c6",
+   "game": "胜利女神：妮姬",
+   "chapter": "活动「BRAND NEW YEAR」",
+   "status": "wiki_nikke",
+   "title": "Brand_New_Year_splash_1.jpg",
+   "source": "nikke.fandom.com",
+   "url": "https://static.wikia.nocookie.net/nikke-goddess-of-victory-international/images/d/d6/Brand_New_Year_splash_1.jpg/revision/latest?cb=20230314082922"
   },
   {
-   "id": "c_500a534371",
-   "game": "永远的7日之都",
-   "chapter": "「两个人的旅途」",
-   "status": "cached",
-   "title": "",
-   "source": "assets/c_500a534371.jpg"
+   "id": "c_7a10fcc0bc",
+   "game": "胜利女神：妮姬",
+   "chapter": "活动「GREAT VILLAIN UNION」",
+   "status": "wiki_nikke",
+   "title": "Great_Villain_Union_splash_1.jpg",
+   "source": "nikke.fandom.com",
+   "url": "https://static.wikia.nocookie.net/nikke-goddess-of-victory-international/images/6/6c/Great_Villain_Union_splash_1.jpg/revision/latest?cb=20260831054639"
   },
   {
-   "id": "c_d7b76246c5",
-   "game": "少女前线2",
-   "chapter": "主线（重置后）",
-   "status": "cached",
-   "title": "",
-   "source": "assets/c_d7b76246c5.jpg"
+   "id": "c_5a2498e173",
+   "game": "胜利女神：妮姬",
+   "chapter": "活动「COIN RUSH SHOWDOWN」",
+   "status": "wiki_nikke",
+   "title": "Coin_Rush_Showdown_splash_1.jpg",
+   "source": "nikke.fandom.com",
+   "url": "https://static.wikia.nocookie.net/nikke-goddess-of-victory-international/images/e/e1/Coin_Rush_Showdown_splash_1.jpg/revision/latest?cb=20260914172930"
   },
   {
-   "id": "c_5b724be92a",
-   "game": "少女前线2",
-   "chapter": "内测/开服 黛烟活动（雷蒙争议）",
-   "status": "cached",
-   "title": "",
-   "source": "assets/c_5b724be92a.jpg"
+   "id": "c_5274939ccb",
+   "game": "胜利女神：妮姬",
+   "chapter": "活动「License to Kill」",
+   "status": "wiki_nikke",
+   "title": "License_to_Kill_splash_1.jpg",
+   "source": "nikke.fandom.com",
+   "url": "https://static.wikia.nocookie.net/nikke-goddess-of-victory-international/images/4/4c/License_to_Kill_splash_1.jpg/revision/latest?cb=20230409202220"
   },
   {
-   "id": "c_48d62c8644",
-   "game": "公主连结",
-   "chapter": "主线第一部",
-   "status": "cached",
-   "title": "",
-   "source": "assets/c_48d62c8644.jpg"
+   "id": "c_1337827104",
+   "game": "胜利女神：妮姬",
+   "chapter": "活动「BOW-WOW PARADISE」",
+   "status": "wiki_nikke",
+   "title": "Bow-Wow_Paradise_splash_1.jpg",
+   "source": "nikke.fandom.com",
+   "url": "https://static.wikia.nocookie.net/nikke-goddess-of-victory-international/images/e/e2/Bow-Wow_Paradise_splash_1.jpg/revision/latest?cb=20230314093311"
   },
   {
-   "id": "c_8381e5211a",
-   "game": "异环",
-   "chapter": "1.0 开篇",
-   "status": "cached",
-   "title": "",
-   "source": "assets/c_8381e5211a.jpg"
+   "id": "c_3567f260db",
+   "game": "胜利女神：妮姬",
+   "chapter": "活动「DIRTY BACKYARD」",
+   "status": "wiki_nikke",
+   "title": "Dirty_Backyard_splash_1.jpg",
+   "source": "nikke.fandom.com",
+   "url": "https://static.wikia.nocookie.net/nikke-goddess-of-victory-international/images/c/cf/Dirty_Backyard_splash_1.jpg/revision/latest?cb=20240121035704"
   },
   {
-   "id": "c_f96c63dc30",
-   "game": "异环",
-   "chapter": "1.1 版本主线",
-   "status": "game_visual",
-   "title": "异环pv二测新实机角色【哈索尔】技能演示丨慢镜头",
-   "source": "game_visual",
-   "url": "https://i2.hdslb.com/bfs/archive/44168b5a8075f19e65ccd0464a6cfd8ab4322c0e.jpg"
+   "id": "c_acb9ec9366",
+   "game": "胜利女神：妮姬",
+   "chapter": "活动「KILL THE LORD」",
+   "status": "wiki_nikke",
+   "title": "Kill_the_Lord_Splash_1.jpg",
+   "source": "nikke.fandom.com",
+   "url": "https://static.wikia.nocookie.net/nikke-goddess-of-victory-international/images/4/4a/Kill_the_Lord_Splash_1.jpg/revision/latest?cb=20240302032630"
   },
   {
-   "id": "c_374d822d3d",
-   "game": "异环",
-   "chapter": "1.2 版本主线",
-   "status": "game_visual",
-   "title": "幻塔工作室新作《异环》首曝预告PV",
-   "source": "game_visual",
-   "url": "https://pic3.zhimg.com/v2-0128a915dc6b5f00bf7b2080d2e31c62_r.jpg"
+   "id": "c_b2e9cfb85b",
+   "game": "胜利女神：妮姬",
+   "chapter": "活动「JUVENILE DAYS」",
+   "status": "wiki_nikke",
+   "title": "Juvenile_Days_splash_1.jpg",
+   "source": "nikke.fandom.com",
+   "url": "https://static.wikia.nocookie.net/nikke-goddess-of-victory-international/images/d/d0/Juvenile_Days_splash_1.jpg/revision/latest?cb=20240722114716"
   },
   {
-   "id": "c_f2e663d855",
-   "game": "异环",
-   "chapter": "1.3 版本主线",
-   "status": "game_visual",
-   "title": "《异环》4种语言配音对比 新「共存测试」招募pv丨「你好,新人」",
-   "source": "game_visual",
-   "url": "https://i0.hdslb.com/bfs/archive/ad96ab792c51017c9fb7cdf4dfd8a69bf19d9fec.jpg"
-  },
-  {
-   "id": "c_7f377b11af",
-   "game": "异环",
-   "chapter": "1.4 版本主线",
-   "status": "game_visual",
-   "title": "IGN提前泄露《异环》首爆PV 受到玩家的强烈不满",
-   "source": "game_visual",
-   "url": "https://doc-fd.zol-img.com.cn/t_s2000x2000/g7/M00/02/0D/ChMkLGaoYLiIeREmAAoRWvFDJ8UAAhL_gMTxb0AChFy101.jpg"
-  },
-  {
-   "id": "c_966bd922b5",
-   "game": "异环",
-   "chapter": "1.5「再会于数海」",
-   "status": "game_visual",
-   "title": "国产多平台二游《异环》新PV:暴雨劫难都市陷入危机",
-   "source": "game_visual",
-   "url": "https://media.9game.cn/gamebase/ieu-gdc-pre-process/images/20250625/11/11/b39a982e8670f478f38b32d892bd93b4.png"
-  },
-  {
-   "id": "c_9ffd6c8190",
-   "game": "异环",
-   "chapter": "1.6「嘉年华不妙夜」",
-   "status": "game_visual",
-   "title": "异环收容测试招募PV正式发布 收容测试即将开启",
-   "source": "game_visual",
-   "url": "https://img.qieyou.com/editor/6825566402361.jpg"
-  },
-  {
-   "id": "c_78b1bdb3d1",
-   "game": "解神者",
-   "chapter": "内测/开服 初玖、少姜与少昊线",
-   "status": "cached",
-   "title": "",
-   "source": "assets/c_78b1bdb3d1.jpg"
-  },
-  {
-   "id": "c_e364548982",
-   "game": "坎公骑冠剑",
-   "chapter": "世界10",
-   "status": "game_visual",
-   "title": "【坎公骑冠剑】2023 二周年庆典 限时活动宣传pv",
-   "source": "game-art-pool",
-   "url": "https://i2.hdslb.com/bfs/archive/7447b5cdfc7c11a845fca86ae1b7887f0909557a.jpg"
-  },
-  {
-   "id": "c_850aa473c8",
-   "game": "坎公骑冠剑",
-   "chapter": "世界11",
-   "status": "game_visual",
-   "title": "【10月/台服】坎公骑冠剑一周年纪念 动画pv",
-   "source": "game_visual",
-   "url": "https://i2.hdslb.com/bfs/archive/650608357cdd0d3207863ed18f3c59de1efedbf0.jpg"
+   "id": "c_30a72e59de",
+   "game": "胜利女神：妮姬",
+   "chapter": "活动「TRUE FLAVOR」",
+   "status": "wiki_nikke",
+   "title": "True_Flavor_splash_1.jpg",
+   "source": "nikke.fandom.com",
+   "url": "https://static.wikia.nocookie.net/nikke-goddess-of-victory-international/images/1/1d/True_Flavor_splash_1.jpg/revision/latest?cb=20250407074220"
   },
   {
    "id": "c_2c1c18e82e",
@@ -5028,337 +4989,682 @@
    "url": "https://static.wikia.nocookie.net/nikke-goddess-of-victory-international/images/d/dd/Album_Chapter_50.png/revision/latest?cb=20261103205320"
   },
   {
-   "id": "c_e413378943",
-   "game": "胜利女神：妮姬",
-   "chapter": "周年「RED ASH」",
-   "status": "wiki_nikke",
-   "title": "Red_Ash_splash_1.jpg",
-   "source": "nikke.fandom.com",
-   "url": "https://static.wikia.nocookie.net/nikke-goddess-of-victory-international/images/5/51/Red_Ash_splash_1.jpg/revision/latest?cb=20231028154835"
+   "id": "c_cb79060cc0",
+   "game": "碧蓝幻想",
+   "chapter": "周年活动「000」",
+   "status": "chapter_search",
+   "title": "碧蓝幻想 3周年活动PV",
+   "source": "chapter_search",
+   "url": "https://i1.hdslb.com/bfs/archive/93c01840dd6eba44b38c79179d7f2d865ddb650f.jpg@480w_270h_1c"
   },
   {
-   "id": "c_64a9a28bcc",
-   "game": "胜利女神：妮姬",
-   "chapter": "周年「LAST KINGDOM」",
-   "status": "wiki_nikke",
-   "title": "Last_Kingdom_Cutscene_03.png",
-   "source": "nikke.fandom.com",
-   "url": "https://static.wikia.nocookie.net/nikke-goddess-of-victory-international/images/0/0c/Last_Kingdom_Cutscene_03.png/revision/latest?cb=20240425135418"
+   "id": "c_012ee9c355",
+   "game": "赛马娘",
+   "chapter": "主线「梦想光辉将永世传承」",
+   "status": "cached",
+   "title": "",
+   "source": "assets/c_012ee9c355.jpg"
   },
   {
-   "id": "c_e6a8e2e6c5",
-   "game": "胜利女神：妮姬",
-   "chapter": "周年「OLD TALES」",
-   "status": "wiki_nikke",
-   "title": "Old_Tales_splash_2.jpg",
-   "source": "nikke.fandom.com",
-   "url": "https://static.wikia.nocookie.net/nikke-goddess-of-victory-international/images/0/06/Old_Tales_splash_2.jpg/revision/latest?cb=20241028191055"
+   "id": "c_94dd099b1f",
+   "game": "白银之城",
+   "chapter": "后续「无染睡美人」",
+   "status": "cached",
+   "title": "",
+   "source": "assets/c_94dd099b1f.jpg"
   },
   {
-   "id": "c_f32550e56f",
-   "game": "胜利女神：妮姬",
-   "chapter": "周年「UNBREAKABLE SPHERE」",
-   "status": "wiki_nikke",
-   "title": "Unbreakable_Sphere_splash_1.jpg",
-   "source": "nikke.fandom.com",
-   "url": "https://static.wikia.nocookie.net/nikke-goddess-of-victory-international/images/d/d1/Unbreakable_Sphere_splash_1.jpg/revision/latest?cb=20250419120523"
+   "id": "c_b4a796d6cb",
+   "game": "白银之城",
+   "chapter": "第一章「焚尽灰姑娘」",
+   "status": "cached",
+   "title": "",
+   "source": "assets/c_b4a796d6cb.jpg"
   },
   {
-   "id": "c_4b07ae6f05",
-   "game": "胜利女神：妮姬",
-   "chapter": "周年「GODDESS FALL」",
-   "status": "wiki_nikke",
-   "title": "Goddess_Fall_Event_Title.png",
-   "source": "nikke.fandom.com",
-   "url": "https://static.wikia.nocookie.net/nikke-goddess-of-victory-international/images/4/4e/Goddess_Fall_Event_Title.png/revision/latest?cb=20251106133107"
-  },
-  {
-   "id": "c_99fc305aa5",
-   "game": "胜利女神：妮姬",
-   "chapter": "周年「STAR ANIS」",
-   "status": "wiki_nikke",
-   "title": "Star_Anis_splash_1.jpg",
-   "source": "nikke.fandom.com",
-   "url": "https://static.wikia.nocookie.net/nikke-goddess-of-victory-international/images/e/e0/Star_Anis_splash_1.jpg/revision/latest?cb=20260418114515"
-  },
-  {
-   "id": "c_debaf05fe2",
-   "game": "胜利女神：妮姬",
-   "chapter": "周年「MARIA-ɳ」",
-   "status": "wiki_nikke",
-   "title": "MARIA-n_splash_1.jpg",
-   "source": "nikke.fandom.com",
-   "url": "https://static.wikia.nocookie.net/nikke-goddess-of-victory-international/images/4/44/MARIA-n_splash_1.jpg/revision/latest?cb=20261025005402"
-  },
-  {
-   "id": "c_72d6c279bf",
-   "game": "胜利女神：妮姬",
-   "chapter": "番外「Second Affection」",
-   "status": "wiki_nikke",
-   "title": "Storyline_Second_Affection.png",
-   "source": "nikke.fandom.com",
-   "url": "https://static.wikia.nocookie.net/nikke-goddess-of-victory-international/images/e/ea/Storyline_Second_Affection.png/revision/latest?cb=20251215144514"
-  },
-  {
-   "id": "c_50da01d510",
-   "game": "胜利女神：妮姬",
-   "chapter": "番外「WORDLESS」",
-   "status": "wiki_nikke",
-   "title": "Wordless_splash_1.jpg",
-   "source": "nikke.fandom.com",
-   "url": "https://static.wikia.nocookie.net/nikke-goddess-of-victory-international/images/7/70/Wordless_splash_1.jpg/revision/latest?cb=20241016121306"
-  },
-  {
-   "id": "c_e628bc1aa1",
-   "game": "胜利女神：妮姬",
-   "chapter": "番外「MUDFISH」",
-   "status": "wiki_nikke",
-   "title": "Storyline_Mudfish.png",
-   "source": "nikke.fandom.com",
-   "url": "https://static.wikia.nocookie.net/nikke-goddess-of-victory-international/images/7/7a/Storyline_Mudfish.png/revision/latest?cb=20251215145158"
-  },
-  {
-   "id": "c_be1b6ac459",
-   "game": "胜利女神：妮姬",
-   "chapter": "活动「NEW YEAR, NEW SWORD」",
-   "status": "wiki_nikke",
-   "title": "New_Year,_New_Sword_Promo_splash.jpg",
-   "source": "nikke.fandom.com",
-   "url": "https://static.wikia.nocookie.net/nikke-goddess-of-victory-international/images/d/d9/New_Year%2C_New_Sword_Promo_splash.jpg/revision/latest?cb=20231226032440"
-  },
-  {
-   "id": "c_dfab01b876",
-   "game": "胜利女神：妮姬",
-   "chapter": "活动「FOOTSTEP, WALK, RUN」",
-   "status": "wiki_nikke",
-   "title": "Footstep,_Walk,_Run_splash_1.jpg",
-   "source": "nikke.fandom.com",
-   "url": "https://static.wikia.nocookie.net/nikke-goddess-of-victory-international/images/e/ef/Footstep%2C_Walk%2C_Run_splash_1.jpg/revision/latest?cb=20241223123259"
-  },
-  {
-   "id": "c_61c5a0d2c6",
-   "game": "胜利女神：妮姬",
-   "chapter": "活动「BRAND NEW YEAR」",
-   "status": "wiki_nikke",
-   "title": "Brand_New_Year_splash_1.jpg",
-   "source": "nikke.fandom.com",
-   "url": "https://static.wikia.nocookie.net/nikke-goddess-of-victory-international/images/d/d6/Brand_New_Year_splash_1.jpg/revision/latest?cb=20230314082922"
-  },
-  {
-   "id": "c_7a10fcc0bc",
-   "game": "胜利女神：妮姬",
-   "chapter": "活动「GREAT VILLAIN UNION」",
-   "status": "wiki_nikke",
-   "title": "Great_Villain_Union_splash_1.jpg",
-   "source": "nikke.fandom.com",
-   "url": "https://static.wikia.nocookie.net/nikke-goddess-of-victory-international/images/6/6c/Great_Villain_Union_splash_1.jpg/revision/latest?cb=20260831054639"
-  },
-  {
-   "id": "c_5a2498e173",
-   "game": "胜利女神：妮姬",
-   "chapter": "活动「COIN RUSH SHOWDOWN」",
-   "status": "wiki_nikke",
-   "title": "Coin_Rush_Showdown_splash_1.jpg",
-   "source": "nikke.fandom.com",
-   "url": "https://static.wikia.nocookie.net/nikke-goddess-of-victory-international/images/e/e1/Coin_Rush_Showdown_splash_1.jpg/revision/latest?cb=20260914172930"
-  },
-  {
-   "id": "c_5274939ccb",
-   "game": "胜利女神：妮姬",
-   "chapter": "活动「License to Kill」",
-   "status": "wiki_nikke",
-   "title": "License_to_Kill_splash_1.jpg",
-   "source": "nikke.fandom.com",
-   "url": "https://static.wikia.nocookie.net/nikke-goddess-of-victory-international/images/4/4c/License_to_Kill_splash_1.jpg/revision/latest?cb=20230409202220"
-  },
-  {
-   "id": "c_1337827104",
-   "game": "胜利女神：妮姬",
-   "chapter": "活动「BOW-WOW PARADISE」",
-   "status": "wiki_nikke",
-   "title": "Bow-Wow_Paradise_splash_1.jpg",
-   "source": "nikke.fandom.com",
-   "url": "https://static.wikia.nocookie.net/nikke-goddess-of-victory-international/images/e/e2/Bow-Wow_Paradise_splash_1.jpg/revision/latest?cb=20230314093311"
-  },
-  {
-   "id": "c_3567f260db",
-   "game": "胜利女神：妮姬",
-   "chapter": "活动「DIRTY BACKYARD」",
-   "status": "wiki_nikke",
-   "title": "Dirty_Backyard_splash_1.jpg",
-   "source": "nikke.fandom.com",
-   "url": "https://static.wikia.nocookie.net/nikke-goddess-of-victory-international/images/c/cf/Dirty_Backyard_splash_1.jpg/revision/latest?cb=20240121035704"
-  },
-  {
-   "id": "c_acb9ec9366",
-   "game": "胜利女神：妮姬",
-   "chapter": "活动「KILL THE LORD」",
-   "status": "wiki_nikke",
-   "title": "Kill_the_Lord_Splash_1.jpg",
-   "source": "nikke.fandom.com",
-   "url": "https://static.wikia.nocookie.net/nikke-goddess-of-victory-international/images/4/4a/Kill_the_Lord_Splash_1.jpg/revision/latest?cb=20240302032630"
-  },
-  {
-   "id": "c_b2e9cfb85b",
-   "game": "胜利女神：妮姬",
-   "chapter": "活动「JUVENILE DAYS」",
-   "status": "wiki_nikke",
-   "title": "Juvenile_Days_splash_1.jpg",
-   "source": "nikke.fandom.com",
-   "url": "https://static.wikia.nocookie.net/nikke-goddess-of-victory-international/images/d/d0/Juvenile_Days_splash_1.jpg/revision/latest?cb=20240722114716"
-  },
-  {
-   "id": "c_30a72e59de",
-   "game": "胜利女神：妮姬",
-   "chapter": "活动「TRUE FLAVOR」",
-   "status": "wiki_nikke",
-   "title": "True_Flavor_splash_1.jpg",
-   "source": "nikke.fandom.com",
-   "url": "https://static.wikia.nocookie.net/nikke-goddess-of-victory-international/images/1/1d/True_Flavor_splash_1.jpg/revision/latest?cb=20250407074220"
-  },
-  {
-   "id": "c_df4d9c29d0",
+   "id": "c_dcd0bdc49d",
    "game": "终末地",
-   "chapter": "干员叙事「陈千语：执剑者」",
-   "status": "bilibili_story",
-   "title": "陈千语：执剑者 · 干员叙事",
+   "chapter": "支线「悲伤总无声」",
+   "status": "official_art",
+   "title": "终末地官方视觉 · 2.0全面革新「苍白的终结者」版本PV",
    "source": "bilibili",
-   "url": "https://i2.hdslb.com/bfs/archive/7dd0b750b760e9366e7b69a7f02b853bec763483.jpg"
+   "url": "https://i0.hdslb.com/bfs/archive/b930c2863ac6ac9b37fe24f176cc5964d3a14d77.jpg"
   },
   {
-   "id": "c_de92d97028",
+   "id": "c_4f55c68946",
    "game": "终末地",
-   "chapter": "干员叙事「群像：暗夜星火」",
-   "status": "bilibili_story",
-   "title": "群像：暗夜星火 · 干员叙事",
+   "chapter": "支线「月往日来」",
+   "status": "official_art",
+   "title": "终末地官方视觉 · 「穿越甚大蘑境与你相逢」版本PV",
    "source": "bilibili",
-   "url": "https://i1.hdslb.com/bfs/archive/3fbe831bf1845a41acfa823b62d4dc5ced993f2e.jpg"
+   "url": "https://i0.hdslb.com/bfs/archive/47cbc4bc40fe8100b7014a2e87c93415ea47e90f.jpg"
   },
   {
-   "id": "c_9a9a7a0bfa",
+   "id": "c_88cdf1ade8",
    "game": "终末地",
-   "chapter": "干员叙事「莱万汀：觉醒」",
-   "status": "bilibili_story",
-   "title": "莱万汀：觉醒 · 干员叙事",
+   "chapter": "支线「有家难奔」",
+   "status": "official_art",
+   "title": "终末地官方视觉 · 「寻遗散记」版本PV",
    "source": "bilibili",
-   "url": "https://i1.hdslb.com/bfs/archive/6d79653990b5c021227ecb833295aae94053eab7.jpg"
+   "url": "https://i2.hdslb.com/bfs/archive/fb0337b47fa8858e15db4b37540765cdb9ee05e9.jpg"
   },
   {
-   "id": "c_59d412f9fc",
+   "id": "c_9af5840caf",
    "game": "终末地",
-   "chapter": "干员叙事「洁尔佩塔：信使的礼物」",
-   "status": "bilibili_story",
-   "title": "洁尔佩塔：信使的礼物 · 干员叙事",
+   "chapter": "支线「如同流星飞越边界」",
+   "status": "official_art",
+   "title": "终末地官方视觉 · 核心章节「春晓时」版本PV",
    "source": "bilibili",
-   "url": "https://i0.hdslb.com/bfs/archive/6b0fc146bbb91fcb5614e412b8cc34e25049d946.jpg"
+   "url": "https://i0.hdslb.com/bfs/archive/53529188d0db729064b2eaa08805e577ffe01b38.jpg"
   },
   {
-   "id": "c_fd3cc12ca5",
+   "id": "c_9f06301cd5",
    "game": "终末地",
-   "chapter": "干员叙事「伊冯：完美笑容算法」",
-   "status": "bilibili_story",
-   "title": "伊冯：完美笑容算法 · 干员叙事",
+   "chapter": "支线「晨星降临」",
+   "status": "official_art",
+   "title": "终末地官方视觉 · 「新潮起，故渊离」版本PV",
    "source": "bilibili",
-   "url": "https://i1.hdslb.com/bfs/archive/e2518dd5dad10a67bacc80436af56a94af950d69.jpg"
+   "url": "https://i2.hdslb.com/bfs/archive/0142e5564f0619f42f6245c432e566c780bad1cd.jpg"
   },
   {
-   "id": "c_f11f0d433a",
+   "id": "c_ca17866c6d",
    "game": "终末地",
-   "chapter": "干员叙事「汤汤：大当家，大气概」",
-   "status": "bilibili_story",
-   "title": "汤汤：大当家，大气概 · 干员叙事",
+   "chapter": "支线「同袍·无名」",
+   "status": "official_art",
+   "title": "终末地官方视觉 · 干员叙事 [小刻：很新的旅程]",
    "source": "bilibili",
-   "url": "https://i1.hdslb.com/bfs/archive/ad5b5bebe344300447ad54c645b9a19bd12dcc78.jpg"
+   "url": "https://i1.hdslb.com/bfs/archive/d7e58eb34ec0f23fdfbca4f2ef59f1d297e6af6c.jpg"
   },
   {
-   "id": "c_4a0f28e219",
+   "id": "c_b6e430c77a",
    "game": "终末地",
-   "chapter": "干员叙事「洛茜：追随英雄的背影」",
-   "status": "bilibili_story",
-   "title": "洛茜：追随英雄的背影 · 干员叙事",
-   "source": "bilibili",
-   "url": "https://i2.hdslb.com/bfs/archive/e1368b09c1f3407127c76d8e83de9eabaf19b71e.jpg"
-  },
-  {
-   "id": "c_62e2ef29e2",
-   "game": "终末地",
-   "chapter": "干员叙事「庄方宜：总有春风归故里」",
-   "status": "bilibili_story",
-   "title": "庄方宜：总有春风归故里 · 干员叙事",
-   "source": "bilibili",
-   "url": "https://i1.hdslb.com/bfs/archive/23ef30d095b9dc63ecdc1a6e67e99148fb25a4cd.jpg"
-  },
-  {
-   "id": "c_a1c6ad874e",
-   "game": "终末地",
-   "chapter": "干员叙事「弭弗：煞星」",
-   "status": "bilibili_story",
-   "title": "弭弗：煞星 · 干员叙事",
-   "source": "bilibili",
-   "url": "https://i1.hdslb.com/bfs/archive/033ff148a9ed8d3736243342bbb59dbe14cbc0ee.jpg"
-  },
-  {
-   "id": "c_bfd77d69cb",
-   "game": "终末地",
-   "chapter": "干员叙事「卡缪：猎血的看护人」",
-   "status": "bilibili_story",
-   "title": "卡缪：猎血的看护人 · 干员叙事",
-   "source": "bilibili",
-   "url": "https://i0.hdslb.com/bfs/archive/d830ecc55d6fd9f83e2637cd58b8f613690e13a8.jpg"
-  },
-  {
-   "id": "c_e6f46755d9",
-   "game": "终末地",
-   "chapter": "干员叙事「诀：履旧尘」",
-   "status": "bilibili_story",
-   "title": "诀：履旧尘 · 干员叙事",
-   "source": "bilibili",
-   "url": "https://i1.hdslb.com/bfs/archive/68d083a282933b2ec876966664e3f367358b157a.jpg"
-  },
-  {
-   "id": "c_8b5f35106c",
-   "game": "终末地",
-   "chapter": "干员叙事「梨诺：心与星的焦点」",
-   "status": "bilibili_story",
-   "title": "梨诺：心与星的焦点 · 干员叙事",
-   "source": "bilibili",
-   "url": "https://i2.hdslb.com/bfs/archive/d6a6370bc8324aec8a86f34ce967442dcad64d8b.jpg"
-  },
-  {
-   "id": "c_7e1d92e621",
-   "game": "终末地",
-   "chapter": "干员叙事「提弗洛斯：萨米维格的孩子」",
-   "status": "bilibili_story",
-   "title": "提弗洛斯：萨米维格的孩子 · 干员叙事",
-   "source": "bilibili",
-   "url": "https://i2.hdslb.com/bfs/archive/aa2e5987b4ae93bef155129e69638eb54afe77fd.jpg"
-  },
-  {
-   "id": "c_7f774ac908",
-   "game": "终末地",
-   "chapter": "干员叙事「祀：洒扫庭除」",
-   "status": "bilibili_story",
-   "title": "祀：洒扫庭除 · 干员叙事",
-   "source": "bilibili",
-   "url": "https://i2.hdslb.com/bfs/archive/6275367fd9f6cf5e990fde3e4562e02505514587.jpg"
-  },
-  {
-   "id": "c_7c0c975c6b",
-   "game": "终末地",
-   "chapter": "干员叙事「明河：归客」",
-   "status": "bilibili_story",
-   "title": "明河：归客 · 干员叙事",
+   "chapter": "支线「同袍·追忆」",
+   "status": "official_art",
+   "title": "终末地官方视觉 · 干员叙事 [明河：归客]",
    "source": "bilibili",
    "url": "https://i0.hdslb.com/bfs/archive/715215d42fe0eafd94bd27dd1ba9dc0fe727b44b.jpg"
   },
   {
-   "id": "c_a70e4f76d5",
+   "id": "c_7a9288bc30",
    "game": "终末地",
-   "chapter": "干员叙事「小刻：很新的旅程」",
-   "status": "bilibili_story",
-   "title": "小刻：很新的旅程 · 干员叙事",
+   "chapter": "支线「同袍·纪念」",
+   "status": "official_art",
+   "title": "终末地官方视觉 · 干员叙事 [祀：洒扫庭除]",
+   "source": "bilibili",
+   "url": "https://i2.hdslb.com/bfs/archive/6275367fd9f6cf5e990fde3e4562e02505514587.jpg"
+  },
+  {
+   "id": "c_cf1300357e",
+   "game": "终末地",
+   "chapter": "支线「同袍·明天」",
+   "status": "official_art",
+   "title": "终末地官方视觉 · 干员叙事 [提弗洛斯：萨米维格的孩子]",
+   "source": "bilibili",
+   "url": "https://i2.hdslb.com/bfs/archive/aa2e5987b4ae93bef155129e69638eb54afe77fd.jpg"
+  },
+  {
+   "id": "c_77d2da0002",
+   "game": "终末地",
+   "chapter": "支线「虫不语·开篇」",
+   "status": "official_art",
+   "title": "终末地官方视觉 · 干员叙事 [群像：暗夜星火]",
+   "source": "bilibili",
+   "url": "https://i1.hdslb.com/bfs/archive/3fbe831bf1845a41acfa823b62d4dc5ced993f2e.jpg"
+  },
+  {
+   "id": "c_7290b41e15",
+   "game": "终末地",
+   "chapter": "支线「虫不语·摘菱屿」",
+   "status": "official_art",
+   "title": "终末地官方视觉 · 干员叙事 [陈千语：执剑者]",
+   "source": "bilibili",
+   "url": "https://i2.hdslb.com/bfs/archive/7dd0b750b760e9366e7b69a7f02b853bec763483.jpg"
+  },
+  {
+   "id": "c_431d2d557e",
+   "game": "终末地",
+   "chapter": "支线「虫不语·南山」",
+   "status": "official_art",
+   "title": "终末地官方视觉 · 2.0全面革新「苍白的终结者」版本PV",
+   "source": "bilibili",
+   "url": "https://i0.hdslb.com/bfs/archive/b930c2863ac6ac9b37fe24f176cc5964d3a14d77.jpg"
+  },
+  {
+   "id": "c_dd839bf10e",
+   "game": "终末地",
+   "chapter": "支线「虫不语·尾声」",
+   "status": "official_art",
+   "title": "终末地官方视觉 · 「穿越甚大蘑境与你相逢」版本PV",
+   "source": "bilibili",
+   "url": "https://i0.hdslb.com/bfs/archive/47cbc4bc40fe8100b7014a2e87c93415ea47e90f.jpg"
+  },
+  {
+   "id": "c_c35804c7e2",
+   "game": "终末地",
+   "chapter": "支线「钟鸣人归」",
+   "status": "official_art",
+   "title": "终末地官方视觉 · 干员叙事 [小刻：很新的旅程]",
    "source": "bilibili",
    "url": "https://i1.hdslb.com/bfs/archive/d7e58eb34ec0f23fdfbca4f2ef59f1d297e6af6c.jpg"
+  },
+  {
+   "id": "c_29cfc0e463",
+   "game": "终末地",
+   "chapter": "支线「钟鸣人归·觅巽」",
+   "status": "official_art",
+   "title": "终末地官方视觉 · 干员叙事 [明河：归客]",
+   "source": "bilibili",
+   "url": "https://i0.hdslb.com/bfs/archive/715215d42fe0eafd94bd27dd1ba9dc0fe727b44b.jpg"
+  },
+  {
+   "id": "c_3a50ce5067",
+   "game": "终末地",
+   "chapter": "支线「钟鸣人归·获坎」",
+   "status": "official_art",
+   "title": "终末地官方视觉 · 干员叙事 [祀：洒扫庭除]",
+   "source": "bilibili",
+   "url": "https://i2.hdslb.com/bfs/archive/6275367fd9f6cf5e990fde3e4562e02505514587.jpg"
+  },
+  {
+   "id": "c_e3b6ab5179",
+   "game": "终末地",
+   "chapter": "支线「钟鸣人归·寻震」",
+   "status": "official_art",
+   "title": "终末地官方视觉 · 干员叙事 [提弗洛斯：萨米维格的孩子]",
+   "source": "bilibili",
+   "url": "https://i2.hdslb.com/bfs/archive/aa2e5987b4ae93bef155129e69638eb54afe77fd.jpg"
+  },
+  {
+   "id": "c_f1df822a4b",
+   "game": "终末地",
+   "chapter": "支线「钟鸣人归·得乾」",
+   "status": "official_art",
+   "title": "终末地官方视觉 · 干员叙事 [梨诺：心与星的焦点]",
+   "source": "bilibili",
+   "url": "https://i2.hdslb.com/bfs/archive/d6a6370bc8324aec8a86f34ce967442dcad64d8b.jpg"
+  },
+  {
+   "id": "c_bffc853a22",
+   "game": "终末地",
+   "chapter": "支线「无色印记·发现」",
+   "status": "official_art",
+   "title": "终末地官方视觉 · 干员叙事 [伊冯：完美笑容算法]",
+   "source": "bilibili",
+   "url": "https://i1.hdslb.com/bfs/archive/e2518dd5dad10a67bacc80436af56a94af950d69.jpg"
+  },
+  {
+   "id": "c_c60da3f934",
+   "game": "终末地",
+   "chapter": "支线「无色印记·探寻」",
+   "status": "official_art",
+   "title": "终末地官方视觉 · 干员叙事 [洁尔佩塔：信使的礼物]",
+   "source": "bilibili",
+   "url": "https://i0.hdslb.com/bfs/archive/6b0fc146bbb91fcb5614e412b8cc34e25049d946.jpg"
+  },
+  {
+   "id": "c_8008f3c943",
+   "game": "终末地",
+   "chapter": "支线「无色印记·揭示」",
+   "status": "official_art",
+   "title": "终末地官方视觉 · 干员叙事 [莱万汀：觉醒]",
+   "source": "bilibili",
+   "url": "https://i1.hdslb.com/bfs/archive/6d79653990b5c021227ecb833295aae94053eab7.jpg"
+  },
+  {
+   "id": "c_8472743a9c",
+   "game": "终末地",
+   "chapter": "支线「归野」",
+   "status": "official_art",
+   "title": "终末地官方视觉 · 干员叙事 [群像：暗夜星火]",
+   "source": "bilibili",
+   "url": "https://i1.hdslb.com/bfs/archive/3fbe831bf1845a41acfa823b62d4dc5ced993f2e.jpg"
+  },
+  {
+   "id": "c_41026f307b",
+   "game": "终末地",
+   "chapter": "支线「无终之恋」",
+   "status": "official_art",
+   "title": "终末地官方视觉 · 干员叙事 [陈千语：执剑者]",
+   "source": "bilibili",
+   "url": "https://i2.hdslb.com/bfs/archive/7dd0b750b760e9366e7b69a7f02b853bec763483.jpg"
+  },
+  {
+   "id": "c_a2859f5b96",
+   "game": "终末地",
+   "chapter": "支线「前缘再续」",
+   "status": "official_art",
+   "title": "终末地官方视觉 · 2.0全面革新「苍白的终结者」版本PV",
+   "source": "bilibili",
+   "url": "https://i0.hdslb.com/bfs/archive/b930c2863ac6ac9b37fe24f176cc5964d3a14d77.jpg"
+  },
+  {
+   "id": "c_05a046d2a2",
+   "game": "终末地",
+   "chapter": "支线「纪念日」",
+   "status": "official_art",
+   "title": "终末地官方视觉 · 「穿越甚大蘑境与你相逢」版本PV",
+   "source": "bilibili",
+   "url": "https://i0.hdslb.com/bfs/archive/47cbc4bc40fe8100b7014a2e87c93415ea47e90f.jpg"
+  },
+  {
+   "id": "c_b92fb5b103",
+   "game": "终末地",
+   "chapter": "支线「刀剑无名·其一」",
+   "status": "official_art",
+   "title": "终末地官方视觉 · 核心章节「丹青渡」版本PV",
+   "source": "bilibili",
+   "url": "https://i1.hdslb.com/bfs/archive/da6dd99e051e9fab274a17d21a23dc074e1df2ea.jpg"
+  },
+  {
+   "id": "c_868dd10020",
+   "game": "终末地",
+   "chapter": "支线「重逢故人·其一」",
+   "status": "official_art",
+   "title": "终末地官方视觉 · 干员叙事 [梨诺：心与星的焦点]",
+   "source": "bilibili",
+   "url": "https://i2.hdslb.com/bfs/archive/d6a6370bc8324aec8a86f34ce967442dcad64d8b.jpg"
+  },
+  {
+   "id": "c_1c19241d03",
+   "game": "终末地",
+   "chapter": "支线「老人与潮·其一」",
+   "status": "official_art",
+   "title": "终末地官方视觉 · 干员叙事 [卡缪：猎血的看护人]",
+   "source": "bilibili",
+   "url": "https://i0.hdslb.com/bfs/archive/d830ecc55d6fd9f83e2637cd58b8f613690e13a8.jpg"
+  },
+  {
+   "id": "c_54a6ed5aa8",
+   "game": "终末地",
+   "chapter": "支线「街角的商店·其一」",
+   "status": "official_art",
+   "title": "终末地官方视觉 · 干员叙事 [庄方宜：总有春风归故里]",
+   "source": "bilibili",
+   "url": "https://i1.hdslb.com/bfs/archive/23ef30d095b9dc63ecdc1a6e67e99148fb25a4cd.jpg"
+  },
+  {
+   "id": "c_103e7195cb",
+   "game": "终末地",
+   "chapter": "支线「再引春来·其一」",
+   "status": "official_art",
+   "title": "终末地官方视觉 · 干员叙事 [伊冯：完美笑容算法]",
+   "source": "bilibili",
+   "url": "https://i1.hdslb.com/bfs/archive/e2518dd5dad10a67bacc80436af56a94af950d69.jpg"
+  },
+  {
+   "id": "c_3ef36e6857",
+   "game": "终末地",
+   "chapter": "支线「泉中客·其一」",
+   "status": "official_art",
+   "title": "终末地官方视觉 · 核心章节「丹青渡」版本PV",
+   "source": "bilibili",
+   "url": "https://i1.hdslb.com/bfs/archive/da6dd99e051e9fab274a17d21a23dc074e1df2ea.jpg"
+  },
+  {
+   "id": "c_8e908f177c",
+   "game": "终末地",
+   "chapter": "支线「夺宝奇兵·其一」",
+   "status": "official_art",
+   "title": "终末地官方视觉 · 「寻遗散记」版本PV",
+   "source": "bilibili",
+   "url": "https://i2.hdslb.com/bfs/archive/fb0337b47fa8858e15db4b37540765cdb9ee05e9.jpg"
+  },
+  {
+   "id": "c_2881a6a89d",
+   "game": "终末地",
+   "chapter": "支线「希望与代价·其一」",
+   "status": "official_art",
+   "title": "终末地官方视觉 · 干员叙事 [诀：履旧尘]",
+   "source": "bilibili",
+   "url": "https://i1.hdslb.com/bfs/archive/68d083a282933b2ec876966664e3f367358b157a.jpg"
+  },
+  {
+   "id": "c_ec1ef11276",
+   "game": "终末地",
+   "chapter": "支线「环带来客·其一」",
+   "status": "official_art",
+   "title": "终末地官方视觉 · 干员叙事 [弭弗：煞星]",
+   "source": "bilibili",
+   "url": "https://i1.hdslb.com/bfs/archive/033ff148a9ed8d3736243342bbb59dbe14cbc0ee.jpg"
+  },
+  {
+   "id": "c_ca5221ea0d",
+   "game": "终末地",
+   "chapter": "支线「晚安，大树·其一」",
+   "status": "official_art",
+   "title": "终末地官方视觉 · 干员叙事 [洛茜：追随英雄的背影]",
+   "source": "bilibili",
+   "url": "https://i2.hdslb.com/bfs/archive/e1368b09c1f3407127c76d8e83de9eabaf19b71e.jpg"
+  },
+  {
+   "id": "c_eafe14d9a1",
+   "game": "终末地",
+   "chapter": "1.0 四号谷地",
+   "status": "cached",
+   "title": "",
+   "source": "assets/c_eafe14d9a1.jpg"
+  },
+  {
+   "id": "c_75d5237b65",
+   "game": "终末地",
+   "chapter": "1.1 清波寨",
+   "status": "cached",
+   "title": "",
+   "source": "assets/c_75d5237b65.jpg"
+  },
+  {
+   "id": "c_ebdc2ccaf4",
+   "game": "终末地",
+   "chapter": "1.2「北部禁区」",
+   "status": "game_visual",
+   "title": "明日方舟:终末地再次测试pv公开!国服国际服测试同步开启!",
+   "source": "game_visual",
+   "url": "https://i0.hdslb.com/bfs/archive/3932fab1e96ef1f5c7126734ad6bff2d4a4c0502.jpg"
+  },
+  {
+   "id": "c_f6ed0ef61f",
+   "game": "终末地",
+   "chapter": "1.3 主线",
+   "status": "game_visual",
+   "title": "《明日方舟:终末地》公开新PV / 10月国产网络游戏版号发放",
+   "source": "game_visual",
+   "url": "https://n.sinaimg.cn/sinakd20231027s/581/w883h498/20231027/4360-dd6f2d4f7b036e0a4ae5563cc687d231.png"
+  },
+  {
+   "id": "c_93f0e4e70f",
+   "game": "终末地",
+   "chapter": "1.4",
+   "status": "cached",
+   "title": "",
+   "source": "assets/c_93f0e4e70f.jpg"
+  },
+  {
+   "id": "c_d96e821998",
+   "game": "终末地",
+   "chapter": "1.5 主线",
+   "status": "game_visual",
+   "title": "明日方舟:终末地》概念pv公开!3d即时策略rpg玩法_",
+   "source": "game_visual",
+   "url": "https://i2.hdslb.com/bfs/archive/74849f50a644e7f69ef0e43ed74491176bfe362c.jpg"
+  },
+  {
+   "id": "c_944731afc5",
+   "game": "终末地",
+   "chapter": "1.6",
+   "status": "cached",
+   "title": "",
+   "source": "assets/c_944731afc5.jpg"
+  },
+  {
+   "id": "c_a87ac9c7ad",
+   "game": "终末地",
+   "chapter": "支线「刀剑无名·其二」",
+   "status": "official_art",
+   "title": "终末地官方视觉 · 「雪凇幽梦」版本PV",
+   "source": "bilibili",
+   "url": "https://i0.hdslb.com/bfs/archive/ef2a66f3bad507d70fa67844611b8d73ca8023e3.jpg"
+  },
+  {
+   "id": "c_8ee810eb58",
+   "game": "终末地",
+   "chapter": "支线「重逢故人·其二」",
+   "status": "official_art",
+   "title": "终末地官方视觉 · 干员叙事 [诀：履旧尘]",
+   "source": "bilibili",
+   "url": "https://i1.hdslb.com/bfs/archive/68d083a282933b2ec876966664e3f367358b157a.jpg"
+  },
+  {
+   "id": "c_0b197283c9",
+   "game": "终末地",
+   "chapter": "支线「老人与潮·其二」",
+   "status": "official_art",
+   "title": "终末地官方视觉 · 干员叙事 [弭弗：煞星]",
+   "source": "bilibili",
+   "url": "https://i1.hdslb.com/bfs/archive/033ff148a9ed8d3736243342bbb59dbe14cbc0ee.jpg"
+  },
+  {
+   "id": "c_5f6a9d326c",
+   "game": "终末地",
+   "chapter": "支线「街角的商店·其二」",
+   "status": "official_art",
+   "title": "终末地官方视觉 · 干员叙事 [洛茜：追随英雄的背影]",
+   "source": "bilibili",
+   "url": "https://i2.hdslb.com/bfs/archive/e1368b09c1f3407127c76d8e83de9eabaf19b71e.jpg"
+  },
+  {
+   "id": "c_018693cabd",
+   "game": "终末地",
+   "chapter": "支线「再引春来·其二」",
+   "status": "official_art",
+   "title": "终末地官方视觉 · 干员叙事 [洁尔佩塔：信使的礼物]",
+   "source": "bilibili",
+   "url": "https://i0.hdslb.com/bfs/archive/6b0fc146bbb91fcb5614e412b8cc34e25049d946.jpg"
+  },
+  {
+   "id": "c_38ee9202c2",
+   "game": "终末地",
+   "chapter": "支线「泉中客·其二」",
+   "status": "official_art",
+   "title": "终末地官方视觉 · 「雪凇幽梦」版本PV",
+   "source": "bilibili",
+   "url": "https://i0.hdslb.com/bfs/archive/ef2a66f3bad507d70fa67844611b8d73ca8023e3.jpg"
+  },
+  {
+   "id": "c_b0462a043d",
+   "game": "终末地",
+   "chapter": "支线「夺宝奇兵·其二」",
+   "status": "official_art",
+   "title": "终末地官方视觉 · 核心章节「春晓时」版本PV",
+   "source": "bilibili",
+   "url": "https://i0.hdslb.com/bfs/archive/53529188d0db729064b2eaa08805e577ffe01b38.jpg"
+  },
+  {
+   "id": "c_5637700b85",
+   "game": "终末地",
+   "chapter": "支线「希望与代价·其二」",
+   "status": "official_art",
+   "title": "终末地官方视觉 · 干员叙事 [卡缪：猎血的看护人]",
+   "source": "bilibili",
+   "url": "https://i0.hdslb.com/bfs/archive/d830ecc55d6fd9f83e2637cd58b8f613690e13a8.jpg"
+  },
+  {
+   "id": "c_b2d98fd7d4",
+   "game": "终末地",
+   "chapter": "支线「环带来客·其二」",
+   "status": "official_art",
+   "title": "终末地官方视觉 · 干员叙事 [庄方宜：总有春风归故里]",
+   "source": "bilibili",
+   "url": "https://i1.hdslb.com/bfs/archive/23ef30d095b9dc63ecdc1a6e67e99148fb25a4cd.jpg"
+  },
+  {
+   "id": "c_2073d72119",
+   "game": "终末地",
+   "chapter": "支线「晚安，大树·其二」",
+   "status": "official_art",
+   "title": "终末地官方视觉 · 干员叙事 [汤汤：大当家，大气概]",
+   "source": "bilibili",
+   "url": "https://i1.hdslb.com/bfs/archive/ad5b5bebe344300447ad54c645b9a19bd12dcc78.jpg"
+  },
+  {
+   "id": "c_6dba6b273e",
+   "game": "终末地",
+   "chapter": "支线「刀剑无名·其三」",
+   "status": "official_art",
+   "title": "终末地官方视觉 · 相伴庆典&核心章节「向渊行」版本PV",
+   "source": "bilibili",
+   "url": "https://i0.hdslb.com/bfs/archive/88f93dc2f46d8f08abccc795723ef885ae06bd4c.jpg"
+  },
+  {
+   "id": "c_b8e80a4d93",
+   "game": "终末地",
+   "chapter": "支线「街角的商店·其三」",
+   "status": "official_art",
+   "title": "终末地官方视觉 · 干员叙事 [汤汤：大当家，大气概]",
+   "source": "bilibili",
+   "url": "https://i1.hdslb.com/bfs/archive/ad5b5bebe344300447ad54c645b9a19bd12dcc78.jpg"
+  },
+  {
+   "id": "c_66b8b58807",
+   "game": "终末地",
+   "chapter": "支线「再引春来·其三」",
+   "status": "official_art",
+   "title": "终末地官方视觉 · 干员叙事 [莱万汀：觉醒]",
+   "source": "bilibili",
+   "url": "https://i1.hdslb.com/bfs/archive/6d79653990b5c021227ecb833295aae94053eab7.jpg"
+  },
+  {
+   "id": "c_b399562a74",
+   "game": "终末地",
+   "chapter": "支线「泉中客·其三」",
+   "status": "official_art",
+   "title": "终末地官方视觉 · 相伴庆典&核心章节「向渊行」版本PV",
+   "source": "bilibili",
+   "url": "https://i0.hdslb.com/bfs/archive/88f93dc2f46d8f08abccc795723ef885ae06bd4c.jpg"
+  },
+  {
+   "id": "c_b240ef4aeb",
+   "game": "终末地",
+   "chapter": "支线「夺宝奇兵·其三」",
+   "status": "official_art",
+   "title": "终末地官方视觉 · 「新潮起，故渊离」版本PV",
+   "source": "bilibili",
+   "url": "https://i2.hdslb.com/bfs/archive/0142e5564f0619f42f6245c432e566c780bad1cd.jpg"
+  },
+  {
+   "id": "c_5bceec6d7d",
+   "game": "蓝色星原",
+   "chapter": "第一章（夏露露村—灾陨者战）",
+   "status": "cached",
+   "title": "",
+   "source": "assets/c_5bceec6d7d.jpg"
+  },
+  {
+   "id": "c_9b1558b76d",
+   "game": "蓝色星原",
+   "chapter": "第一章前期（夏露露村日常）",
+   "status": "cached",
+   "title": "",
+   "source": "assets/c_9b1558b76d.jpg"
+  },
+  {
+   "id": "c_500a534371",
+   "game": "永远的7日之都",
+   "chapter": "「两个人的旅途」",
+   "status": "cached",
+   "title": "",
+   "source": "assets/c_500a534371.jpg"
+  },
+  {
+   "id": "c_d7b76246c5",
+   "game": "少女前线2",
+   "chapter": "主线（重置后）",
+   "status": "cached",
+   "title": "",
+   "source": "assets/c_d7b76246c5.jpg"
+  },
+  {
+   "id": "c_5b724be92a",
+   "game": "少女前线2",
+   "chapter": "内测/开服 黛烟活动（雷蒙争议）",
+   "status": "cached",
+   "title": "",
+   "source": "assets/c_5b724be92a.jpg"
+  },
+  {
+   "id": "c_48d62c8644",
+   "game": "公主连结",
+   "chapter": "主线第一部",
+   "status": "cached",
+   "title": "",
+   "source": "assets/c_48d62c8644.jpg"
+  },
+  {
+   "id": "c_8381e5211a",
+   "game": "异环",
+   "chapter": "1.0 开篇",
+   "status": "cached",
+   "title": "",
+   "source": "assets/c_8381e5211a.jpg"
+  },
+  {
+   "id": "c_f96c63dc30",
+   "game": "异环",
+   "chapter": "1.1 版本主线",
+   "status": "game_visual",
+   "title": "异环pv二测新实机角色【哈索尔】技能演示丨慢镜头",
+   "source": "game_visual",
+   "url": "https://i2.hdslb.com/bfs/archive/44168b5a8075f19e65ccd0464a6cfd8ab4322c0e.jpg"
+  },
+  {
+   "id": "c_374d822d3d",
+   "game": "异环",
+   "chapter": "1.2 版本主线",
+   "status": "game_visual",
+   "title": "幻塔工作室新作《异环》首曝预告PV",
+   "source": "game_visual",
+   "url": "https://pic3.zhimg.com/v2-0128a915dc6b5f00bf7b2080d2e31c62_r.jpg"
+  },
+  {
+   "id": "c_f2e663d855",
+   "game": "异环",
+   "chapter": "1.3 版本主线",
+   "status": "game_visual",
+   "title": "《异环》4种语言配音对比 新「共存测试」招募pv丨「你好,新人」",
+   "source": "game_visual",
+   "url": "https://i0.hdslb.com/bfs/archive/ad96ab792c51017c9fb7cdf4dfd8a69bf19d9fec.jpg"
+  },
+  {
+   "id": "c_7f377b11af",
+   "game": "异环",
+   "chapter": "1.4 版本主线",
+   "status": "game_visual",
+   "title": "IGN提前泄露《异环》首爆PV 受到玩家的强烈不满",
+   "source": "game_visual",
+   "url": "https://doc-fd.zol-img.com.cn/t_s2000x2000/g7/M00/02/0D/ChMkLGaoYLiIeREmAAoRWvFDJ8UAAhL_gMTxb0AChFy101.jpg"
+  },
+  {
+   "id": "c_966bd922b5",
+   "game": "异环",
+   "chapter": "1.5「再会于数海」",
+   "status": "game_visual",
+   "title": "国产多平台二游《异环》新PV:暴雨劫难都市陷入危机",
+   "source": "game_visual",
+   "url": "https://media.9game.cn/gamebase/ieu-gdc-pre-process/images/20250625/11/11/b39a982e8670f478f38b32d892bd93b4.png"
+  },
+  {
+   "id": "c_9ffd6c8190",
+   "game": "异环",
+   "chapter": "1.6「嘉年华不妙夜」",
+   "status": "game_visual",
+   "title": "异环收容测试招募PV正式发布 收容测试即将开启",
+   "source": "game_visual",
+   "url": "https://img.qieyou.com/editor/6825566402361.jpg"
+  },
+  {
+   "id": "c_78b1bdb3d1",
+   "game": "解神者",
+   "chapter": "内测/开服 初玖、少姜与少昊线",
+   "status": "cached",
+   "title": "",
+   "source": "assets/c_78b1bdb3d1.jpg"
+  },
+  {
+   "id": "c_e364548982",
+   "game": "坎公骑冠剑",
+   "chapter": "世界10",
+   "status": "game_visual",
+   "title": "【坎公骑冠剑】2023 二周年庆典 限时活动宣传pv",
+   "source": "game-art-pool",
+   "url": "https://i2.hdslb.com/bfs/archive/7447b5cdfc7c11a845fca86ae1b7887f0909557a.jpg"
+  },
+  {
+   "id": "c_850aa473c8",
+   "game": "坎公骑冠剑",
+   "chapter": "世界11",
+   "status": "game_visual",
+   "title": "【10月/台服】坎公骑冠剑一周年纪念 动画pv",
+   "source": "game_visual",
+   "url": "https://i2.hdslb.com/bfs/archive/650608357cdd0d3207863ed18f3c59de1efedbf0.jpg"
   }
  ]
 }
