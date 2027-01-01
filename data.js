@@ -4772,132 +4772,404 @@ window.TIER_DATA = {
           "image": "assets/c_30a72e59de.jpg"
         },
         {
-          "id": "c_df4d9c29d0",
+          "id": "c_dcd0bdc49d",
           "game": "终末地",
-          "chapter": "干员叙事「陈千语：执剑者」",
-          "note": "2026-01 干员叙事，陈千语个人线",
+          "chapter": "支线「悲伤总无声」",
+          "note": "向渊行支线，应龙特勤队队员的心事",
           "tier": "待定档",
-          "image": "assets/c_df4d9c29d0.jpg"
+          "image": "assets/c_dcd0bdc49d.jpg"
         },
         {
-          "id": "c_de92d97028",
+          "id": "c_4f55c68946",
           "game": "终末地",
-          "chapter": "干员叙事「群像：暗夜星火」",
-          "note": "干员叙事群像篇，2026-01",
+          "chapter": "支线「月往日来」",
+          "note": "向渊行支线，诀托管理员帮黎风的忙",
           "tier": "待定档",
-          "image": "assets/c_de92d97028.jpg"
+          "image": "assets/c_4f55c68946.jpg"
         },
         {
-          "id": "c_9a9a7a0bfa",
+          "id": "c_b92fb5b103",
           "game": "终末地",
-          "chapter": "干员叙事「莱万汀：觉醒」",
-          "note": "干员叙事，莱万汀个人线",
+          "chapter": "支线「刀剑无名·其一」",
+          "note": "向渊行支线，言的委托",
           "tier": "待定档",
-          "image": "assets/c_9a9a7a0bfa.jpg"
+          "image": "assets/c_b92fb5b103.jpg"
         },
         {
-          "id": "c_59d412f9fc",
+          "id": "c_a87ac9c7ad",
           "game": "终末地",
-          "chapter": "干员叙事「洁尔佩塔：信使的礼物」",
-          "note": "干员叙事，洁尔佩塔个人线",
+          "chapter": "支线「刀剑无名·其二」",
+          "note": "向渊行支线，彦宁的调查",
           "tier": "待定档",
-          "image": "assets/c_59d412f9fc.jpg"
+          "image": "assets/c_a87ac9c7ad.jpg"
         },
         {
-          "id": "c_fd3cc12ca5",
+          "id": "c_6dba6b273e",
           "game": "终末地",
-          "chapter": "干员叙事「伊冯：完美笑容算法」",
-          "note": "干员叙事，伊冯个人线",
+          "chapter": "支线「刀剑无名·其三」",
+          "note": "向渊行支线，言与彦宁线的收束",
           "tier": "待定档",
-          "image": "assets/c_fd3cc12ca5.jpg"
+          "image": "assets/c_6dba6b273e.jpg"
         },
         {
-          "id": "c_f11f0d433a",
+          "id": "c_88cdf1ade8",
           "game": "终末地",
-          "chapter": "干员叙事「汤汤：大当家，大气概」",
-          "note": "干员叙事，汤汤个人线",
+          "chapter": "支线「有家难奔」",
+          "note": "向渊行支线，应龙队员的烦恼",
           "tier": "待定档",
-          "image": "assets/c_f11f0d433a.jpg"
+          "image": "assets/c_88cdf1ade8.jpg"
         },
         {
-          "id": "c_4a0f28e219",
+          "id": "c_9af5840caf",
           "game": "终末地",
-          "chapter": "干员叙事「洛茜：追随英雄的背影」",
-          "note": "干员叙事，洛茜个人线",
+          "chapter": "支线「如同流星飞越边界」",
+          "note": "向渊行支线",
           "tier": "待定档",
-          "image": "assets/c_4a0f28e219.jpg"
+          "image": "assets/c_9af5840caf.jpg"
         },
         {
-          "id": "c_62e2ef29e2",
+          "id": "c_9f06301cd5",
           "game": "终末地",
-          "chapter": "干员叙事「庄方宜：总有春风归故里」",
-          "note": "干员叙事，庄方宜个人线",
+          "chapter": "支线「晨星降临」",
+          "note": "向渊行支线",
           "tier": "待定档",
-          "image": "assets/c_62e2ef29e2.jpg"
+          "image": "assets/c_9f06301cd5.jpg"
         },
         {
-          "id": "c_a1c6ad874e",
+          "id": "c_ca17866c6d",
           "game": "终末地",
-          "chapter": "干员叙事「弭弗：煞星」",
-          "note": "干员叙事，弭弗个人线",
+          "chapter": "支线「同袍·无名」",
+          "note": "春晓时支线，弭弗与城建馆地下空间",
           "tier": "待定档",
-          "image": "assets/c_a1c6ad874e.jpg"
+          "image": "assets/c_ca17866c6d.jpg"
         },
         {
-          "id": "c_bfd77d69cb",
+          "id": "c_b6e430c77a",
           "game": "终末地",
-          "chapter": "干员叙事「卡缪：猎血的看护人」",
-          "note": "干员叙事，卡缪个人线",
+          "chapter": "支线「同袍·追忆」",
+          "note": "春晓时支线，弭弗与安思园",
           "tier": "待定档",
-          "image": "assets/c_bfd77d69cb.jpg"
+          "image": "assets/c_b6e430c77a.jpg"
         },
         {
-          "id": "c_e6f46755d9",
+          "id": "c_7a9288bc30",
           "game": "终末地",
-          "chapter": "干员叙事「诀：履旧尘」",
-          "note": "干员叙事，诀个人线",
+          "chapter": "支线「同袍·纪念」",
+          "note": "春晓时支线，铁锚子与永垂壁追悼",
           "tier": "待定档",
-          "image": "assets/c_e6f46755d9.jpg"
+          "image": "assets/c_7a9288bc30.jpg"
         },
         {
-          "id": "c_8b5f35106c",
+          "id": "c_cf1300357e",
           "game": "终末地",
-          "chapter": "干员叙事「梨诺：心与星的焦点」",
-          "note": "干员叙事，梨诺个人线",
+          "chapter": "支线「同袍·明天」",
+          "note": "春晓时支线，弭弗与天师桩维修",
           "tier": "待定档",
-          "image": "assets/c_8b5f35106c.jpg"
+          "image": "assets/c_cf1300357e.jpg"
         },
         {
-          "id": "c_7e1d92e621",
+          "id": "c_868dd10020",
           "game": "终末地",
-          "chapter": "干员叙事「提弗洛斯：萨米维格的孩子」",
-          "note": "干员叙事，提弗洛斯个人线",
+          "chapter": "支线「重逢故人·其一」",
+          "note": "春晓时支线，庄方宜托管理员帮奚墨修复首墩",
           "tier": "待定档",
-          "image": "assets/c_7e1d92e621.jpg"
+          "image": "assets/c_868dd10020.jpg"
         },
         {
-          "id": "c_7f774ac908",
+          "id": "c_8ee810eb58",
           "game": "终末地",
-          "chapter": "干员叙事「祀：洒扫庭除」",
-          "note": "干员叙事，祀个人线",
+          "chapter": "支线「重逢故人·其二」",
+          "note": "春晓时支线，追蟠兽解决首墩异状",
           "tier": "待定档",
-          "image": "assets/c_7f774ac908.jpg"
+          "image": "assets/c_8ee810eb58.jpg"
         },
         {
-          "id": "c_7c0c975c6b",
+          "id": "c_1c19241d03",
           "game": "终末地",
-          "chapter": "干员叙事「明河：归客」",
-          "note": "干员叙事，明河个人线",
+          "chapter": "支线「老人与潮·其一」",
+          "note": "春晓时支线，尹冬寻莫天师",
           "tier": "待定档",
-          "image": "assets/c_7c0c975c6b.jpg"
+          "image": "assets/c_1c19241d03.jpg"
         },
         {
-          "id": "c_a70e4f76d5",
+          "id": "c_0b197283c9",
           "game": "终末地",
-          "chapter": "干员叙事「小刻：很新的旅程」",
-          "note": "干员叙事，小刻个人线",
+          "chapter": "支线「老人与潮·其二」",
+          "note": "春晓时支线，安思园的旧约",
           "tier": "待定档",
-          "image": "assets/c_a70e4f76d5.jpg"
+          "image": "assets/c_0b197283c9.jpg"
+        },
+        {
+          "id": "c_54a6ed5aa8",
+          "game": "终末地",
+          "chapter": "支线「街角的商店·其一」",
+          "note": "春晓时支线，陈千语邀管理员逛方兴衢",
+          "tier": "待定档",
+          "image": "assets/c_54a6ed5aa8.jpg"
+        },
+        {
+          "id": "c_5f6a9d326c",
+          "game": "终末地",
+          "chapter": "支线「街角的商店·其二」",
+          "note": "春晓时支线，田阿姨家的意外",
+          "tier": "待定档",
+          "image": "assets/c_5f6a9d326c.jpg"
+        },
+        {
+          "id": "c_b8e80a4d93",
+          "game": "终末地",
+          "chapter": "支线「街角的商店·其三」",
+          "note": "春晓时支线，田阿姨与阿仔的比赛",
+          "tier": "待定档",
+          "image": "assets/c_b8e80a4d93.jpg"
+        },
+        {
+          "id": "c_103e7195cb",
+          "game": "终末地",
+          "chapter": "支线「再引春来·其一」",
+          "note": "春晓时支线，天师学徒与巡卫的争执",
+          "tier": "待定档",
+          "image": "assets/c_103e7195cb.jpg"
+        },
+        {
+          "id": "c_018693cabd",
+          "game": "终末地",
+          "chapter": "支线「再引春来·其二」",
+          "note": "春晓时支线，陆令香与丙型天师桩",
+          "tier": "待定档",
+          "image": "assets/c_018693cabd.jpg"
+        },
+        {
+          "id": "c_66b8b58807",
+          "game": "终末地",
+          "chapter": "支线「再引春来·其三」",
+          "note": "春晓时支线，污水处理区的熟悉身影",
+          "tier": "待定档",
+          "image": "assets/c_66b8b58807.jpg"
+        },
+        {
+          "id": "c_77d2da0002",
+          "game": "终末地",
+          "chapter": "支线「虫不语·开篇」",
+          "note": "清波寨支线，弭弗托查巡卫",
+          "tier": "待定档",
+          "image": "assets/c_77d2da0002.jpg"
+        },
+        {
+          "id": "c_7290b41e15",
+          "game": "终末地",
+          "chapter": "支线「虫不语·摘菱屿」",
+          "note": "清波寨支线，循脚印西行搜救",
+          "tier": "待定档",
+          "image": "assets/c_7290b41e15.jpg"
+        },
+        {
+          "id": "c_431d2d557e",
+          "game": "终末地",
+          "chapter": "支线「虫不语·南山」",
+          "note": "清波寨支线，乘竹筏寻失踪天师",
+          "tier": "待定档",
+          "image": "assets/c_431d2d557e.jpg"
+        },
+        {
+          "id": "c_dd839bf10e",
+          "game": "终末地",
+          "chapter": "支线「虫不语·尾声」",
+          "note": "清波寨支线，迷踪林的变化",
+          "tier": "待定档",
+          "image": "assets/c_dd839bf10e.jpg"
+        },
+        {
+          "id": "c_3ef36e6857",
+          "game": "终末地",
+          "chapter": "支线「泉中客·其一」",
+          "note": "清波寨支线，祖泉边的呼救",
+          "tier": "待定档",
+          "image": "assets/c_3ef36e6857.jpg"
+        },
+        {
+          "id": "c_38ee9202c2",
+          "game": "终末地",
+          "chapter": "支线「泉中客·其二」",
+          "note": "清波寨支线，向汤汤打听杜鸣",
+          "tier": "待定档",
+          "image": "assets/c_38ee9202c2.jpg"
+        },
+        {
+          "id": "c_b399562a74",
+          "game": "终末地",
+          "chapter": "支线「泉中客·其三」",
+          "note": "清波寨支线，与汤汤会合收束",
+          "tier": "待定档",
+          "image": "assets/c_b399562a74.jpg"
+        },
+        {
+          "id": "c_8e908f177c",
+          "game": "终末地",
+          "chapter": "支线「夺宝奇兵·其一」",
+          "note": "清波寨支线，自称天师的皮奥特",
+          "tier": "待定档",
+          "image": "assets/c_8e908f177c.jpg"
+        },
+        {
+          "id": "c_b0462a043d",
+          "game": "终末地",
+          "chapter": "支线「夺宝奇兵·其二」",
+          "note": "清波寨支线，皮奥特的麻烦续",
+          "tier": "待定档",
+          "image": "assets/c_b0462a043d.jpg"
+        },
+        {
+          "id": "c_b240ef4aeb",
+          "game": "终末地",
+          "chapter": "支线「夺宝奇兵·其三」",
+          "note": "清波寨支线，皮奥特线收束",
+          "tier": "待定档",
+          "image": "assets/c_b240ef4aeb.jpg"
+        },
+        {
+          "id": "c_c35804c7e2",
+          "game": "终末地",
+          "chapter": "支线「钟鸣人归」",
+          "note": "雪凇幽梦支线，尚进与余时归的遂明城往事",
+          "tier": "待定档",
+          "image": "assets/c_c35804c7e2.jpg"
+        },
+        {
+          "id": "c_29cfc0e463",
+          "game": "终末地",
+          "chapter": "支线「钟鸣人归·觅巽」",
+          "note": "雪凇幽梦支线，收集替换件巽",
+          "tier": "待定档",
+          "image": "assets/c_29cfc0e463.jpg"
+        },
+        {
+          "id": "c_3a50ce5067",
+          "game": "终末地",
+          "chapter": "支线「钟鸣人归·获坎」",
+          "note": "雪凇幽梦支线，收集替换件坎",
+          "tier": "待定档",
+          "image": "assets/c_3a50ce5067.jpg"
+        },
+        {
+          "id": "c_e3b6ab5179",
+          "game": "终末地",
+          "chapter": "支线「钟鸣人归·寻震」",
+          "note": "雪凇幽梦支线，收集替换件震",
+          "tier": "待定档",
+          "image": "assets/c_e3b6ab5179.jpg"
+        },
+        {
+          "id": "c_f1df822a4b",
+          "game": "终末地",
+          "chapter": "支线「钟鸣人归·得乾」",
+          "note": "雪凇幽梦支线，收集替换件乾",
+          "tier": "待定档",
+          "image": "assets/c_f1df822a4b.jpg"
+        },
+        {
+          "id": "c_2881a6a89d",
+          "game": "终末地",
+          "chapter": "支线「希望与代价·其一」",
+          "note": "支线，弧光请求帮助众生长地",
+          "tier": "待定档",
+          "image": "assets/c_2881a6a89d.jpg"
+        },
+        {
+          "id": "c_5637700b85",
+          "game": "终末地",
+          "chapter": "支线「希望与代价·其二」",
+          "note": "支线，山洞暗门与米娅的线索",
+          "tier": "待定档",
+          "image": "assets/c_5637700b85.jpg"
+        },
+        {
+          "id": "c_ec1ef11276",
+          "game": "终末地",
+          "chapter": "支线「环带来客·其一」",
+          "note": "支线，法比安·柯林斯的意外状况",
+          "tier": "待定档",
+          "image": "assets/c_ec1ef11276.jpg"
+        },
+        {
+          "id": "c_b2d98fd7d4",
+          "game": "终末地",
+          "chapter": "支线「环带来客·其二」",
+          "note": "支线，艾维文娜与拉奎尔",
+          "tier": "待定档",
+          "image": "assets/c_b2d98fd7d4.jpg"
+        },
+        {
+          "id": "c_ca5221ea0d",
+          "game": "终末地",
+          "chapter": "支线「晚安，大树·其一」",
+          "note": "支线，阿丽娅与詹娜的病况",
+          "tier": "待定档",
+          "image": "assets/c_ca5221ea0d.jpg"
+        },
+        {
+          "id": "c_2073d72119",
+          "game": "终末地",
+          "chapter": "支线「晚安，大树·其二」",
+          "note": "支线，詹娜再度失踪",
+          "tier": "待定档",
+          "image": "assets/c_2073d72119.jpg"
+        },
+        {
+          "id": "c_bffc853a22",
+          "game": "终末地",
+          "chapter": "支线「无色印记·发现」",
+          "note": "支线，碾骨印记的线索",
+          "tier": "待定档",
+          "image": "assets/c_bffc853a22.jpg"
+        },
+        {
+          "id": "c_c60da3f934",
+          "game": "终末地",
+          "chapter": "支线「无色印记·探寻」",
+          "note": "支线，乔斯特的调查进展",
+          "tier": "待定档",
+          "image": "assets/c_c60da3f934.jpg"
+        },
+        {
+          "id": "c_8008f3c943",
+          "game": "终末地",
+          "chapter": "支线「无色印记·揭示」",
+          "note": "支线，碾骨氏族藏宝地",
+          "tier": "待定档",
+          "image": "assets/c_8008f3c943.jpg"
+        },
+        {
+          "id": "c_8472743a9c",
+          "game": "终末地",
+          "chapter": "支线「归野」",
+          "note": "丹青渡支线",
+          "tier": "待定档",
+          "image": "assets/c_8472743a9c.jpg"
+        },
+        {
+          "id": "c_41026f307b",
+          "game": "终末地",
+          "chapter": "支线「无终之恋」",
+          "note": "丹青渡支线，缘缘庄",
+          "tier": "待定档",
+          "image": "assets/c_41026f307b.jpg"
+        },
+        {
+          "id": "c_a2859f5b96",
+          "game": "终末地",
+          "chapter": "支线「前缘再续」",
+          "note": "丹青渡支线，陈千语与汤汤在客栈",
+          "tier": "待定档",
+          "image": "assets/c_a2859f5b96.jpg"
+        },
+        {
+          "id": "c_05a046d2a2",
+          "game": "终末地",
+          "chapter": "支线「纪念日」",
+          "note": "丹青渡支线，客栈帮工的苦恼",
+          "tier": "待定档",
+          "image": "assets/c_05a046d2a2.jpg"
         }
       ]
     },
