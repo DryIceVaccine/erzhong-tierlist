@@ -5049,15 +5049,6 @@
    "url": "https://i2.hdslb.com/bfs/archive/fb0337b47fa8858e15db4b37540765cdb9ee05e9.jpg"
   },
   {
-   "id": "c_9af5840caf",
-   "game": "终末地",
-   "chapter": "支线「如同流星飞越边界」",
-   "status": "official_art",
-   "title": "终末地官方视觉 · 核心章节「春晓时」版本PV",
-   "source": "bilibili",
-   "url": "https://i0.hdslb.com/bfs/archive/53529188d0db729064b2eaa08805e577ffe01b38.jpg"
-  },
-  {
    "id": "c_9f06301cd5",
    "game": "终末地",
    "chapter": "支线「晨星降临」",
@@ -5209,15 +5200,6 @@
    "title": "终末地官方视觉 · 干员叙事 [莱万汀：觉醒]",
    "source": "bilibili",
    "url": "https://i1.hdslb.com/bfs/archive/6d79653990b5c021227ecb833295aae94053eab7.jpg"
-  },
-  {
-   "id": "c_8472743a9c",
-   "game": "终末地",
-   "chapter": "支线「归野」",
-   "status": "official_art",
-   "title": "终末地官方视觉 · 干员叙事 [群像：暗夜星火]",
-   "source": "bilibili",
-   "url": "https://i1.hdslb.com/bfs/archive/3fbe831bf1845a41acfa823b62d4dc5ced993f2e.jpg"
   },
   {
    "id": "c_41026f307b",
@@ -5665,6 +5647,105 @@
    "title": "【10月/台服】坎公骑冠剑一周年纪念 动画pv",
    "source": "game_visual",
    "url": "https://i2.hdslb.com/bfs/archive/650608357cdd0d3207863ed18f3c59de1efedbf0.jpg"
+  },
+  {
+   "id": "c_78635ae203",
+   "game": "终末地",
+   "chapter": "叙事活动「如同流星飞越边界」",
+   "status": "official_art",
+   "title": "终末地官方视觉 · 2.0全面革新「苍白的终结者」版本PV",
+   "source": "bilibili",
+   "url": "https://i0.hdslb.com/bfs/archive/b930c2863ac6ac9b37fe24f176cc5964d3a14d77.jpg"
+  },
+  {
+   "id": "c_b1db30a324",
+   "game": "终末地",
+   "chapter": "叙事活动「归野」",
+   "status": "official_art",
+   "title": "终末地官方视觉 · 「穿越甚大蘑境与你相逢」版本PV",
+   "source": "bilibili",
+   "url": "https://i0.hdslb.com/bfs/archive/47cbc4bc40fe8100b7014a2e87c93415ea47e90f.jpg"
+  },
+  {
+   "id": "c_2c28fde528",
+   "game": "终末地",
+   "chapter": "叙事活动「离群之狼」",
+   "status": "official_art",
+   "title": "终末地官方视觉 · 核心章节「丹青渡」版本PV",
+   "source": "bilibili",
+   "url": "https://i1.hdslb.com/bfs/archive/da6dd99e051e9fab274a17d21a23dc074e1df2ea.jpg"
+  },
+  {
+   "id": "c_b6c0011d31",
+   "game": "终末地",
+   "chapter": "叙事活动「燃尽记忆之灰」",
+   "status": "official_art",
+   "title": "终末地官方视觉 · 「雪凇幽梦」版本PV",
+   "source": "bilibili",
+   "url": "https://i0.hdslb.com/bfs/archive/ef2a66f3bad507d70fa67844611b8d73ca8023e3.jpg"
+  },
+  {
+   "id": "c_868268b3c4",
+   "game": "终末地",
+   "chapter": "叙事活动「爱，呐喊和原型机」",
+   "status": "official_art",
+   "title": "终末地官方视觉 · 相伴庆典&核心章节「向渊行」版本PV",
+   "source": "bilibili",
+   "url": "https://i0.hdslb.com/bfs/archive/88f93dc2f46d8f08abccc795723ef885ae06bd4c.jpg"
+  },
+  {
+   "id": "c_f52d6202c3",
+   "game": "终末地",
+   "chapter": "叙事活动「信使的信」",
+   "status": "official_art",
+   "title": "终末地官方视觉 · 「寻遗散记」版本PV",
+   "source": "bilibili",
+   "url": "https://i2.hdslb.com/bfs/archive/fb0337b47fa8858e15db4b37540765cdb9ee05e9.jpg"
+  },
+  {
+   "id": "c_77f612caf3",
+   "game": "终末地",
+   "chapter": "叙事活动「红骑士」",
+   "status": "official_art",
+   "title": "终末地官方视觉 · 核心章节「春晓时」版本PV",
+   "source": "bilibili",
+   "url": "https://i0.hdslb.com/bfs/archive/53529188d0db729064b2eaa08805e577ffe01b38.jpg"
+  },
+  {
+   "id": "c_17510802c8",
+   "game": "终末地",
+   "chapter": "叙事活动「亡者之舞」",
+   "status": "official_art",
+   "title": "终末地官方视觉 · 「新潮起，故渊离」版本PV",
+   "source": "bilibili",
+   "url": "https://i2.hdslb.com/bfs/archive/0142e5564f0619f42f6245c432e566c780bad1cd.jpg"
+  },
+  {
+   "id": "c_30f3b42f15",
+   "game": "终末地",
+   "chapter": "叙事活动「雾隐冬梦深林中」",
+   "status": "official_art",
+   "title": "终末地官方视觉 · 干员叙事 [小刻：很新的旅程]",
+   "source": "bilibili",
+   "url": "https://i1.hdslb.com/bfs/archive/d7e58eb34ec0f23fdfbca4f2ef59f1d297e6af6c.jpg"
+  },
+  {
+   "id": "c_c30ca6df12",
+   "game": "终末地",
+   "chapter": "叙事活动「蜜饼是我的祈愿」",
+   "status": "official_art",
+   "title": "终末地官方视觉 · 干员叙事 [明河：归客]",
+   "source": "bilibili",
+   "url": "https://i0.hdslb.com/bfs/archive/715215d42fe0eafd94bd27dd1ba9dc0fe727b44b.jpg"
+  },
+  {
+   "id": "c_6f52700370",
+   "game": "终末地",
+   "chapter": "叙事活动「直到世界尽头」",
+   "status": "official_art",
+   "title": "终末地官方视觉 · 干员叙事 [祀：洒扫庭除]",
+   "source": "bilibili",
+   "url": "https://i2.hdslb.com/bfs/archive/6275367fd9f6cf5e990fde3e4562e02505514587.jpg"
   }
  ]
 }
