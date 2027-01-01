@@ -4770,6 +4770,134 @@ window.TIER_DATA = {
           "note": "2026-11 克劳斯特主题活动",
           "tier": "待定档",
           "image": "assets/c_30a72e59de.jpg"
+        },
+        {
+          "id": "c_df4d9c29d0",
+          "game": "终末地",
+          "chapter": "干员叙事「陈千语：执剑者」",
+          "note": "2026-01 干员叙事，陈千语个人线",
+          "tier": "待定档",
+          "image": "assets/c_df4d9c29d0.jpg"
+        },
+        {
+          "id": "c_de92d97028",
+          "game": "终末地",
+          "chapter": "干员叙事「群像：暗夜星火」",
+          "note": "干员叙事群像篇，2026-01",
+          "tier": "待定档",
+          "image": "assets/c_de92d97028.jpg"
+        },
+        {
+          "id": "c_9a9a7a0bfa",
+          "game": "终末地",
+          "chapter": "干员叙事「莱万汀：觉醒」",
+          "note": "干员叙事，莱万汀个人线",
+          "tier": "待定档",
+          "image": "assets/c_9a9a7a0bfa.jpg"
+        },
+        {
+          "id": "c_59d412f9fc",
+          "game": "终末地",
+          "chapter": "干员叙事「洁尔佩塔：信使的礼物」",
+          "note": "干员叙事，洁尔佩塔个人线",
+          "tier": "待定档",
+          "image": "assets/c_59d412f9fc.jpg"
+        },
+        {
+          "id": "c_fd3cc12ca5",
+          "game": "终末地",
+          "chapter": "干员叙事「伊冯：完美笑容算法」",
+          "note": "干员叙事，伊冯个人线",
+          "tier": "待定档",
+          "image": "assets/c_fd3cc12ca5.jpg"
+        },
+        {
+          "id": "c_f11f0d433a",
+          "game": "终末地",
+          "chapter": "干员叙事「汤汤：大当家，大气概」",
+          "note": "干员叙事，汤汤个人线",
+          "tier": "待定档",
+          "image": "assets/c_f11f0d433a.jpg"
+        },
+        {
+          "id": "c_4a0f28e219",
+          "game": "终末地",
+          "chapter": "干员叙事「洛茜：追随英雄的背影」",
+          "note": "干员叙事，洛茜个人线",
+          "tier": "待定档",
+          "image": "assets/c_4a0f28e219.jpg"
+        },
+        {
+          "id": "c_62e2ef29e2",
+          "game": "终末地",
+          "chapter": "干员叙事「庄方宜：总有春风归故里」",
+          "note": "干员叙事，庄方宜个人线",
+          "tier": "待定档",
+          "image": "assets/c_62e2ef29e2.jpg"
+        },
+        {
+          "id": "c_a1c6ad874e",
+          "game": "终末地",
+          "chapter": "干员叙事「弭弗：煞星」",
+          "note": "干员叙事，弭弗个人线",
+          "tier": "待定档",
+          "image": "assets/c_a1c6ad874e.jpg"
+        },
+        {
+          "id": "c_bfd77d69cb",
+          "game": "终末地",
+          "chapter": "干员叙事「卡缪：猎血的看护人」",
+          "note": "干员叙事，卡缪个人线",
+          "tier": "待定档",
+          "image": "assets/c_bfd77d69cb.jpg"
+        },
+        {
+          "id": "c_e6f46755d9",
+          "game": "终末地",
+          "chapter": "干员叙事「诀：履旧尘」",
+          "note": "干员叙事，诀个人线",
+          "tier": "待定档",
+          "image": "assets/c_e6f46755d9.jpg"
+        },
+        {
+          "id": "c_8b5f35106c",
+          "game": "终末地",
+          "chapter": "干员叙事「梨诺：心与星的焦点」",
+          "note": "干员叙事，梨诺个人线",
+          "tier": "待定档",
+          "image": "assets/c_8b5f35106c.jpg"
+        },
+        {
+          "id": "c_7e1d92e621",
+          "game": "终末地",
+          "chapter": "干员叙事「提弗洛斯：萨米维格的孩子」",
+          "note": "干员叙事，提弗洛斯个人线",
+          "tier": "待定档",
+          "image": "assets/c_7e1d92e621.jpg"
+        },
+        {
+          "id": "c_7f774ac908",
+          "game": "终末地",
+          "chapter": "干员叙事「祀：洒扫庭除」",
+          "note": "干员叙事，祀个人线",
+          "tier": "待定档",
+          "image": "assets/c_7f774ac908.jpg"
+        },
+        {
+          "id": "c_7c0c975c6b",
+          "game": "终末地",
+          "chapter": "干员叙事「明河：归客」",
+          "note": "干员叙事，明河个人线",
+          "tier": "待定档",
+          "image": "assets/c_7c0c975c6b.jpg"
+        },
+        {
+          "id": "c_a70e4f76d5",
+          "game": "终末地",
+          "chapter": "干员叙事「小刻：很新的旅程」",
+          "note": "干员叙事，小刻个人线",
+          "tier": "待定档",
+          "image": "assets/c_a70e4f76d5.jpg"
         }
       ]
     },
