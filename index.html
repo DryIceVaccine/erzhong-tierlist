@@ -1023,6 +1023,7 @@
       return window.localStorage.getItem(LOCK_KEY) === '1';
     } catch (e) { return false; }
   })();
+  var ID_MIGRATIONS = {"c_117d2bceb0":"c_c566228cc9","c_e523e0c80f":"c_e087acf768","c_2479538bb3":"c_09ec8964e9","c_f207f7d01f":"c_dbcf49d1e2","c_24d9ab119f":"c_d459809f44","c_05ed764b3b":"c_85be2174b7","c_bd82207737":"c_d404412028","c_e1c48ef3db":"c_da50fc9654","c_e84cd9fced":"c_c4c647cf8e","c_7e875a9d24":"c_bcf61afdd7","c_d756367c6a":"c_aea1ea35df","c_4210d566f9":"c_8e26c30702","c_98d41e4387":"c_873698e634","c_bfbc5b5673":"c_0444fe98f8","c_233e4370f3":"c_cd24df6297","c_c21c43ff3e":"c_06cfd04d6c","c_12b3d1b765":"c_977b49f166","c_a27162b35d":"c_72238278d8","c_1001385e50":"c_08b9dc9953","c_21f6d914b0":"c_692031019e","c_6f18b2300d":"c_3a321e78d6","c_d82cbe4be8":"c_3993ad53b2","c_6190f065cd":"c_557845a63e","c_3fa30ffb24":"c_d4b8c5e8b1","c_b96bbf3e3b":"c_c29124cc80","c_20ac2fc28d":"c_84ed426554","c_382c0d984f":"c_d734c4c5f8","c_2a5bbe488d":"c_89d7ab1e5b","c_75ccd5c255":"c_ec42401bf6","c_ccd7bcdde9":"c_9f701b02e8","c_c90c3be2b6":"c_96de8763e2","c_6e6cdc0a53":"c_13fe5866cc","c_42de5cb907":"c_103c39e179","c_415f325503":"c_bdea04b56e","c_9403f0b00d":"c_546f8bc113","c_14fb5e25d5":"c_0b8c0792e1","c_2cd58f30ca":"c_dc1762ffca","c_cfc46dd839":"c_aa222d2fcd","c_497686e8fa":"c_9a2bb96bc4","c_d6bac8c79e":"c_a2ed58bab6","c_9550748947":"c_ac7bc0c02a","c_7e02ae263b":"c_8b6e8a0ecf","c_0c56efac81":"c_f71bb8c1db","c_cb06ff4a06":"c_52d2cad176","c_b64608effa":"c_75d1e2013d","c_3ef36e6857":"c_df0222470f","c_8e908f177c":"c_88189fd7b7","c_77d2da0002":"c_7bb4de7d92","c_ca17866c6d":"c_bc441bcc26","c_868dd10020":"c_b4ccd5b977","c_1c19241d03":"c_7cd78cb623","c_54a6ed5aa8":"c_be790ba1e9","c_103e7195cb":"c_e4a6279edc","c_c35804c7e2":"c_43f800a63d","c_2881a6a89d":"c_9a7118f07e","c_ec1ef11276":"c_27d43d76f0","c_ca5221ea0d":"c_91171aad4b","c_bffc853a22":"c_a6ec11bfb4","c_ceadab07bb":"c_2953304f8e","c_593698bd95":"c_83f2ef3c42","c_cab1b108c4":"c_44f60ce5a5","c_b92fb5b103":"c_ed8748019e"};
   var ratings = loadRatings();
 
   /* ══════════ scoring config ══════════ */
@@ -1194,11 +1195,11 @@
 
   /* ══════════ helpers ══════════ */
   /* 条目改名后的 ID 迁移表（战双主线格式统一、终末地支线合并） */
-  var ID_MIGRATIONS = {"c_117d2bceb0":"c_c566228cc9","c_e523e0c80f":"c_e087acf768","c_2479538bb3":"c_09ec8964e9","c_f207f7d01f":"c_dbcf49d1e2","c_24d9ab119f":"c_d459809f44","c_05ed764b3b":"c_85be2174b7","c_bd82207737":"c_d404412028","c_e1c48ef3db":"c_da50fc9654","c_e84cd9fced":"c_c4c647cf8e","c_7e875a9d24":"c_bcf61afdd7","c_d756367c6a":"c_aea1ea35df","c_4210d566f9":"c_8e26c30702","c_98d41e4387":"c_873698e634","c_bfbc5b5673":"c_0444fe98f8","c_233e4370f3":"c_cd24df6297","c_c21c43ff3e":"c_06cfd04d6c","c_12b3d1b765":"c_977b49f166","c_a27162b35d":"c_72238278d8","c_1001385e50":"c_08b9dc9953","c_21f6d914b0":"c_692031019e","c_6f18b2300d":"c_3a321e78d6","c_d82cbe4be8":"c_3993ad53b2","c_6190f065cd":"c_557845a63e","c_3fa30ffb24":"c_d4b8c5e8b1","c_b96bbf3e3b":"c_c29124cc80","c_20ac2fc28d":"c_84ed426554","c_382c0d984f":"c_d734c4c5f8","c_2a5bbe488d":"c_89d7ab1e5b","c_75ccd5c255":"c_ec42401bf6","c_ccd7bcdde9":"c_9f701b02e8","c_c90c3be2b6":"c_96de8763e2","c_6e6cdc0a53":"c_13fe5866cc","c_42de5cb907":"c_103c39e179","c_415f325503":"c_bdea04b56e","c_9403f0b00d":"c_546f8bc113","c_14fb5e25d5":"c_0b8c0792e1","c_2cd58f30ca":"c_dc1762ffca","c_cfc46dd839":"c_aa222d2fcd","c_497686e8fa":"c_9a2bb96bc4","c_d6bac8c79e":"c_a2ed58bab6","c_9550748947":"c_ac7bc0c02a","c_7e02ae263b":"c_8b6e8a0ecf","c_0c56efac81":"c_f71bb8c1db","c_cb06ff4a06":"c_52d2cad176","c_b64608effa":"c_75d1e2013d","c_3ef36e6857":"c_df0222470f","c_8e908f177c":"c_88189fd7b7","c_77d2da0002":"c_7bb4de7d92","c_ca17866c6d":"c_bc441bcc26","c_868dd10020":"c_b4ccd5b977","c_1c19241d03":"c_7cd78cb623","c_54a6ed5aa8":"c_be790ba1e9","c_103e7195cb":"c_e4a6279edc","c_c35804c7e2":"c_43f800a63d","c_2881a6a89d":"c_9a7118f07e","c_ec1ef11276":"c_27d43d76f0","c_ca5221ea0d":"c_91171aad4b","c_bffc853a22":"c_a6ec11bfb4","c_ceadab07bb":"c_2953304f8e","c_593698bd95":"c_83f2ef3c42","c_cab1b108c4":"c_44f60ce5a5","c_b92fb5b103":"c_ed8748019e"};
   function migrateIds(obj) {
     var out = {};
+    var m = (typeof ID_MIGRATIONS === 'object' && ID_MIGRATIONS) || {};
     Object.keys(obj).forEach(function (k) {
-      var nk = ID_MIGRATIONS[k] || k;
+      var nk = m[k] || k;
       if (!out[nk]) out[nk] = obj[k];
     });
     return out;
@@ -1208,9 +1209,11 @@
       var raw = window.localStorage.getItem(STORAGE_KEY);
       var parsed = raw ? JSON.parse(raw) : {};
       if (parsed && typeof parsed === 'object') {
-        var migrated = migrateIds(parsed);
-        try { window.localStorage.setItem(STORAGE_KEY, JSON.stringify(migrated)); } catch (e2) {}
-        return migrated;
+        try {
+          var migrated = migrateIds(parsed);
+          try { window.localStorage.setItem(STORAGE_KEY, JSON.stringify(migrated)); } catch (e2) {}
+          return migrated;
+        } catch (e3) { return parsed; }
       }
       return {};
     } catch (e) { return {}; }
