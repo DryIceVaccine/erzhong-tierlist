@@ -706,28 +706,29 @@
   }
   .tile-score {
     display: flex;
-    align-items: center;
+    align-items: baseline;
     justify-content: center;
     min-width: 0;
     background: var(--accent);
-    color: #1a1204;
+    color: #fff;
+    text-shadow: 0 1px 4px rgba(0, 0, 0, .35);
     font: 800 28px/1 var(--mono);
     letter-spacing: -.05em;
     text-align: center;
   }
-  .tile-score.is-long { font-size: 18px; }
+  .tile-score .score-dec { font-size: 15px; font-weight: 700; letter-spacing: -.02em; }
   .tile-main { display: flex; flex-direction: column; min-width: 0; padding: 7px 9px 6px; }
   .tile-head { display: flex; align-items: center; gap: 5px; min-width: 0; flex-wrap: wrap; margin-bottom: 4px; }
   .tile-no { flex: 0 0 auto; font-family: var(--mono); font-size: 8.5px; color: var(--muted-2); letter-spacing: .04em; }
   .tile-name { flex: 1 1 auto; min-width: 0; overflow: hidden; text-overflow: ellipsis; white-space: nowrap; color: #eae4d7; font-size: 14px; font-weight: 700; letter-spacing: .01em; }
-  .tile--special .tile-score { background: #d5cfc1; }
-  .tile--penalty .tile-score { background: rgba(244, 239, 228, .16); color: rgba(244, 239, 228, .72); }
+  .tile--special .tile-score { background: #9e9a90; }
+  .tile--penalty .tile-score { background: rgba(244, 239, 228, .16); color: rgba(255, 255, 255, .8); }
   .tile--penalty.pen-color-lore { border-color: #f3a63b; box-shadow: 0 0 0 2px rgba(243, 166, 59, .45), 0 0 14px rgba(243, 166, 59, .2); }
-  .tile--penalty.pen-color-lore .tile-score { background: #f3a63b; color: #1a1204; }
+  .tile--penalty.pen-color-lore .tile-score { background: #f3a63b; color: #fff; }
   .tile--penalty.pen-color-consume { border-color: #ff7a9c; box-shadow: 0 0 0 2px rgba(255, 122, 156, .5), 0 0 14px rgba(255, 122, 156, .22); }
-  .tile--penalty.pen-color-consume .tile-score { background: #ff7a9c; color: #1a1204; }
+  .tile--penalty.pen-color-consume .tile-score { background: #ff7a9c; color: #fff; }
   .tile--penalty.pen-color-harm { border-color: #7ee787; box-shadow: 0 0 0 2px rgba(126, 231, 135, .5), 0 0 14px rgba(126, 231, 135, .22); }
-  .tile--penalty.pen-color-harm .tile-score { background: #7ee787; color: #0b1a10; }
+  .tile--penalty.pen-color-harm .tile-score { background: #7ee787; color: #fff; }
   .tile input[type="range"].mini {
     -webkit-appearance: none;
     appearance: none;
@@ -743,7 +744,7 @@
     border-color: #5cc8ff;
     box-shadow: 0 0 0 2px rgba(92, 200, 255, .38), 0 0 14px rgba(92, 200, 255, .2);
   }
-  .tile.tile--full .tile-score { background: #5cc8ff; color: #061924; }
+  .tile.tile--full .tile-score { background: #5cc8ff; color: #fff; }
   /* 所有评分项全满分：全部磁贴（含 K/B/P）与星星变成和满昏卡片一样的流动彩虹 */
   #controls.is-allfull .tile {
     border-color: transparent;
@@ -751,8 +752,8 @@
   }
   #controls.is-allfull .tile .tile-score {
     background: linear-gradient(90deg, #ff5c7a, #ffb347, #ffe94d, #7ee787, #5cc8ff, #c792ff, #ff5c7a);
-    color: #14100a;
-    text-shadow: 0 0 6px rgba(255, 255, 255, .55);
+    color: #fff;
+    text-shadow: 0 1px 4px rgba(0, 0, 0, .4);
     animation: hueflow 3.2s linear infinite;
   }
   #controls.is-allfull .tile::after {
@@ -928,7 +929,7 @@
     .tile-grid { grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 7px; }
     .tile { grid-template-columns: 40px minmax(0, 1fr); min-height: 76px; padding: 0; border-radius: 10px; }
     .tile-score { font-size: 24px; }
-    .tile-score.is-long { font-size: 16px; }
+    .tile-score .score-dec { font-size: 13px; }
     .tile-main { padding: 6px 7px 5px; }
     .tile-name { font-size: 12px; }
     .tile-head { margin-bottom: 4px; }
@@ -1770,6 +1771,16 @@
     var el = document.getElementById(id);
     if (el) el.innerHTML = html;
   }
+  function setScore(id, text) {
+    var el = document.getElementById(id);
+    if (!el) return;
+    var parts = String(text).split('.');
+    if (parts.length === 2) {
+      el.innerHTML = '<span class="score-int">' + esc(parts[0]) + '</span><span class="score-dec">.' + esc(parts[1]) + '</span>';
+    } else {
+      el.textContent = text;
+    }
+  }
 
   function syncControls() {
     if (!currentState) return;
@@ -1777,7 +1788,7 @@
     AXES.forEach(function (axis) {
       var v = Number(currentState[axis.key]);
       var mx = axis.max || 5;
-      setText('val-' + axis.key, fmt(currentState[axis.key]));
+      setScore('val-' + axis.key, fmt(currentState[axis.key]));
       var sliderEl = document.getElementById('slider-' + axis.key);
       if (sliderEl) sliderEl.value = String(v);
       var tileEl = controlsEl.querySelector('.tile[data-key="' + axis.key + '"]');
@@ -1803,17 +1814,14 @@
       var tk = btn.dataset.trackKey || 'track';
       btn.classList.toggle('is-active', btn.dataset.track === currentState[tk]);
     });
-    setText('val-k', '×' + currentState.k.toFixed(1));
-    setText('val-b', currentState.b > 0 ? '+' + currentState.b : '+0');
+    setScore('val-k', '×' + currentState.k.toFixed(1));
+    setScore('val-b', currentState.b > 0 ? '+' + currentState.b : '+0');
     var p = currentState.pFlags.length;
-    setText('val-p', p > 0 ? '−' + p : '0');
+    setScore('val-p', p > 0 ? '−' + p : '0');
     document.querySelectorAll('#controls [data-pen]').forEach(function (btn) {
       var on = currentState.pFlags.indexOf(btn.dataset.pen) >= 0;
       btn.classList.toggle('is-on', on);
       btn.setAttribute('aria-pressed', on ? 'true' : 'false');
-    });
-    controlsEl.querySelectorAll('.tile-score').forEach(function (el) {
-      el.classList.toggle('is-long', el.textContent.length > 2);
     });
     syncDock();
     syncResult();
