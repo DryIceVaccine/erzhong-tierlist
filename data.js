@@ -271,36 +271,36 @@ window.TIER_DATA = {
           "image": "assets/c_c660a8ae19.jpg"
         },
         {
-          "id": "c_cfc46dd839",
+          "id": "c_aa222d2fcd",
           "game": "战双",
-          "chapter": "主线「摇篮游行」",
+          "chapter": "主线 26「摇篮游行」",
           "note": "海底/卡俄斯起源，系列经典；前置长",
           "tier": "T2",
-          "image": "assets/c_cfc46dd839.jpg"
+          "image": "assets/c_aa222d2fcd.jpg"
         },
         {
-          "id": "c_497686e8fa",
+          "id": "c_9a2bb96bc4",
           "game": "战双",
-          "chapter": "主线「刻命螺旋」",
+          "chapter": "主线 21「刻命螺旋」",
           "note": "经典神章，时间/因果线；前置长",
           "tier": "T2",
-          "image": "assets/c_497686e8fa.jpg"
+          "image": "assets/c_9a2bb96bc4.jpg"
         },
         {
-          "id": "c_d6bac8c79e",
+          "id": "c_a2ed58bab6",
           "game": "战双",
-          "chapter": "主线「碑火筑脊」",
+          "chapter": "主线 27「碑火铸脊」",
           "note": "2026 前口碑高峰；前置长",
           "tier": "T2",
-          "image": "assets/c_d6bac8c79e.jpg"
+          "image": "assets/c_a2ed58bab6.jpg"
         },
         {
-          "id": "c_9550748947",
+          "id": "c_ac7bc0c02a",
           "game": "战双",
-          "chapter": "七周年「愿你生于明日」",
+          "chapter": "主线 45「愿你生于明日」",
           "note": "主线第45章·七周年大决战，卡俄斯/生命树；2026-12 新章，按「临时 T2」收录",
           "tier": "T2",
-          "image": "assets/c_9550748947.jpg"
+          "image": "assets/c_ac7bc0c02a.jpg"
         },
         {
           "id": "c_e0c1d9aae4",
@@ -517,28 +517,28 @@ window.TIER_DATA = {
           "image": "assets/c_8a17e4df78.jpg"
         },
         {
-          "id": "c_7e02ae263b",
+          "id": "c_8b6e8a0ecf",
           "game": "战双",
-          "chapter": "「更美好的明天」",
+          "chapter": "主线 40「更美好的明天」",
           "note": "2026 年口碑翻身起点，卡赫季/涅缇娅",
           "tier": "T3",
-          "image": "assets/c_7e02ae263b.jpg"
+          "image": "assets/c_8b6e8a0ecf.jpg"
         },
         {
-          "id": "c_cb06ff4a06",
+          "id": "c_52d2cad176",
           "game": "战双",
-          "chapter": "「烈日将烬」",
+          "chapter": "浮点纪实「烈日将烬」",
           "note": "神威/突击鹰小队，亲情与归处",
           "tier": "T3",
-          "image": "assets/c_cb06ff4a06.jpg"
+          "image": "assets/c_52d2cad176.jpg"
         },
         {
-          "id": "c_0c56efac81",
+          "id": "c_f71bb8c1db",
           "game": "战双",
-          "chapter": "「远信回响」",
+          "chapter": "主线 43「远信回响」",
           "note": "冥河泅渡/跨时间线，浪漫与悲壮",
           "tier": "T3",
-          "image": "assets/c_0c56efac81.jpg"
+          "image": "assets/c_f71bb8c1db.jpg"
         },
         {
           "id": "c_06118ba69a",
@@ -716,12 +716,20 @@ window.TIER_DATA = {
           "image": "assets/c_d030582d7a.jpg"
         },
         {
-          "id": "c_b64608effa",
+          "id": "c_3faf2188a1",
           "game": "战双",
-          "chapter": "「逐生复始」「末路燎原」",
+          "chapter": "浮点纪实「逐生复始」",
           "note": "2025 低谷中的优秀章，为 2026 回暖蓄势",
           "tier": "T4",
-          "image": "assets/c_b64608effa.jpg"
+          "image": "assets/c_3faf2188a1.jpg"
+        },
+        {
+          "id": "c_75d1e2013d",
+          "game": "战双",
+          "chapter": "浮点纪实「末路燎原」",
+          "note": "2025 低谷中的优秀章，为 2026 回暖蓄势",
+          "tier": "T4",
+          "image": "assets/c_75d1e2013d.jpg"
         },
         {
           "id": "c_5103bfd440",
@@ -2759,300 +2767,300 @@ window.TIER_DATA = {
           "image": "assets/c_b9c6eb723d.jpg"
         },
         {
-          "id": "c_2cd58f30ca",
+          "id": "c_dc1762ffca",
           "game": "战双",
-          "chapter": "序章",
-          "note": "主线起点",
+          "chapter": "主线 序章「α初降临」",
+          "note": "主线序章",
           "tier": "待定档",
-          "image": "assets/c_2cd58f30ca.jpg"
+          "image": "assets/c_dc1762ffca.jpg"
         },
         {
-          "id": "c_117d2bceb0",
+          "id": "c_c566228cc9",
           "game": "战双",
-          "chapter": "01 涂鸦艺术",
+          "chapter": "主线 01「涂鸦艺术」",
           "note": "主线01",
           "tier": "待定档",
-          "image": "assets/c_117d2bceb0.jpg"
+          "image": "assets/c_c566228cc9.jpg"
         },
         {
-          "id": "c_e523e0c80f",
+          "id": "c_e087acf768",
           "game": "战双",
-          "chapter": "02 苦刑之旅",
+          "chapter": "主线 02「苦刑之旅」",
           "note": "主线02",
           "tier": "待定档",
-          "image": "assets/c_e523e0c80f.jpg"
+          "image": "assets/c_e087acf768.jpg"
         },
         {
-          "id": "c_2479538bb3",
+          "id": "c_09ec8964e9",
           "game": "战双",
-          "chapter": "03 终末展览",
+          "chapter": "主线 03「终末展览」",
           "note": "主线03",
           "tier": "待定档",
-          "image": "assets/c_2479538bb3.jpg"
+          "image": "assets/c_09ec8964e9.jpg"
         },
         {
-          "id": "c_f207f7d01f",
+          "id": "c_dbcf49d1e2",
           "game": "战双",
-          "chapter": "04 遗忘黄沙",
+          "chapter": "主线 04「遗忘黄沙」",
           "note": "主线04",
           "tier": "待定档",
-          "image": "assets/c_f207f7d01f.jpg"
+          "image": "assets/c_dbcf49d1e2.jpg"
         },
         {
-          "id": "c_24d9ab119f",
+          "id": "c_d459809f44",
           "game": "战双",
-          "chapter": "05 破碎幻影",
+          "chapter": "主线 05「破碎幻影」",
           "note": "主线05",
           "tier": "待定档",
-          "image": "assets/c_24d9ab119f.jpg"
+          "image": "assets/c_d459809f44.jpg"
         },
         {
-          "id": "c_05ed764b3b",
+          "id": "c_85be2174b7",
           "game": "战双",
-          "chapter": "06 合金浸染",
+          "chapter": "主线 06「合金浸染」",
           "note": "主线06",
           "tier": "待定档",
-          "image": "assets/c_05ed764b3b.jpg"
+          "image": "assets/c_85be2174b7.jpg"
         },
         {
-          "id": "c_bd82207737",
+          "id": "c_d404412028",
           "game": "战双",
-          "chapter": "07 逆元坍塌",
+          "chapter": "主线 07「逆元坍塌」",
           "note": "主线07",
           "tier": "待定档",
-          "image": "assets/c_bd82207737.jpg"
+          "image": "assets/c_d404412028.jpg"
         },
         {
-          "id": "c_e1c48ef3db",
+          "id": "c_da50fc9654",
           "game": "战双",
-          "chapter": "08 噬暗",
+          "chapter": "主线 08「噬暗」",
           "note": "主线08",
           "tier": "待定档",
-          "image": "assets/c_e1c48ef3db.jpg"
+          "image": "assets/c_da50fc9654.jpg"
         },
         {
-          "id": "c_e84cd9fced",
+          "id": "c_c4c647cf8e",
           "game": "战双",
-          "chapter": "09 黑星坠落",
+          "chapter": "主线 09「黑星坠落」",
           "note": "主线09",
           "tier": "待定档",
-          "image": "assets/c_e84cd9fced.jpg"
+          "image": "assets/c_c4c647cf8e.jpg"
         },
         {
-          "id": "c_7e875a9d24",
+          "id": "c_bcf61afdd7",
           "game": "战双",
-          "chapter": "10 永久列车",
+          "chapter": "主线 10「永久列车」",
           "note": "主线10",
           "tier": "待定档",
-          "image": "assets/c_7e875a9d24.jpg"
+          "image": "assets/c_bcf61afdd7.jpg"
         },
         {
-          "id": "c_d756367c6a",
+          "id": "c_aea1ea35df",
           "game": "战双",
-          "chapter": "11 九龙夜航",
+          "chapter": "主线 11「九龙夜航」",
           "note": "主线11",
           "tier": "待定档",
-          "image": "assets/c_d756367c6a.jpg"
+          "image": "assets/c_aea1ea35df.jpg"
         },
         {
-          "id": "c_4210d566f9",
+          "id": "c_8e26c30702",
           "game": "战双",
-          "chapter": "12 九龙环城",
+          "chapter": "主线 12「九龙环城」",
           "note": "主线12",
           "tier": "待定档",
-          "image": "assets/c_4210d566f9.jpg"
+          "image": "assets/c_8e26c30702.jpg"
         },
         {
-          "id": "c_98d41e4387",
+          "id": "c_873698e634",
           "game": "战双",
-          "chapter": "13 终焉福音",
+          "chapter": "主线 13「终焉福音」",
           "note": "主线13",
           "tier": "待定档",
-          "image": "assets/c_98d41e4387.jpg"
+          "image": "assets/c_873698e634.jpg"
         },
         {
-          "id": "c_bfbc5b5673",
+          "id": "c_0444fe98f8",
           "game": "战双",
-          "chapter": "14 视线囚笼",
+          "chapter": "主线 14「视线囚笼」",
           "note": "主线14",
           "tier": "待定档",
-          "image": "assets/c_bfbc5b5673.jpg"
+          "image": "assets/c_0444fe98f8.jpg"
         },
         {
-          "id": "c_233e4370f3",
+          "id": "c_cd24df6297",
           "game": "战双",
-          "chapter": "15 绝海星火",
+          "chapter": "主线 15「绝海星火」",
           "note": "主线15",
           "tier": "待定档",
-          "image": "assets/c_233e4370f3.jpg"
+          "image": "assets/c_cd24df6297.jpg"
         },
         {
-          "id": "c_c21c43ff3e",
+          "id": "c_06cfd04d6c",
           "game": "战双",
-          "chapter": "16 永夜胎动",
+          "chapter": "主线 16「永夜胎动」",
           "note": "主线16",
           "tier": "待定档",
-          "image": "assets/c_c21c43ff3e.jpg"
+          "image": "assets/c_06cfd04d6c.jpg"
         },
         {
-          "id": "c_12b3d1b765",
+          "id": "c_977b49f166",
           "game": "战双",
-          "chapter": "18 曙星致意",
+          "chapter": "主线 18「曙星致意」",
           "note": "主线18",
           "tier": "待定档",
-          "image": "assets/c_12b3d1b765.jpg"
+          "image": "assets/c_977b49f166.jpg"
         },
         {
-          "id": "c_a27162b35d",
+          "id": "c_72238278d8",
           "game": "战双",
-          "chapter": "19 空晓界限",
+          "chapter": "主线 19「空晓界限」",
           "note": "主线19",
           "tier": "待定档",
-          "image": "assets/c_a27162b35d.jpg"
+          "image": "assets/c_72238278d8.jpg"
         },
         {
-          "id": "c_1001385e50",
+          "id": "c_08b9dc9953",
           "game": "战双",
-          "chapter": "20 烬海异途",
+          "chapter": "主线 20「烬海异途」",
           "note": "主线20",
           "tier": "待定档",
-          "image": "assets/c_1001385e50.jpg"
+          "image": "assets/c_08b9dc9953.jpg"
         },
         {
-          "id": "c_21f6d914b0",
+          "id": "c_692031019e",
           "game": "战双",
-          "chapter": "22 创绘映想",
+          "chapter": "主线 22「创绘映想」",
           "note": "主线22",
           "tier": "待定档",
-          "image": "assets/c_21f6d914b0.jpg"
+          "image": "assets/c_692031019e.jpg"
         },
         {
-          "id": "c_6f18b2300d",
+          "id": "c_3a321e78d6",
           "game": "战双",
-          "chapter": "23 凛桎鸣渊",
+          "chapter": "主线 23「凛桎鸣渊」",
           "note": "主线23",
           "tier": "待定档",
-          "image": "assets/c_6f18b2300d.jpg"
+          "image": "assets/c_3a321e78d6.jpg"
         },
         {
-          "id": "c_d82cbe4be8",
+          "id": "c_3993ad53b2",
           "game": "战双",
-          "chapter": "24 萦森歧路",
+          "chapter": "主线 24「萦森歧路」",
           "note": "主线24",
           "tier": "待定档",
-          "image": "assets/c_d82cbe4be8.jpg"
+          "image": "assets/c_3993ad53b2.jpg"
         },
         {
-          "id": "c_6190f065cd",
+          "id": "c_557845a63e",
           "game": "战双",
-          "chapter": "25 爝火长明",
+          "chapter": "主线 25「爝火长明」",
           "note": "主线25",
           "tier": "待定档",
-          "image": "assets/c_6190f065cd.jpg"
+          "image": "assets/c_557845a63e.jpg"
         },
         {
-          "id": "c_3fa30ffb24",
+          "id": "c_d4b8c5e8b1",
           "game": "战双",
-          "chapter": "28 络勾陈",
+          "chapter": "主线 28「络勾陈」",
           "note": "主线28",
           "tier": "待定档",
-          "image": "assets/c_3fa30ffb24.jpg"
+          "image": "assets/c_d4b8c5e8b1.jpg"
         },
         {
-          "id": "c_b96bbf3e3b",
+          "id": "c_c29124cc80",
           "game": "战双",
-          "chapter": "29 源解信标",
+          "chapter": "主线 29「源解信标」",
           "note": "主线29",
           "tier": "待定档",
-          "image": "assets/c_b96bbf3e3b.jpg"
+          "image": "assets/c_c29124cc80.jpg"
         },
         {
-          "id": "c_20ac2fc28d",
+          "id": "c_84ed426554",
           "game": "战双",
-          "chapter": "30 镜像星尘",
+          "chapter": "主线 30「镜像星尘」",
           "note": "主线30",
           "tier": "待定档",
-          "image": "assets/c_20ac2fc28d.jpg"
+          "image": "assets/c_84ed426554.jpg"
         },
         {
-          "id": "c_382c0d984f",
+          "id": "c_d734c4c5f8",
           "game": "战双",
-          "chapter": "31 剪身成蝶",
+          "chapter": "主线 31「剪身成蝶」",
           "note": "主线31",
           "tier": "待定档",
-          "image": "assets/c_382c0d984f.jpg"
+          "image": "assets/c_d734c4c5f8.jpg"
         },
         {
-          "id": "c_2a5bbe488d",
+          "id": "c_89d7ab1e5b",
           "game": "战双",
-          "chapter": "32 遥行循星",
+          "chapter": "主线 32「遥行循星」",
           "note": "主线32",
           "tier": "待定档",
-          "image": "assets/c_2a5bbe488d.jpg"
+          "image": "assets/c_89d7ab1e5b.jpg"
         },
         {
-          "id": "c_75ccd5c255",
+          "id": "c_ec42401bf6",
           "game": "战双",
-          "chapter": "33 锈夜逐光",
+          "chapter": "主线 33「锈夜逐光」",
           "note": "主线33",
           "tier": "待定档",
-          "image": "assets/c_75ccd5c255.jpg"
+          "image": "assets/c_ec42401bf6.jpg"
         },
         {
-          "id": "c_ccd7bcdde9",
+          "id": "c_9f701b02e8",
           "game": "战双",
-          "chapter": "34 梦赴光寥之乡",
+          "chapter": "主线 34「梦赴光寥之乡」",
           "note": "主线34",
           "tier": "待定档",
-          "image": "assets/c_ccd7bcdde9.jpg"
+          "image": "assets/c_9f701b02e8.jpg"
         },
         {
-          "id": "c_c90c3be2b6",
+          "id": "c_96de8763e2",
           "game": "战双",
-          "chapter": "35 覆海离声",
+          "chapter": "主线 35「覆海离声」",
           "note": "主线35",
           "tier": "待定档",
-          "image": "assets/c_c90c3be2b6.jpg"
+          "image": "assets/c_96de8763e2.jpg"
         },
         {
-          "id": "c_6e6cdc0a53",
+          "id": "c_13fe5866cc",
           "game": "战双",
-          "chapter": "36 溯梦归途",
+          "chapter": "主线 36「溯梦归途」",
           "note": "主线36",
           "tier": "待定档",
-          "image": "assets/c_6e6cdc0a53.jpg"
+          "image": "assets/c_13fe5866cc.jpg"
         },
         {
-          "id": "c_42de5cb907",
+          "id": "c_103c39e179",
           "game": "战双",
-          "chapter": "37 眠于厄寐之境",
+          "chapter": "主线 37「眠于厄寐之境」",
           "note": "主线37",
           "tier": "待定档",
-          "image": "assets/c_42de5cb907.jpg"
+          "image": "assets/c_103c39e179.jpg"
         },
         {
-          "id": "c_415f325503",
+          "id": "c_bdea04b56e",
           "game": "战双",
-          "chapter": "38 推想视限",
+          "chapter": "主线 38「推想视限」",
           "note": "主线38",
           "tier": "待定档",
-          "image": "assets/c_415f325503.jpg"
+          "image": "assets/c_bdea04b56e.jpg"
         },
         {
-          "id": "c_9403f0b00d",
+          "id": "c_546f8bc113",
           "game": "战双",
-          "chapter": "39 冬冕的凋亡",
+          "chapter": "主线 39「冬冕的凋亡」",
           "note": "主线39",
           "tier": "待定档",
-          "image": "assets/c_9403f0b00d.jpg"
+          "image": "assets/c_546f8bc113.jpg"
         },
         {
-          "id": "c_14fb5e25d5",
+          "id": "c_0b8c0792e1",
           "game": "战双",
-          "chapter": "44 流光抛诸寰宇",
+          "chapter": "主线 44「流光抛诸寰宇」",
           "note": "主线44",
           "tier": "待定档",
-          "image": "assets/c_14fb5e25d5.jpg"
+          "image": "assets/c_0b8c0792e1.jpg"
         },
         {
           "id": "c_11a8d1d34b",
@@ -4831,310 +4839,6 @@ window.TIER_DATA = {
           "image": "assets/c_9f06301cd5.jpg"
         },
         {
-          "id": "c_ca17866c6d",
-          "game": "终末地",
-          "chapter": "支线「同袍·无名」",
-          "note": "春晓时支线，弭弗与城建馆地下空间",
-          "tier": "待定档",
-          "image": "assets/c_ca17866c6d.jpg"
-        },
-        {
-          "id": "c_b6e430c77a",
-          "game": "终末地",
-          "chapter": "支线「同袍·追忆」",
-          "note": "春晓时支线，弭弗与安思园",
-          "tier": "待定档",
-          "image": "assets/c_b6e430c77a.jpg"
-        },
-        {
-          "id": "c_7a9288bc30",
-          "game": "终末地",
-          "chapter": "支线「同袍·纪念」",
-          "note": "春晓时支线，铁锚子与永垂壁追悼",
-          "tier": "待定档",
-          "image": "assets/c_7a9288bc30.jpg"
-        },
-        {
-          "id": "c_cf1300357e",
-          "game": "终末地",
-          "chapter": "支线「同袍·明天」",
-          "note": "春晓时支线，弭弗与天师桩维修",
-          "tier": "待定档",
-          "image": "assets/c_cf1300357e.jpg"
-        },
-        {
-          "id": "c_868dd10020",
-          "game": "终末地",
-          "chapter": "支线「重逢故人·其一」",
-          "note": "春晓时支线，庄方宜托管理员帮奚墨修复首墩",
-          "tier": "待定档",
-          "image": "assets/c_868dd10020.jpg"
-        },
-        {
-          "id": "c_8ee810eb58",
-          "game": "终末地",
-          "chapter": "支线「重逢故人·其二」",
-          "note": "春晓时支线，追蟠兽解决首墩异状",
-          "tier": "待定档",
-          "image": "assets/c_8ee810eb58.jpg"
-        },
-        {
-          "id": "c_1c19241d03",
-          "game": "终末地",
-          "chapter": "支线「老人与潮·其一」",
-          "note": "春晓时支线，尹冬寻莫天师",
-          "tier": "待定档",
-          "image": "assets/c_1c19241d03.jpg"
-        },
-        {
-          "id": "c_0b197283c9",
-          "game": "终末地",
-          "chapter": "支线「老人与潮·其二」",
-          "note": "春晓时支线，安思园的旧约",
-          "tier": "待定档",
-          "image": "assets/c_0b197283c9.jpg"
-        },
-        {
-          "id": "c_54a6ed5aa8",
-          "game": "终末地",
-          "chapter": "支线「街角的商店·其一」",
-          "note": "春晓时支线，陈千语邀管理员逛方兴衢",
-          "tier": "待定档",
-          "image": "assets/c_54a6ed5aa8.jpg"
-        },
-        {
-          "id": "c_5f6a9d326c",
-          "game": "终末地",
-          "chapter": "支线「街角的商店·其二」",
-          "note": "春晓时支线，田阿姨家的意外",
-          "tier": "待定档",
-          "image": "assets/c_5f6a9d326c.jpg"
-        },
-        {
-          "id": "c_b8e80a4d93",
-          "game": "终末地",
-          "chapter": "支线「街角的商店·其三」",
-          "note": "春晓时支线，田阿姨与阿仔的比赛",
-          "tier": "待定档",
-          "image": "assets/c_b8e80a4d93.jpg"
-        },
-        {
-          "id": "c_103e7195cb",
-          "game": "终末地",
-          "chapter": "支线「再引春来·其一」",
-          "note": "春晓时支线，天师学徒与巡卫的争执",
-          "tier": "待定档",
-          "image": "assets/c_103e7195cb.jpg"
-        },
-        {
-          "id": "c_018693cabd",
-          "game": "终末地",
-          "chapter": "支线「再引春来·其二」",
-          "note": "春晓时支线，陆令香与丙型天师桩",
-          "tier": "待定档",
-          "image": "assets/c_018693cabd.jpg"
-        },
-        {
-          "id": "c_66b8b58807",
-          "game": "终末地",
-          "chapter": "支线「再引春来·其三」",
-          "note": "春晓时支线，污水处理区的熟悉身影",
-          "tier": "待定档",
-          "image": "assets/c_66b8b58807.jpg"
-        },
-        {
-          "id": "c_77d2da0002",
-          "game": "终末地",
-          "chapter": "支线「虫不语·开篇」",
-          "note": "清波寨支线，弭弗托查巡卫",
-          "tier": "待定档",
-          "image": "assets/c_77d2da0002.jpg"
-        },
-        {
-          "id": "c_7290b41e15",
-          "game": "终末地",
-          "chapter": "支线「虫不语·摘菱屿」",
-          "note": "清波寨支线，循脚印西行搜救",
-          "tier": "待定档",
-          "image": "assets/c_7290b41e15.jpg"
-        },
-        {
-          "id": "c_431d2d557e",
-          "game": "终末地",
-          "chapter": "支线「虫不语·南山」",
-          "note": "清波寨支线，乘竹筏寻失踪天师",
-          "tier": "待定档",
-          "image": "assets/c_431d2d557e.jpg"
-        },
-        {
-          "id": "c_dd839bf10e",
-          "game": "终末地",
-          "chapter": "支线「虫不语·尾声」",
-          "note": "清波寨支线，迷踪林的变化",
-          "tier": "待定档",
-          "image": "assets/c_dd839bf10e.jpg"
-        },
-        {
-          "id": "c_3ef36e6857",
-          "game": "终末地",
-          "chapter": "支线「泉中客·其一」",
-          "note": "清波寨支线，祖泉边的呼救",
-          "tier": "待定档",
-          "image": "assets/c_3ef36e6857.jpg"
-        },
-        {
-          "id": "c_38ee9202c2",
-          "game": "终末地",
-          "chapter": "支线「泉中客·其二」",
-          "note": "清波寨支线，向汤汤打听杜鸣",
-          "tier": "待定档",
-          "image": "assets/c_38ee9202c2.jpg"
-        },
-        {
-          "id": "c_b399562a74",
-          "game": "终末地",
-          "chapter": "支线「泉中客·其三」",
-          "note": "清波寨支线，与汤汤会合收束",
-          "tier": "待定档",
-          "image": "assets/c_b399562a74.jpg"
-        },
-        {
-          "id": "c_8e908f177c",
-          "game": "终末地",
-          "chapter": "支线「夺宝奇兵·其一」",
-          "note": "清波寨支线，自称天师的皮奥特",
-          "tier": "待定档",
-          "image": "assets/c_8e908f177c.jpg"
-        },
-        {
-          "id": "c_b0462a043d",
-          "game": "终末地",
-          "chapter": "支线「夺宝奇兵·其二」",
-          "note": "清波寨支线，皮奥特的麻烦续",
-          "tier": "待定档",
-          "image": "assets/c_b0462a043d.jpg"
-        },
-        {
-          "id": "c_b240ef4aeb",
-          "game": "终末地",
-          "chapter": "支线「夺宝奇兵·其三」",
-          "note": "清波寨支线，皮奥特线收束",
-          "tier": "待定档",
-          "image": "assets/c_b240ef4aeb.jpg"
-        },
-        {
-          "id": "c_c35804c7e2",
-          "game": "终末地",
-          "chapter": "支线「钟鸣人归」",
-          "note": "雪凇幽梦支线，尚进与余时归的遂明城往事",
-          "tier": "待定档",
-          "image": "assets/c_c35804c7e2.jpg"
-        },
-        {
-          "id": "c_29cfc0e463",
-          "game": "终末地",
-          "chapter": "支线「钟鸣人归·觅巽」",
-          "note": "雪凇幽梦支线，收集替换件巽",
-          "tier": "待定档",
-          "image": "assets/c_29cfc0e463.jpg"
-        },
-        {
-          "id": "c_3a50ce5067",
-          "game": "终末地",
-          "chapter": "支线「钟鸣人归·获坎」",
-          "note": "雪凇幽梦支线，收集替换件坎",
-          "tier": "待定档",
-          "image": "assets/c_3a50ce5067.jpg"
-        },
-        {
-          "id": "c_e3b6ab5179",
-          "game": "终末地",
-          "chapter": "支线「钟鸣人归·寻震」",
-          "note": "雪凇幽梦支线，收集替换件震",
-          "tier": "待定档",
-          "image": "assets/c_e3b6ab5179.jpg"
-        },
-        {
-          "id": "c_f1df822a4b",
-          "game": "终末地",
-          "chapter": "支线「钟鸣人归·得乾」",
-          "note": "雪凇幽梦支线，收集替换件乾",
-          "tier": "待定档",
-          "image": "assets/c_f1df822a4b.jpg"
-        },
-        {
-          "id": "c_2881a6a89d",
-          "game": "终末地",
-          "chapter": "支线「希望与代价·其一」",
-          "note": "支线，弧光请求帮助众生长地",
-          "tier": "待定档",
-          "image": "assets/c_2881a6a89d.jpg"
-        },
-        {
-          "id": "c_5637700b85",
-          "game": "终末地",
-          "chapter": "支线「希望与代价·其二」",
-          "note": "支线，山洞暗门与米娅的线索",
-          "tier": "待定档",
-          "image": "assets/c_5637700b85.jpg"
-        },
-        {
-          "id": "c_ec1ef11276",
-          "game": "终末地",
-          "chapter": "支线「环带来客·其一」",
-          "note": "支线，法比安·柯林斯的意外状况",
-          "tier": "待定档",
-          "image": "assets/c_ec1ef11276.jpg"
-        },
-        {
-          "id": "c_b2d98fd7d4",
-          "game": "终末地",
-          "chapter": "支线「环带来客·其二」",
-          "note": "支线，艾维文娜与拉奎尔",
-          "tier": "待定档",
-          "image": "assets/c_b2d98fd7d4.jpg"
-        },
-        {
-          "id": "c_ca5221ea0d",
-          "game": "终末地",
-          "chapter": "支线「晚安，大树·其一」",
-          "note": "支线，阿丽娅与詹娜的病况",
-          "tier": "待定档",
-          "image": "assets/c_ca5221ea0d.jpg"
-        },
-        {
-          "id": "c_2073d72119",
-          "game": "终末地",
-          "chapter": "支线「晚安，大树·其二」",
-          "note": "支线，詹娜再度失踪",
-          "tier": "待定档",
-          "image": "assets/c_2073d72119.jpg"
-        },
-        {
-          "id": "c_bffc853a22",
-          "game": "终末地",
-          "chapter": "支线「无色印记·发现」",
-          "note": "支线，碾骨印记的线索",
-          "tier": "待定档",
-          "image": "assets/c_bffc853a22.jpg"
-        },
-        {
-          "id": "c_c60da3f934",
-          "game": "终末地",
-          "chapter": "支线「无色印记·探寻」",
-          "note": "支线，乔斯特的调查进展",
-          "tier": "待定档",
-          "image": "assets/c_c60da3f934.jpg"
-        },
-        {
-          "id": "c_8008f3c943",
-          "game": "终末地",
-          "chapter": "支线「无色印记·揭示」",
-          "note": "支线，碾骨氏族藏宝地",
-          "tier": "待定档",
-          "image": "assets/c_8008f3c943.jpg"
-        },
-        {
           "id": "c_b1db30a324",
           "game": "终末地",
           "chapter": "叙事活动「归野」",
@@ -5237,6 +4941,110 @@ window.TIER_DATA = {
           "note": "华法琳叙事活动（苍白的终结者 2.0），罗德岛领袖华法琳的个人线",
           "tier": "待定档",
           "image": "assets/c_6f52700370.jpg"
+        },
+        {
+          "id": "c_df0222470f",
+          "game": "终末地",
+          "chapter": "支线「泉中客」（其一～其三）",
+          "note": "清波寨支线（3 节），汤汤与守泉人杜鸣，祖泉边的一段旧情",
+          "tier": "待定档",
+          "image": "assets/c_df0222470f.jpg"
+        },
+        {
+          "id": "c_88189fd7b7",
+          "game": "终末地",
+          "chapter": "支线「夺宝奇兵」（其一～其三）",
+          "note": "清波寨支线（3 节），自称天师的青年皮奥特",
+          "tier": "待定档",
+          "image": "assets/c_88189fd7b7.jpg"
+        },
+        {
+          "id": "c_7bb4de7d92",
+          "game": "终末地",
+          "chapter": "支线「虫不语」（开篇／摘菱屿／南山／尾声）",
+          "note": "清波寨支线（4 节），弭弗所托的迷踪林搜救",
+          "tier": "待定档",
+          "image": "assets/c_7bb4de7d92.jpg"
+        },
+        {
+          "id": "c_bc441bcc26",
+          "game": "终末地",
+          "chapter": "支线「同袍」（无名／追忆／纪念／明天）",
+          "note": "春晓时支线（4 节），弭弗与城建馆、安思园与永垂壁的巡卫往事",
+          "tier": "待定档",
+          "image": "assets/c_bc441bcc26.jpg"
+        },
+        {
+          "id": "c_b4ccd5b977",
+          "game": "终末地",
+          "chapter": "支线「重逢故人」（其一～其二）",
+          "note": "春晓时支线（2 节），庄方宜托管理员帮奚墨修复首墩",
+          "tier": "待定档",
+          "image": "assets/c_b4ccd5b977.jpg"
+        },
+        {
+          "id": "c_7cd78cb623",
+          "game": "终末地",
+          "chapter": "支线「老人与潮」（其一～其二）",
+          "note": "春晓时支线（2 节），尹冬寻莫天师与安思园旧约",
+          "tier": "待定档",
+          "image": "assets/c_7cd78cb623.jpg"
+        },
+        {
+          "id": "c_be790ba1e9",
+          "game": "终末地",
+          "chapter": "支线「街角的商店」（其一～其三）",
+          "note": "春晓时支线（3 节），陈千语邀管理员逛方兴衢的日常",
+          "tier": "待定档",
+          "image": "assets/c_be790ba1e9.jpg"
+        },
+        {
+          "id": "c_e4a6279edc",
+          "game": "终末地",
+          "chapter": "支线「再引春来」（其一～其三）",
+          "note": "春晓时支线（3 节），天师学徒陆令香与天师桩",
+          "tier": "待定档",
+          "image": "assets/c_e4a6279edc.jpg"
+        },
+        {
+          "id": "c_43f800a63d",
+          "game": "终末地",
+          "chapter": "支线「钟鸣人归」（本篇＋觅巽／获坎／寻震／得乾）",
+          "note": "雪凇幽梦支线（5 节），尚进与余时归的遂明城往事与醒时钟",
+          "tier": "待定档",
+          "image": "assets/c_43f800a63d.jpg"
+        },
+        {
+          "id": "c_9a7118f07e",
+          "game": "终末地",
+          "chapter": "支线「希望与代价」（其一～其二）",
+          "note": "支线（2 节），众生长地的弧光与米娅的线索",
+          "tier": "待定档",
+          "image": "assets/c_9a7118f07e.jpg"
+        },
+        {
+          "id": "c_27d43d76f0",
+          "game": "终末地",
+          "chapter": "支线「环带来客」（其一～其二）",
+          "note": "支线（2 节），法比安·柯林斯、艾维文娜与记者拉奎尔",
+          "tier": "待定档",
+          "image": "assets/c_27d43d76f0.jpg"
+        },
+        {
+          "id": "c_91171aad4b",
+          "game": "终末地",
+          "chapter": "支线「晚安，大树」（其一～其二）",
+          "note": "支线（2 节），阿丽娅与詹娜的矿区往事",
+          "tier": "待定档",
+          "image": "assets/c_91171aad4b.jpg"
+        },
+        {
+          "id": "c_a6ec11bfb4",
+          "game": "终末地",
+          "chapter": "支线「无色印记」（发现／探寻／揭示）",
+          "note": "支线（3 节），碾骨氏族印记与谷地通道藏宝地",
+          "tier": "待定档",
+          "image": "assets/c_a6ec11bfb4.jpg"
         }
       ]
     },
