@@ -394,10 +394,9 @@
   var ISSUE_TITLE = '[评分提交]';
   var PAGE_URL = 'https://dryicevaccine.github.io/erzhong-tierlist/';
 
-  var LANES = ['T0', 'T0.5', 'T1', 'T2', 'T3', 'T4', 'T5', 'T6', 'T7', 'T8', 'T9'];
+  var LANES = ['T0', 'T1', 'T2', 'T3', 'T4', 'T5', 'T6', 'T7', 'T8', 'T9'];
   var LANE_META = {
-    'T0': { name: '传奇', color: '#f6c453' },
-    'T0.5': { name: '神作', color: '#ff9d5c' },
+    'T0': { name: '神作', color: '#ff9d5c' },
     'T1': { name: '公认神章', color: '#ff6f91' },
     'T2': { name: '本作神章', color: '#c39bff' },
     'T3': { name: '高口碑佳作', color: '#7aa7ff' },
@@ -408,7 +407,7 @@
     'T8': { name: '差', color: '#f07a7a' },
     'T9': { name: '灾难', color: '#d94f5c' }
   };
-  var TIER_NUM = { 'T0': 0, 'T0.5': 0.5, 'T1': 1, 'T2': 2, 'T3': 3, 'T4': 4, 'T5': 5, 'T6': 6, 'T7': 7, 'T8': 8, 'T9': 9 };
+  var TIER_NUM = { 'T0': 0, 'T1': 1, 'T2': 2, 'T3': 3, 'T4': 4, 'T5': 5, 'T6': 6, 'T7': 7, 'T8': 8, 'T9': 9 };
   var AXES = [
     { key: 'outline', label: '大纲结构', max: 5 },
     { key: 'writing', label: '文笔/演出', max: 5 },
@@ -473,7 +472,7 @@
   }
   function laneOfScore(s) {
     if (s >= 26 - 0.001) return 'T0';
-    if (s >= 23) return 'T0.5';
+    if (s >= 23) return 'T0';
     if (s >= 21) return 'T1';
     if (s >= 19) return 'T2';
     if (s >= 17) return 'T3';
