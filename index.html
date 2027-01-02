@@ -730,8 +730,8 @@
     outline: none;
   }
   .tile .star { position: relative; flex: 0 0 auto; width: 30px; height: 30px; line-height: 30px; font-size: 26px; text-align: center; }
-  .star-ico { position: absolute; inset: 0; color: rgba(244, 239, 228, .22); transition: color .15s ease; }
-  .stars:hover .star-ico { color: rgba(244, 239, 228, .4); }
+  .star-ico { position: absolute; inset: 0; color: rgba(244, 239, 228, .3); transition: color .15s ease; }
+  .stars:hover .star-ico { color: rgba(244, 239, 228, .52); }
   .stars:focus-visible .star-ico { text-shadow: 0 0 8px rgba(243, 166, 59, .6); }
   .star-fill {
     position: absolute;
@@ -741,8 +741,8 @@
     clip-path: inset(0 100% 0 0);
     transition: clip-path .12s ease;
   }
-  .stars.is-preview .star-fill { opacity: .55; }
-  .tile-val.is-preview { opacity: .55; }
+  .stars.is-preview .star-fill { color: #ffd982; opacity: .92; text-shadow: 0 0 10px rgba(255, 210, 110, .65); }
+  .tile-val.is-preview { opacity: .8; }
   .tile input[type="range"].mini::-webkit-slider-runnable-track { height: 3px; border-radius: 3px; background: rgba(244, 239, 228, .2); }
   .tile input[type="range"].mini::-webkit-slider-thumb {
     -webkit-appearance: none;
