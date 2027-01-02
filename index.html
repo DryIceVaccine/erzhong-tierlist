@@ -349,6 +349,22 @@
     animation: hueflow 3.2s linear infinite;
   }
   @keyframes hueflow { from { filter: hue-rotate(0deg); } to { filter: hue-rotate(360deg); } }
+  .card--max::after {
+    content: "";
+    position: absolute;
+    inset: 0;
+    z-index: 3;
+    border-radius: 12px;
+    padding: 1.5px;
+    background: linear-gradient(90deg, #ff5c7a, #ffb347, #ffe94d, #7ee787, #5cc8ff, #c792ff, #ff5c7a);
+    background-size: 100% 100%;
+    -webkit-mask: linear-gradient(#000 0 0) content-box, linear-gradient(#000 0 0);
+    -webkit-mask-composite: xor;
+            mask: linear-gradient(#000 0 0) content-box, linear-gradient(#000 0 0);
+            mask-composite: exclude;
+    pointer-events: none;
+    animation: hueflow 3.2s linear infinite;
+  }
   .card-cover { position: relative; aspect-ratio: 16 / 9; overflow: hidden; background: #0d0f15; }
   .card-cover img { width: 100%; height: 100%; object-fit: cover; transition: transform .45s ease, filter .3s ease; filter: saturate(.92) brightness(.88); }
   .card:hover .card-cover img { transform: scale(1.055); filter: saturate(1.03) brightness(.98); }
@@ -1046,7 +1062,7 @@
 
   var LANES = ['T0', 'T1', 'T2', 'T3', 'T4', 'T5', 'T6', 'T7', 'T8', 'T9'];
   var LANE_META = {
-    'T0': { name: '神作', range: 'S ≥ 23.0', taste: '突破二游载体、近乎孤例的准文学级作品或文化事件。', color: '#ff9d5c' },
+    'T0': { name: '神作', range: 'S ≥ 23.0', taste: '突破二游载体、近乎孤例的顶级作品或文化事件。', color: '#ff9d5c' },
     'T1': { name: '公认神章', range: '21.0 ≤ S < 23.0', taste: '值得为它亲自去玩这款游戏，并全身心体验。', color: '#ff6f91' },
     'T2': { name: '本作神章', range: '19.0 ≤ S < 21.0', taste: '值得大费周章云完前置剧情，并全身心体验。', color: '#c39bff' },
     'T3': { name: '高口碑佳作', range: '17.0 ≤ S < 19.0', taste: '值得放进补番清单，并全身心体验。', color: '#7aa7ff' },
@@ -1150,7 +1166,7 @@
       '良好+：结构有设计感，中段有拉扯，收束有力且有余韵。',
       '优秀：结构严密，草蛇灰线、伏脉千里，张弛有度，结局立得住。',
       '优秀+：结构近乎无可挑剔，回收集度高，重读仍能发现新东西。',
-      '殿堂级（文学标准）：结构即主题——叙事秩序本身参与表意，结构选择不可替换；对标严肃文学经典的结构成就，可被逐场拆解、经年重读。'
+      '殿堂级：结构即主题——叙事秩序本身参与表意，结构选择不可替换，可被逐场拆解、经年重读。'
     ],
     writing: {
       text: [
@@ -1164,7 +1180,7 @@
         '良好+：文风成型，节奏与留白有设计，名句可摘。',
         '优秀：文字成熟，台词 / 独白 / 描写俱佳，有被反复引用的段落。',
         '优秀+：语言张力极强，风格化表达精准服务人物与主题。',
-        '殿堂级（文学标准）：语言具有独立的审美价值——风格、节奏、意象自成体系，句子经得起朗读、摘引与重读；对标严肃文学的语言水准。'
+        '殿堂级：语言具有独立的审美价值——风格、节奏、意象自成体系，句子经得起朗读、摘引与重读。'
       ],
       act: [
         '灾难：分镜 / 动画 / 配音 / 音乐全面崩盘，完全出戏。',
@@ -1177,7 +1193,7 @@
         '良好+：有明确的演出高光，镜头语言开始服务叙事。',
         '优秀：视听多项出彩，情绪带动强，有出圈名场面。',
         '优秀+：多个顶级场面，演技与叙事互相成就，逼近本轨天花板。',
-        '殿堂级（文学标准）：视听语言与叙事互为表里——场面调度、表演、声音设计全面参与表意，名场面可进入演出史级别的讨论。'
+        '殿堂级：视听语言与叙事互为表里——场面调度、表演、声音设计全面参与表意，名场面可进入影史级的讨论。'
       ]
     },
     wit: [
@@ -1187,7 +1203,7 @@
       '有苗头：巧思可辨，但规模与深度都不足以改变叙事。',
       '良好：有明确的原创概念，关键处自圆其说，并开始反哺人物。',
       '神级：开宗立派级的设定 / 结构 / 意象，后来者都在抄它。',
-      '殿堂级（文学标准）：提供了一种此前不存在的叙事装置或世界观语法，成为后来者的共同底本——文学意义上的「原型」。'
+      '殿堂级：提供了一种此前不存在的叙事装置或世界观语法，成为后来者的共同底本与原型。'
     ],
     character: [
       '崩坏：全员提线木偶 / 标签人，OOC 到面目全非。',
@@ -1200,20 +1216,20 @@
       '良好+：群像立起来，关系变化可信，反派有自己的道。',
       '优秀：核心群像弧光完整，动机 / 选择 / 代价都立得住，不 OOC。',
       '优秀+：重要角色几乎人人有高光，关系网复杂而可信，角色能「活」出来。',
-      '殿堂级（文学标准）：人物获得超越剧本的生命——动机、选择与代价构成完整的成长 / 挽歌弧光，可进入「圆形人物」的经典谱系，被一代代读者引用与共情。'
+      '殿堂级：人物获得超越剧本的生命——动机、选择与代价构成完整的成长 / 挽歌弧光，可被一代代读者引用与共情。'
     ],
     philosophy: [
-      '空洞 / 有害：没有思想，甚至价值观扭曲或纯喊口号。',
-      '接近空洞：只剩一个宏大名词，正文完全没接住。',
-      '差：主题靠角色念论文，取消反方，口号化。',
-      '差+：有想讨论的问题，但论证浅、只给单边答案。',
+      '空洞 / 有害：没有思考，甚至价值观扭曲或纯喊口号。',
+      '接近空洞：只剩一个宏大名词，正文完全没接住，毫无冲击。',
+      '差：主题靠角色念论文，取消反方，口号化，既不自洽也无冲击。',
+      '差+：有想讨论的问题，但思考浅、只给单边答案。',
       '及格：有明确命题，正反都提及但都不深入；内涵单薄。',
-      '及格+：命题成立、思辨有苗头，反方仍偏弱或用台词代替代价。',
-      '良好：真问题成立，正反立场都能落进人物选择；象征与母题开始成形。',
-      '良好+：不同立场都有最强论证，结局用选择与代价作答。',
-      '优秀：思想与世界观 / 人物弧光有机融合，象征系统自洽，有可复述的思想增量。',
-      '优秀+：命题、论证、代价、余味接近闭环，可引发长期讨论与现实互文。',
-      '殿堂级（文学标准）：命题具有超越文本的普遍性，象征系统自洽且加深而非取代叙事，提供真正的思想增量——可被一代代读者反复重释，这是严肃文学的标准。'
+      '及格+：命题基本自洽、思辨有苗头，反方仍偏弱或用台词代替代价。',
+      '良好：真问题成立，正反立场都能落进人物选择，开始有冲击性的场面或表达。',
+      '良好+：不同立场都有最强论证，主题自洽，结局用选择与代价作答。',
+      '优秀：思考与世界观 / 人物弧光有机融合，象征系统自洽，冲击性可感知，见解不依附原作也能成立。',
+      '优秀+：命题、论证、代价、余味接近闭环——思考的深度与瞬间的冲击俱在，可引发长期讨论与现实互文。',
+      '殿堂级：思考深度、系统自洽、思想冲击、独立见解四者俱全——命题具有超越文本的普遍性，提供真正的思想增量，可被一代代读者反复重释。'
     ]
   };
 
@@ -1468,7 +1484,7 @@
     var meta = LANE_META[entry.lane] || LANE_META['T0'];
     var flags = activeFlags(entry.state.pFlags);
     var full = entry.score >= FULL_S;
-    var flagCls = flags.map(function (k) { return ' ' + FLAG_META[k].cls; }).join('');
+    var flagCls = flags.map(function (k) { return ' ' + FLAG_META[k].cls; }).join('') + (full ? ' card--max' : '');
     var attrs = pageLocked ? '' : ' tabindex="0" role="button" aria-label="编辑 ' + esc(item.game + ' ' + item.chapter) + ' 的评分"';
     return '<article class="card' + flagCls + '" data-card-id="' + item.id + '"' + attrs + '>' +
       '<div class="card-cover">' + coverHtml(item) +
@@ -1543,6 +1559,7 @@
     var flags = activeFlags(st.pFlags);
     var full = compute(st).s >= FULL_S;
     FLAG_ORDER.forEach(function (k) { card.classList.toggle(FLAG_META[k].cls, flags.indexOf(k) >= 0); });
+    card.classList.toggle('card--max', full);
     var holder = card.querySelector('.card-flags');
     if (full || flags.length) {
       if (!holder) { holder = document.createElement('span'); holder.className = 'card-flags'; card.appendChild(holder); }
