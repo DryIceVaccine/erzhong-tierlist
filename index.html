@@ -1762,7 +1762,11 @@
       if (tileEl) tileEl.classList.toggle('tile--full', mx === 5 && v === 5);
       if (v !== mx) allFull = false;
     });
-    controlsEl.classList.toggle('is-allfull', allFull);
+    controlsEl.classList.toggle('is-allfull',
+      allFull &&
+      Number(currentState.k) === 1 &&
+      Number(currentState.b) === 3 &&
+      (!Array.isArray(currentState.pFlags) || currentState.pFlags.length === 0));
     document.querySelectorAll('#controls [data-track]').forEach(function (btn) {
       btn.classList.toggle('is-active', btn.dataset.track === currentState.track);
     });
