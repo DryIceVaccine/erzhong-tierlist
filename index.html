@@ -1756,7 +1756,7 @@
 
   function syncDock(previewOverride) {
     if (!currentState) return;
-    var key = activeKey || 'outline';
+    var key = (previewOverride && previewOverride.key) ? previewOverride.key : (activeKey || 'outline');
     var name = '', val = '', body = '';
     var axis = AXES.filter(function (a) { return a.key === key; })[0];
     if (axis) {
