@@ -339,6 +339,16 @@
   .card-flag--lore { border-color: #f3a63b; background: rgba(62, 40, 10, .9); color: #ffe3b8; }
   .card-flag--consume { border-color: #ff7a9c; background: rgba(68, 20, 36, .9); color: #ffd3de; }
   .card-flag--harm { border-color: #7ee787; background: rgba(24, 60, 35, .9); color: #b9ffc4; }
+  .card-flag--max {
+    border: 1px solid transparent;
+    background:
+      linear-gradient(rgba(30, 18, 4, .92), rgba(30, 18, 4, .92)) padding-box,
+      linear-gradient(90deg, #ff5c7a, #ffb347, #ffe94d, #7ee787, #5cc8ff, #c792ff, #ff5c7a) border-box;
+    color: #ffe9b8;
+    text-shadow: 0 0 6px rgba(255, 200, 90, .5);
+    animation: hueflow 3.2s linear infinite;
+  }
+  @keyframes hueflow { from { filter: hue-rotate(0deg); } to { filter: hue-rotate(360deg); } }
   .card-cover { position: relative; aspect-ratio: 16 / 9; overflow: hidden; background: #0d0f15; }
   .card-cover img { width: 100%; height: 100%; object-fit: cover; transition: transform .45s ease, filter .3s ease; filter: saturate(.92) brightness(.88); }
   .card:hover .card-cover img { transform: scale(1.055); filter: saturate(1.03) brightness(.98); }
@@ -865,7 +875,7 @@
     <div class="hero-side">
       <div class="formula-box">
         <span class="cap">Scoring Formula</span>
-        <code>Q = 大纲 × K + 文笔/演出 + 巧思 + 人设 + 哲学<br>S = Q + B − P　（最高 26）</code>
+        <code>Q = 大纲 × K + 文笔/演出 + 巧思 + 人设 + 哲学与内涵<br>S = Q + B − P　（最高 26）</code>
       </div>
       <div class="rule-grid">
         <div class="rule-cell"><span class="k">AXES</span><span class="v">五轴 0–5 / 巧思 0–3，可填 4.5<br>文本轨 / 演技轨二选一</span></div>
@@ -1108,11 +1118,16 @@
   function activeFlags(pFlags) {
     return FLAG_ORDER.filter(function (k) { return Array.isArray(pFlags) && pFlags.indexOf(k) >= 0; });
   }
-  function flagsHtml(fs) {
-    if (!fs.length) return '';
-    return '<span class="card-flags">' + fs.map(function (k) {
+  var FULL_S = 26;
+  function maxFlagHtml() {
+    return '<span class="card-flag card-flag--max">满昏！</span>';
+  }
+  function flagsHtml(fs, full) {
+    var inner = (full ? maxFlagHtml() : '') + fs.map(function (k) {
       return '<span class="card-flag card-flag--' + k + '">' + FLAG_META[k].badge + '</span>';
-    }).join('') + '</span>';
+    }).join('');
+    if (!inner) return '';
+    return '<span class="card-flags">' + inner + '</span>';
   }
 
   var LEVELS = ['崩坏', '差', '及格', '良好', '优秀', '神级'];
@@ -1125,80 +1140,80 @@
 
   var DESC = {
     outline: [
-      '完全没有结构：想到哪写到哪，因果断裂，看了等于没看。',
-      '只有零散点子，连不成线；大纲基本失控。',
-      '结构松散：前后矛盾、伏笔不收，节奏明显失控。',
-      '有基本框架但漏洞多，中段靠注水 / 拖戏撑。',
-      '及格：起承转合能成立，但套路化、平铺直叙，缺惊喜。',
-      '及格→良好：框架稳，有意识做伏笔 / 反转，但执行不稳。',
-      '良好：结构完整、节奏基本在线，收束正常，无大毛病。',
-      '良好→优秀：结构有巧思，中段有拉扯感，收束有力。',
-      '优秀：结构严密、草蛇灰线、节奏张弛有度，结局收得住。',
-      '优秀→神：结构几乎无可挑剔，伏笔 / 回收集度很高，余味强。',
-      '神级：结构本身就是最大看点，多年后仍可拉片拆解。'
+      '没得救：毫无结构，想到哪写到哪，看完不知道发生了什么。',
+      '崩坏：只有零散点子，因果链断裂，大纲完全失控。',
+      '失控：结构松散，前后矛盾、伏笔乱埋不收，节奏垮掉。',
+      '不及格：有基本框架但漏洞密布，中段靠注水 / 拖戏硬撑。',
+      '及格：起承转合成立，但平铺直叙、套路可见，无惊喜。',
+      '及格+：框架稳，有意识埋线与反转，执行时灵时不灵。',
+      '良好：结构完整、节奏在线，收束干净，没有大毛病。',
+      '良好+：结构有设计感，中段有拉扯，收束有力且有余韵。',
+      '优秀：结构严密，草蛇灰线、伏脉千里，张弛有度，结局立得住。',
+      '优秀+：结构近乎无可挑剔，回收集度高，重读仍能发现新东西。',
+      '殿堂级（文学标准）：结构即主题——叙事秩序本身参与表意，结构选择不可替换；对标严肃文学经典的结构成就，可被逐场拆解、经年重读。'
     ],
     writing: {
       text: [
-        '文笔崩坏：病句、信息混乱、台词出戏，根本读不下去。',
-        '接近崩坏：偶尔有能读的句子，整体文字粗糙、语感全无。',
-        '差：流水账 / 翻译腔 / 复读，缺乏基本叙述节奏。',
-        '差→及格：有少量亮点句子，但整体仍干瘪、缺张力。',
-        '及格：文从字顺、信息说清，但平铺直叙、无记忆点。',
-        '及格→良好：叙述有节奏，个别台词 / 独白有记忆点，但文风不稳。',
-        '良好：文笔顺畅有质感，台词有辨识度，描写 / 独白能立住人物。',
-        '良好→优秀：文笔有个人风格，节奏与留白开始有设计，名句可摘。',
-        '优秀：文笔成熟，台词 / 独白 / 描写俱佳，有可被反复引用的段落。',
-        '优秀→神：文字张力极强，既有风格化表达又精准服务人物与主题。',
-        '神级：文笔封神，台词、独白、留白与叙述调度均可被长期引用 / 拉片。'
+        '崩坏：病句连篇、信息混乱、台词出戏，读不下去。',
+        '残废：偶有能读的句子，整体文字粗糙、语感全无。',
+        '差：流水账 / 翻译腔 / 复读，没有叙述节奏可言。',
+        '差+：有零星亮点句，但整体干瘪，缺乏张力。',
+        '及格：文从字顺、信息说清，但平而无味，无记忆点。',
+        '及格+：叙述有节奏感，个别台词 / 独白出挑，文风不稳。',
+        '良好：文字顺畅有质感，台词有辨识度，描写能立住人物。',
+        '良好+：文风成型，节奏与留白有设计，名句可摘。',
+        '优秀：文字成熟，台词 / 独白 / 描写俱佳，有被反复引用的段落。',
+        '优秀+：语言张力极强，风格化表达精准服务人物与主题。',
+        '殿堂级（文学标准）：语言具有独立的审美价值——风格、节奏、意象自成体系，句子经得起朗读、摘引与重读；对标严肃文学的语言水准。'
       ],
       act: [
-        '演技崩坏：分镜 / 动画 / 配音 / 音乐全面灾难，出戏到无法看。',
-        '接近崩坏：几乎全程站桩图文，关键场面撑不起来。',
-        '差：演出混乱 / 廉价 / 出戏，镜头与表演失控。',
-        '差→及格：偶有能看的镜头或配音 / 音乐，整体仍平、缺设计。',
-        '及格：站桩多、运镜平、动画少，靠配音 / 音乐撑场；无高光。',
-        '及格→良好：有 1–2 个不错的镜头或表演段落，但整体缺记忆点。',
-        '良好：分镜与调度清楚，配音 / 音乐在线，演技达标但无突破。',
-        '良好→优秀：有明确演出高光或出圈名场面，镜头语言开始服务叙事。',
-        '优秀：镜头 / 动画 / 配音 / 音乐 / 玩法-叙事至少两项出彩，情绪带动强。',
-        '优秀→神：多个顶级名场面，演技与叙事互相成就，接近本轨天花板。',
-        '神级：演技轨顶级，分镜 / 动画 / 配音 / 音乐 / 玩法-叙事全面拉满，名场面可反复回看。'
+        '灾难：分镜 / 动画 / 配音 / 音乐全面崩盘，完全出戏。',
+        '残废：近乎全程站桩图文，关键场面全都撑不起来。',
+        '差：演出混乱 / 廉价，镜头与表演双双失控。',
+        '差+：偶有能看的镜头或配音，整体平庸、毫无设计。',
+        '及格：站桩多、运镜平，靠配音 / 音乐撑场，无高光。',
+        '及格+：有一两个像样的镜头段落，但整体缺记忆点。',
+        '良好：分镜调度清楚，配音 / 音乐在线，达标而无突破。',
+        '良好+：有明确的演出高光，镜头语言开始服务叙事。',
+        '优秀：视听多项出彩，情绪带动强，有出圈名场面。',
+        '优秀+：多个顶级场面，演技与叙事互相成就，逼近本轨天花板。',
+        '殿堂级（文学标准）：视听语言与叙事互为表里——场面调度、表演、声音设计全面参与表意，名场面可进入演出史级别的讨论。'
       ]
     },
     wit: [
-      '毫无巧思：全是烂大街设定 / 桥段，连模仿都没模仿明白。',
-      '接近无：偶尔一个小点子，整体仍是拼贴与套路。',
-      '偏弱：高度套路 / 换皮感强；有一两个小点子但没真正用起来。',
-      '偏弱→良好：有可辨识的设定 / 结构巧思苗头，但规模或深度不足。',
-      '良好：有明确的原创概念 / 结构巧思，能在关键处自圆其说。',
-      '良好→神：概念 / 结构 / 意象高度原创，巧思能反过来支撑主题与人物。',
-      '神级：开宗立派级的设定 / 结构 / 意象，后来者都在抄它。'
+      '毫无巧思：全是烂大街桥段，连模仿都没模仿明白。',
+      '接近无：偶有小点子，整体仍是拼贴与套路。',
+      '偏弱：换皮感强，有一两个点子但没真正用起来。',
+      '有苗头：巧思可辨，但规模与深度都不足以改变叙事。',
+      '良好：有明确的原创概念，关键处自圆其说，并开始反哺人物。',
+      '神级：开宗立派级的设定 / 结构 / 意象，后来者都在抄它。',
+      '殿堂级（文学标准）：提供了一种此前不存在的叙事装置或世界观语法，成为后来者的共同底本——文学意义上的「原型」。'
     ],
     character: [
-      '全面崩坏：角色全是提线木偶 / 标签人，OOC 到面目全非。',
+      '崩坏：全员提线木偶 / 标签人，OOC 到面目全非。',
       '接近崩坏：只有一两个角色勉强能看，其余全是工具人。',
-      '差：动机混乱、言行不一，为了推剧情让人物降智。',
-      '差→及格：主要角色有基本人设，但弧光薄、配角 NPC 化。',
-      '及格：功能分明、记得住名字，但成长基本靠标签和台词直说。',
-      '及格→良好：主角 / 关键配角有可看弧光，但转换略生硬或工具人感仍在。',
-      '良好：主要角色动机自洽，有成长 / 反差；配角也有存在感。',
-      '良好→优秀：群像开始立起来，关系变化可信，反派 / 配角有自己的道。',
-      '优秀：主角与核心群像弧光完整，动机 / 选择 / 代价都立得住，不 OOC。',
-      '优秀→神：几乎所有重要角色都有高光与弧光，关系网复杂但可信，角色能「活」出来。',
-      '神级：角色塑造成为标杆，人物选择与命运可被长期讨论 / 共情，无工具人。'
+      '差：动机混乱、言行不一，为推剧情让人物集体降智。',
+      '差+：主要角色有基本人设，但弧光薄，配角彻底 NPC 化。',
+      '及格：功能分明、记得住名字，成长全靠台词直说。',
+      '及格+：主角与关键配角弧光可看，但转换生硬。',
+      '良好：主要角色动机自洽，有成长 / 反差；配角有存在感。',
+      '良好+：群像立起来，关系变化可信，反派有自己的道。',
+      '优秀：核心群像弧光完整，动机 / 选择 / 代价都立得住，不 OOC。',
+      '优秀+：重要角色几乎人人有高光，关系网复杂而可信，角色能「活」出来。',
+      '殿堂级（文学标准）：人物获得超越剧本的生命——动机、选择与代价构成完整的成长 / 挽歌弧光，可进入「圆形人物」的经典谱系，被一代代读者引用与共情。'
     ],
     philosophy: [
       '空洞 / 有害：没有思想，甚至价值观扭曲或纯喊口号。',
-      '接近空洞：只有一个宏大名词，正文完全没接住。',
-      '差：主题靠角色念论文 / 复读，取消反方，口号化。',
-      '差→及格：有想讨论的问题，但论证浅、只给单边答案。',
-      '及格：有明确主题 / 命题，正反都有提及但不够深入。',
-      '及格→良好：命题成立、有思辨苗头，但反方偏弱或用台词代替代价。',
-      '良好：真问题成立，正反立场基本成立，能落到人物选择上。',
-      '良好→优秀：不同立场都有最强论证，结局开始用选择与代价作答。',
-      '优秀：思想与世界观 / 人物弧光有机融合，有可复述的思想增量。',
-      '优秀→神：命题、论证、代价、余味都接近闭环，能引发长期讨论 / 现实互文。',
-      '神级：提出并推进了一个真问题，正反双方都成立，用人物选择与代价回答，长期可被反复阐释。'
+      '接近空洞：只剩一个宏大名词，正文完全没接住。',
+      '差：主题靠角色念论文，取消反方，口号化。',
+      '差+：有想讨论的问题，但论证浅、只给单边答案。',
+      '及格：有明确命题，正反都提及但都不深入；内涵单薄。',
+      '及格+：命题成立、思辨有苗头，反方仍偏弱或用台词代替代价。',
+      '良好：真问题成立，正反立场都能落进人物选择；象征与母题开始成形。',
+      '良好+：不同立场都有最强论证，结局用选择与代价作答。',
+      '优秀：思想与世界观 / 人物弧光有机融合，象征系统自洽，有可复述的思想增量。',
+      '优秀+：命题、论证、代价、余味接近闭环，可引发长期讨论与现实互文。',
+      '殿堂级（文学标准）：命题具有超越文本的普遍性，象征系统自洽且加深而非取代叙事，提供真正的思想增量——可被一代代读者反复重释，这是严肃文学的标准。'
     ]
   };
 
@@ -1207,7 +1222,7 @@
     { key: 'writing', title: '文笔 / 演出', short: '文笔 / 演出', descs: DESC.writing, track: true },
     { key: 'wit', title: '巧思性', short: '巧思', descs: DESC.wit, max: 3, levelLabels: WIT_LEVELS },
     { key: 'character', title: '人设塑造', short: '人设', descs: DESC.character },
-    { key: 'philosophy', title: '哲学思想', short: '哲学', descs: DESC.philosophy }
+    { key: 'philosophy', title: '哲学与内涵', short: '哲学与内涵', descs: DESC.philosophy }
   ];
 
   /* ══════════ elements ══════════ */
@@ -1452,6 +1467,7 @@
     var item = entry.item;
     var meta = LANE_META[entry.lane] || LANE_META['T0'];
     var flags = activeFlags(entry.state.pFlags);
+    var full = entry.score >= FULL_S;
     var flagCls = flags.map(function (k) { return ' ' + FLAG_META[k].cls; }).join('');
     var attrs = pageLocked ? '' : ' tabindex="0" role="button" aria-label="编辑 ' + esc(item.game + ' ' + item.chapter) + ' 的评分"';
     return '<article class="card' + flagCls + '" data-card-id="' + item.id + '"' + attrs + '>' +
@@ -1460,7 +1476,7 @@
         '<span class="card-score">S ' + fmt(entry.score) + '</span>' +
       '</div>' +
       '<div class="card-body"><h3 class="card-title" title="' + esc(item.chapter) + '">' + esc(item.chapter) + '</h3></div>' +
-      flagsHtml(flags) +
+      flagsHtml(flags, full) +
     '</article>';
   }
 
@@ -1525,11 +1541,12 @@
     var scoreEl = card.querySelector('.card-score');
     if (scoreEl) scoreEl.textContent = 'S ' + fmt(compute(st).s);
     var flags = activeFlags(st.pFlags);
+    var full = compute(st).s >= FULL_S;
     FLAG_ORDER.forEach(function (k) { card.classList.toggle(FLAG_META[k].cls, flags.indexOf(k) >= 0); });
     var holder = card.querySelector('.card-flags');
-    if (flags.length) {
+    if (full || flags.length) {
       if (!holder) { holder = document.createElement('span'); holder.className = 'card-flags'; card.appendChild(holder); }
-      holder.innerHTML = flags.map(function (k) {
+      holder.innerHTML = (full ? maxFlagHtml() : '') + flags.map(function (k) {
         return '<span class="card-flag card-flag--' + k + '">' + FLAG_META[k].badge + '</span>';
       }).join('');
     } else if (holder) {
@@ -2155,7 +2172,7 @@
     ctx.fillText('SCORING FORMULA', EXPORT_W - PAD, 34);
     ctx.font = '12.5px ' + FONT_MONO;
     ctx.fillStyle = 'rgba(233,223,204,0.92)';
-    ctx.fillText('Q = 大纲×K + 文笔/演出 + 巧思 + 人设 + 哲学', EXPORT_W - PAD, 58);
+    ctx.fillText('Q = 大纲×K + 文笔/演出 + 巧思 + 人设 + 哲学与内涵', EXPORT_W - PAD, 58);
     ctx.fillText('S = Q + B − P　（最高 26）', EXPORT_W - PAD, 80);
     ctx.textAlign = 'left';
 
@@ -2224,6 +2241,7 @@
     return canvas;
   }
 
+  var RAINBOW = ['#ff5c7a', '#ffb347', '#ffe94d', '#7ee787', '#5cc8ff', '#c792ff'];
   var FLAG_DRAW = {
     harm: { color: '#7ee787', bg: 'rgba(24,60,35,0.92)', ink: '#b9ffc4' },
     consume: { color: '#ff7a9c', bg: 'rgba(68,20,36,0.92)', ink: '#ffd3de' },
@@ -2276,7 +2294,12 @@
 
     // border（优先级 harm 绿 > consume 粉 > lore 琥珀）
     rrPath(ctx, x + 0.5, y + 0.5, w - 1, h - 1, 12);
-    if (flags.length) { ctx.strokeStyle = FLAG_DRAW[flags[0]].color; ctx.lineWidth = 2.5; }
+    var full = compute(entry.state).s >= FULL_S;
+    if (full) {
+      var bgrad = ctx.createLinearGradient(x, y, x + w, y);
+      RAINBOW.forEach(function (c, i) { bgrad.addColorStop(i / (RAINBOW.length - 1), c); });
+      ctx.strokeStyle = bgrad; ctx.lineWidth = 2.5;
+    } else if (flags.length) { ctx.strokeStyle = FLAG_DRAW[flags[0]].color; ctx.lineWidth = 2.5; }
     else { ctx.strokeStyle = 'rgba(244,239,228,0.10)'; ctx.lineWidth = 1; }
     ctx.stroke();
 
@@ -2312,21 +2335,33 @@
     ctx.textBaseline = 'top';
 
     // flag badges（右上角竖排，不遮挡标题）
-    if (flags.length) {
+    var stack = (full ? [{ max: true }] : []).concat(flags.slice().reverse().map(function (k) { return { key: k }; }));
+    if (stack.length) {
       ctx.font = '700 10px ' + FONT_SANS;
       var by = y + 8;
-      flags.slice().reverse().forEach(function (k) {
-        var label = FLAG_META[k].badge;
+      stack.forEach(function (b) {
+        var label = b.max ? '满昏！' : FLAG_META[b.key].badge;
         var bw = ctx.measureText(label).width + 10;
         var bx = x + w - 8 - bw;
-        var fc = FLAG_DRAW[k];
         rrPath(ctx, bx, by, bw, 18, 4);
-        ctx.fillStyle = fc.bg;
-        ctx.fill();
-        ctx.strokeStyle = fc.color;
+        var ink;
+        if (b.max) {
+          ctx.fillStyle = 'rgba(30, 18, 4, 0.92)';
+          ctx.fill();
+          var lg = ctx.createLinearGradient(bx, by, bx + bw, by + 18);
+          RAINBOW.forEach(function (c, i) { lg.addColorStop(i / (RAINBOW.length - 1), c); });
+          ctx.strokeStyle = lg;
+          ink = '#ffe9b8';
+        } else {
+          var fc = FLAG_DRAW[b.key];
+          ctx.fillStyle = fc.bg;
+          ctx.fill();
+          ctx.strokeStyle = fc.color;
+          ink = fc.ink;
+        }
         ctx.lineWidth = 1;
         ctx.stroke();
-        ctx.fillStyle = fc.ink;
+        ctx.fillStyle = ink;
         ctx.textAlign = 'center';
         ctx.textBaseline = 'middle';
         ctx.fillText(label, bx + bw / 2, by + 9.5);
