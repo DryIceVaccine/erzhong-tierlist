@@ -753,6 +753,7 @@
   .tile.tile--full .star-fill { color: #ff6b7a; text-shadow: 0 0 10px rgba(255, 107, 122, .6); }
   .tile.tile--full .tile-val { background: #ff6b7a; color: #fff6f7; }
   .stars.is-preview .star-fill { color: #ffd982; opacity: .92; text-shadow: 0 0 10px rgba(255, 210, 110, .65); }
+  .tile.tile--full .stars.is-preview .star-fill { color: #ff6b7a; opacity: .92; text-shadow: 0 0 10px rgba(255, 107, 122, .7); }
   .tile-val.is-preview { opacity: .8; }
   /* 所有评分项全满分：全部磁贴（含 K/B/P）与星星变成和满昏卡片一样的流动彩虹 */
   #controls.is-allfull .tile {
@@ -786,10 +787,7 @@
     animation: hueflow 3.2s linear infinite;
   }
   #controls.is-allfull .tile:not(.tile--special) .stars.is-preview .star-fill {
-    color: #ffd982;
     opacity: .92;
-    text-shadow: 0 0 10px rgba(255, 210, 110, .65);
-    animation: none;
   }
   .tile input[type="range"].mini::-webkit-slider-runnable-track { height: 3px; border-radius: 3px; background: rgba(244, 239, 228, .2); }
   .tile input[type="range"].mini::-webkit-slider-thumb {
