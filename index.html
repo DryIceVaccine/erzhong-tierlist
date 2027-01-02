@@ -720,15 +720,37 @@
     background: transparent;
     cursor: pointer;
   }
+  .tile .stars-line {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 6px;
+    margin-top: auto;
+  }
   .tile .stars {
     display: flex;
     align-items: center;
     gap: 0;
-    margin-top: auto;
     height: 30px;
     cursor: pointer;
     outline: none;
   }
+  .star-zero {
+    flex: 0 0 auto;
+    min-width: 24px;
+    height: 24px;
+    padding: 0 5px;
+    border: 1px solid rgba(244, 239, 228, .28);
+    border-radius: 6px;
+    background: transparent;
+    color: rgba(244, 239, 228, .55);
+    font: 700 11px var(--mono);
+    line-height: 1;
+    cursor: pointer;
+    transition: border-color .15s, color .15s, background .15s;
+  }
+  .star-zero:hover { border-color: rgba(243, 166, 59, .8); color: var(--accent); }
+  .star-zero.is-on { border-color: var(--accent); color: var(--accent); background: rgba(243, 166, 59, .12); }
   .tile .star { position: relative; flex: 0 0 auto; width: 30px; height: 30px; line-height: 30px; font-size: 26px; text-align: center; }
   .star-ico { position: absolute; inset: 0; color: rgba(244, 239, 228, .3); transition: color .15s ease; }
   .stars:hover .star-ico { color: rgba(244, 239, 228, .52); }
@@ -868,6 +890,8 @@
     .tile-head { margin-bottom: 5px; }
     .tile .stars { height: 28px; }
     .tile .star { width: 28px; height: 28px; line-height: 28px; font-size: 24px; }
+    .tile .stars-line { gap: 4px; }
+    .star-zero { min-width: 20px; height: 22px; padding: 0 4px; font-size: 10px; }
     .desc-dock { min-height: 62px; margin-bottom: 8px; padding: 7px 10px 8px; }
     .desc-dock p { font-size: 11px; line-height: 1.55; }
     .modal-foot { padding: 9px 14px 12px; }
@@ -1636,14 +1660,17 @@
           '<button type="button" data-track="text">文本轨</button>' +
           '<button type="button" data-track="act">演技轨</button>' +
         '</div>' : '';
-    var stars = '<div class="stars" id="stars-' + axis.key + '" data-key="' + axis.key + '" data-max="' + starMax + '" role="slider" tabindex="0" title="点星星打分（支持半星）· 双击清零" aria-label="' + esc(axis.title) + '" aria-valuemin="0" aria-valuemax="' + starMax + '" aria-valuenow="0">';
+    var stars = '<div class="stars-line">' +
+    '<div class="stars" id="stars-' + axis.key + '" data-key="' + axis.key + '" data-max="' + starMax + '" role="slider" tabindex="0" title="点星星打分（支持半星）· 双击清零" aria-label="' + esc(axis.title) + '" aria-valuemin="0" aria-valuemax="' + starMax + '" aria-valuenow="0">';
     for (var i = 1; i <= starMax; i++) {
       stars += '<span class="star" aria-hidden="true">' +
         '<span class="star-ico">★</span>' +
         '<span class="star-fill">★</span>' +
       '</span>';
     }
-    stars += '</div>';
+    stars += '</div>' +
+      '<button type="button" class="star-zero" data-zero="' + axis.key + '" title="清零（0 分）" aria-label="' + esc(axis.title) + ' 清零">0</button>' +
+    '</div>';
     return '<div class="tile" data-key="' + axis.key + '" tabindex="0">' +
       '<div class="tile-head"><span class="tile-no">0' + idx + '</span><span class="tile-name">' + esc(axis.short) + '</span><span class="tile-val" id="val-' + axis.key + '">3</span></div>' +
       track +
@@ -1690,6 +1717,8 @@
     AXES.forEach(function (axis) {
       setText('val-' + axis.key, fmt(currentState[axis.key]));
       setStars(axis.key, currentState[axis.key]);
+      var zbtn = document.querySelector('.star-zero[data-zero="' + axis.key + '"]');
+      if (zbtn) zbtn.classList.toggle('is-on', Number(currentState[axis.key]) === 0);
     });
     document.querySelectorAll('#controls [data-track]').forEach(function (btn) {
       btn.classList.toggle('is-active', btn.dataset.track === currentState.track);
@@ -2618,6 +2647,8 @@
     if (e.target && e.target.type === 'range') handleInput(e.target);
   });
   controlsEl.addEventListener('click', function (e) {
+    var zeroBtn = e.target.closest('.star-zero');
+    if (zeroBtn) { handleStarValue(zeroBtn.dataset.zero, 0); return; }
     var starRow = e.target.closest('.stars');
     if (starRow) {
       var v = valueFromRow(starRow, e.clientX);
