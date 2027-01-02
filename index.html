@@ -576,6 +576,26 @@
 
   /* ── scoring modal ── */
   .modal[hidden] { display: none; }
+  .backup-panel { max-width: 560px; width: 100%; max-height: min(640px, 86vh); }
+  .backup-body { padding: 18px 22px 20px; overflow-y: auto; }
+  .bk-lead { margin: 0 0 14px; color: var(--muted); font-size: 12.5px; line-height: 1.7; }
+  .bk-actions { display: flex; gap: 8px; flex-wrap: wrap; }
+  .bk-msg { min-height: 18px; margin: 10px 0 0; font-size: 11.5px; }
+  .bk-msg.is-ok { color: #8df09b; }
+  .bk-msg.is-err { color: #ffb3bb; }
+  .bk-sub { margin: 18px 0 8px; font-family: var(--serif); font-size: 14px; color: #eae4d7; }
+  .bk-sub span { color: var(--muted-2); font-family: var(--mono); font-size: 10.5px; }
+  .bk-hist { display: flex; flex-direction: column; gap: 6px; }
+  .bk-hist-row {
+    display: flex; align-items: center; justify-content: space-between; gap: 10px;
+    padding: 8px 11px; border: 1px solid var(--line); border-radius: 9px;
+    background: rgba(255,255,255,.02); font-size: 12px;
+  }
+  .bk-hist-row .bk-when { color: #d6d0c3; font-family: var(--mono); font-size: 11px; }
+  .bk-hist-row .bk-count { color: var(--muted-2); font-size: 11px; }
+  .bk-hist-row .btn { padding: 5px 10px; font-size: 11px; }
+  .bk-empty { color: var(--muted-2); font-size: 12px; padding: 6px 0; }
+  .bk-note { margin: 14px 0 0; color: var(--muted-2); font-size: 11px; line-height: 1.7; }
   .modal { position: fixed; inset: 0; z-index: 80; display: flex; align-items: center; justify-content: center; padding: 20px; }
   .modal-backdrop { position: absolute; inset: 0; background: rgba(2, 3, 5, .82); backdrop-filter: blur(8px); }
   .modal-panel {
@@ -826,6 +846,7 @@
     <span class="stat">已评 <b id="ratedCount">0</b> / <b id="totalCount">0</b></span>
     <span class="readonly-badge" id="readonlyBadge" hidden>完成版 · 只读</span>
     <a class="btn btn-quiet" href="stats.html">章节统计</a>
+    <button type="button" class="btn btn-quiet" id="backupBtn">备份 / 恢复</button>
     <button type="button" class="btn btn-quiet" id="exportImageBtn">导出长图</button>
     <button type="button" class="btn btn-primary nav-lib" id="openLibraryBtn">章节库 <span class="count" id="libCount">0</span></button>
     <button type="button" class="btn btn-ghost" id="lockBtn">完成</button>
@@ -907,6 +928,33 @@
     </div>
     <div id="libList" class="lib-list"></div>
   </aside>
+</div>
+
+
+<!-- 备份 / 恢复 -->
+<div id="backupModal" class="modal" hidden>
+  <div class="modal-backdrop" data-bk-close></div>
+  <section class="modal-panel backup-panel" role="dialog" aria-modal="true" aria-labelledby="bkTitle">
+    <header class="modal-head">
+      <div>
+        <span class="modal-kicker">BACKUP · RESTORE</span>
+        <h2 id="bkTitle" class="modal-title">备份与恢复</h2>
+      </div>
+      <button type="button" class="modal-x" data-bk-close aria-label="关闭">×</button>
+    </header>
+    <div class="backup-body">
+      <p class="bk-lead">评分只存在本机浏览器。这里提供三道保险：自动历史快照、导出文件、导入恢复。</p>
+      <div class="bk-actions">
+        <button type="button" class="btn btn-primary" id="bkExport">导出评分（.json）</button>
+        <button type="button" class="btn btn-ghost" id="bkImportBtn">导入评分文件</button>
+        <input type="file" id="bkImportFile" accept=".json,application/json" hidden>
+      </div>
+      <p class="bk-msg" id="bkMsg"></p>
+      <h3 class="bk-sub">本机自动快照 <span id="bkHistCount"></span></h3>
+      <div class="bk-hist" id="bkHistList"></div>
+      <p class="bk-note">每次保存评分前都会自动留一份快照（保留最近 10 份）；评分意外丢失时可从这里一键恢复。</p>
+    </div>
+  </section>
 </div>
 
 <!-- 评分窗 -->
@@ -1218,8 +1266,31 @@
       return {};
     } catch (e) { return {}; }
   }
+  var HIST_KEY = 'erzhong_tierlist_hist_v1';
+  var HIST_MAX = 10;
+  function pushHistory(prev) {
+    try {
+      if (!prev || !Object.keys(prev).length) return;
+      var hist = [];
+      try { hist = JSON.parse(window.localStorage.getItem(HIST_KEY) || '[]'); } catch (e1) { hist = []; }
+      if (!Array.isArray(hist)) hist = [];
+      hist.unshift({ at: Date.now(), count: Object.keys(prev).length, data: prev });
+      window.localStorage.setItem(HIST_KEY, JSON.stringify(hist.slice(0, HIST_MAX)));
+    } catch (e2) { /* file:// 或隐私模式 */ }
+  }
+  function readHistory() {
+    try {
+      var hist = JSON.parse(window.localStorage.getItem(HIST_KEY) || '[]');
+      return Array.isArray(hist) ? hist : [];
+    } catch (e) { return []; }
+  }
   function saveRatings() {
-    try { window.localStorage.setItem(STORAGE_KEY, JSON.stringify(ratings)); } catch (e) { /* file:// 或隐私模式 */ }
+    try {
+      var raw = window.localStorage.getItem(STORAGE_KEY);
+      var prev = raw ? JSON.parse(raw) : null;
+      pushHistory(prev && typeof prev === 'object' ? prev : null);
+      window.localStorage.setItem(STORAGE_KEY, JSON.stringify(ratings));
+    } catch (e) { /* file:// 或隐私模式 */ }
   }
   function saveLocked(v) {
     try {
@@ -1803,11 +1874,111 @@
     syncLock();
   }
 
+  /* ══════════ backup & restore ══════════ */
+  var backupModal = document.getElementById('backupModal');
+  var bkMsg = document.getElementById('bkMsg');
+  function bkSay(text, ok) {
+    bkMsg.textContent = text;
+    bkMsg.className = 'bk-msg' + (ok === true ? ' is-ok' : ok === false ? ' is-err' : '');
+  }
+  function openBackup() {
+    renderBackupHistory();
+    bkMsg.textContent = '';
+    backupModal.hidden = false;
+    document.body.classList.add('modal-open');
+  }
+  function closeBackup() {
+    backupModal.hidden = true;
+    document.body.classList.remove('modal-open');
+  }
+  function renderBackupHistory() {
+    var hist = readHistory();
+    var list = document.getElementById('bkHistList');
+    document.getElementById('bkHistCount').textContent = '（保留最近 ' + HIST_MAX + ' 份）';
+    if (!hist.length) {
+      list.innerHTML = '<div class="bk-empty">还没有自动快照——改一次评分后这里就会出现。</div>';
+      return;
+    }
+    function pad2(n) { return (n < 10 ? '0' : '') + n; }
+    list.innerHTML = hist.map(function (h, i) {
+      var d = new Date(h.at);
+      var when = d.getFullYear() + '-' + pad2(d.getMonth() + 1) + '-' + pad2(d.getDate()) + ' ' + pad2(d.getHours()) + ':' + pad2(d.getMinutes());
+      return '<div class="bk-hist-row">' +
+        '<span class="bk-when">' + esc(when) + '</span>' +
+        '<span class="bk-count">' + h.count + ' 条评分</span>' +
+        '<button type="button" class="btn btn-ghost" data-bk-restore="' + i + '">恢复此快照</button>' +
+      '</div>';
+    }).join('');
+  }
+  function downloadRatings() {
+    try {
+      var payload = { app: '二游剧情梯度表', version: 4, exportedAt: new Date().toISOString(), ratings: ratings };
+      var blob = new Blob([JSON.stringify(payload, null, 1)], { type: 'application/json' });
+      var d = new Date();
+      function pad2(n) { return (n < 10 ? '0' : '') + n; }
+      var name = '评分备份-' + d.getFullYear() + pad2(d.getMonth() + 1) + pad2(d.getDate()) + '-' + pad2(d.getHours()) + pad2(d.getMinutes()) + '.json';
+      var url = URL.createObjectURL(blob);
+      var a = document.createElement('a');
+      a.href = url; a.download = name;
+      document.body.appendChild(a); a.click(); a.remove();
+      window.setTimeout(function () { URL.revokeObjectURL(url); }, 5000);
+      bkSay('已导出 ' + Object.keys(ratings).length + ' 条评分（' + name + '）。', true);
+    } catch (e) { bkSay('导出失败：' + e.message, false); }
+  }
+  function applyRatings(obj, note) {
+    var cleaned = {};
+    Object.keys(obj).forEach(function (k) {
+      if (ITEMS[k] && obj[k] && typeof obj[k] === 'object') cleaned[k] = obj[k];
+    });
+    if (!Object.keys(cleaned).length) { bkSay(note + '：文件里没有可识别的评分。', false); return false; }
+    pushHistory(ratings);
+    ratings = cleaned;
+    saveRatings();
+    renderBoard();
+    updateStats();
+    renderLibraryList();
+    bkSay(note + '：已恢复 ' + Object.keys(cleaned).length + ' 条评分。', true);
+    return true;
+  }
+  function importRatingsFile(file) {
+    var reader = new FileReader();
+    reader.onload = function () {
+      try {
+        var obj = JSON.parse(String(reader.result));
+        if (obj && typeof obj === 'object' && obj.ratings && typeof obj.ratings === 'object') obj = obj.ratings;
+        applyRatings(obj, '导入完成');
+      } catch (e) { bkSay('导入失败：文件不是有效的评分 JSON。', false); }
+    };
+    reader.readAsText(file);
+  }
+  document.getElementById('backupBtn').addEventListener('click', openBackup);
+  backupModal.addEventListener('click', function (e) {
+    if (e.target.closest('[data-bk-close]')) closeBackup();
+    var restoreBtn = e.target.closest('[data-bk-restore]');
+    if (restoreBtn) {
+      var idx = Number(restoreBtn.getAttribute('data-bk-restore'));
+      var hist = readHistory();
+      var entry = hist[idx];
+      if (!entry) return;
+      if (!window.confirm('恢复 ' + entry.count + ' 条评分的快照？当前评分会先自动存一份快照。')) return;
+      pushHistory(ratings);
+      if (applyRatings(entry.data, '快照恢复')) renderBackupHistory();
+    }
+  });
+  document.getElementById('bkExport').addEventListener('click', downloadRatings);
+  document.getElementById('bkImportBtn').addEventListener('click', function () {
+    document.getElementById('bkImportFile').click();
+  });
+  document.getElementById('bkImportFile').addEventListener('change', function () {
+    if (this.files && this.files[0]) importRatingsFile(this.files[0]);
+    this.value = '';
+  });
+
   /* ══════════ page lock (完成版) ══════════ */
   function applyPageLock() {
     document.body.classList.toggle('page-locked', pageLocked);
     var badge = document.getElementById('readonlyBadge'); if (badge) badge.hidden = !pageLocked;
-    ['openLibraryBtn', 'resetAllBtn', 'lockBtn'].forEach(function (id) {
+    ['openLibraryBtn', 'resetAllBtn', 'lockBtn', 'backupBtn'].forEach(function (id) {
       var el = document.getElementById(id);
       if (el) el.style.display = pageLocked ? 'none' : '';
     });
