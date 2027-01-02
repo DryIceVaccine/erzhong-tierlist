@@ -759,7 +759,12 @@
     border-color: transparent;
     box-shadow: 0 0 14px rgba(255, 200, 120, .16);
   }
-  #controls.is-allfull .tile:not(.tile--special) .tile-val { background: var(--accent); color: #1a1204; }
+  #controls.is-allfull .tile:not(.tile--special) .tile-val {
+    background: linear-gradient(90deg, #ff5c7a, #ffb347, #ffe94d, #7ee787, #5cc8ff, #c792ff, #ff5c7a);
+    color: #14100a;
+    text-shadow: 0 0 6px rgba(255, 255, 255, .55);
+    animation: hueflow 3.2s linear infinite;
+  }
   #controls.is-allfull .tile:not(.tile--special)::after {
     content: "";
     position: absolute;
