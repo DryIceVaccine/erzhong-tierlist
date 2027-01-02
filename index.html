@@ -724,16 +724,17 @@
   .tile .stars {
     display: flex;
     align-items: center;
+    justify-content: center;
     gap: 0;
     width: 100%;
     box-sizing: border-box;
     margin-top: auto;
-    padding-left: 12px; /* 最左侧留白 = 0 分点击区（悬浮预览 0 分，无按钮） */
-    height: 30px;
+    padding-left: 8px; /* 最左侧留白 = 0 分点击区（悬浮预览 0 分，无按钮） */
+    height: 28px;
     cursor: pointer;
     outline: none;
   }
-  .tile .star { position: relative; flex: 1 1 0; min-width: 0; height: 30px; line-height: 30px; font-size: 25px; text-align: center; }
+  .tile .star { position: relative; flex: 1 1 0; max-width: 28px; min-width: 0; height: 28px; line-height: 28px; font-size: 24px; text-align: center; }
   .star-ico { position: absolute; inset: 0; color: rgba(244, 239, 228, .3); transition: color .15s ease; }
   .stars:hover .star-ico { color: rgba(244, 239, 228, .52); }
   .stars:focus-visible .star-ico { text-shadow: 0 0 8px rgba(243, 166, 59, .6); }
@@ -746,10 +747,11 @@
     transition: clip-path .12s ease;
   }
   .tile.tile--full {
-    border-color: #ff4356;
-    box-shadow: 0 0 0 1px rgba(255, 67, 86, .4), 0 0 16px rgba(255, 67, 86, .22);
+    border-color: #ff6b7a;
+    box-shadow: 0 0 0 1px rgba(255, 107, 122, .38), 0 0 14px rgba(255, 107, 122, .2);
   }
-  .tile.tile--full .star-fill { color: #ff4356; text-shadow: 0 0 10px rgba(255, 67, 86, .65); }
+  .tile.tile--full .star-fill { color: #ff6b7a; text-shadow: 0 0 10px rgba(255, 107, 122, .6); }
+  .tile.tile--full .tile-val { background: #ff6b7a; color: #fff6f7; }
   .stars.is-preview .star-fill { color: #ffd982; opacity: .92; text-shadow: 0 0 10px rgba(255, 210, 110, .65); }
   .tile-val.is-preview { opacity: .8; }
   /* 所有评分项全满分：星星与磁贴边框变成和满昏卡片一样的流动彩虹 */
@@ -757,6 +759,7 @@
     border-color: transparent;
     box-shadow: 0 0 14px rgba(255, 200, 120, .16);
   }
+  #controls.is-allfull .tile:not(.tile--special) .tile-val { background: var(--accent); color: #1a1204; }
   #controls.is-allfull .tile:not(.tile--special)::after {
     content: "";
     position: absolute;
@@ -906,8 +909,8 @@
     .tile { min-height: 96px; padding: 8px 9px 7px; border-radius: 10px; }
     .tile-name { font-size: 10.5px; }
     .tile-head { margin-bottom: 5px; }
-    .tile .stars { height: 28px; padding-left: 12px; }
-    .tile .star { height: 28px; line-height: 28px; font-size: 24px; }
+    .tile .stars { height: 28px; padding-left: 8px; }
+    .tile .star { height: 28px; line-height: 28px; font-size: 24px; max-width: 28px; }
     .desc-dock { min-height: 62px; margin-bottom: 8px; padding: 7px 10px 8px; }
     .desc-dock p { font-size: 11px; line-height: 1.55; }
     .modal-foot { padding: 9px 14px 12px; }
