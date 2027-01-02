@@ -492,8 +492,9 @@
       var parsed = raw ? JSON.parse(raw) : {};
       if (parsed && typeof parsed === 'object') {
         var out = {};
+        var m = (typeof ID_MIGRATIONS === 'object' && ID_MIGRATIONS) || {};
         Object.keys(parsed).forEach(function (k) {
-          var nk = ID_MIGRATIONS[k] || k;
+          var nk = m[k] || k;
           if (!out[nk]) out[nk] = parsed[k];
         });
         return out;
