@@ -723,14 +723,15 @@
   .tile .stars {
     display: flex;
     align-items: center;
-    gap: 2px;
+    gap: 3px;
     margin-top: auto;
-    height: 22px;
+    height: 26px;
+    cursor: pointer;
     outline: none;
   }
-  .tile .star { position: relative; width: 21px; height: 22px; line-height: 22px; font-size: 19px; text-align: center; }
+  .tile .star { position: relative; width: 23px; height: 26px; line-height: 26px; font-size: 21px; text-align: center; }
   .star-ico { position: absolute; inset: 0; color: rgba(244, 239, 228, .22); transition: color .15s ease; }
-  .star:hover .star-ico { color: rgba(244, 239, 228, .38); }
+  .stars:hover .star-ico { color: rgba(244, 239, 228, .38); }
   .stars:focus-visible .star-ico { text-shadow: 0 0 8px rgba(243, 166, 59, .6); }
   .star-fill {
     position: absolute;
@@ -740,10 +741,10 @@
     white-space: nowrap;
     color: var(--accent);
     text-shadow: 0 0 8px rgba(243, 166, 59, .45);
+    transition: width .12s ease;
   }
-  .star-zone { position: absolute; top: 0; bottom: 0; width: 50%; z-index: 2; cursor: pointer; }
-  .star-zone--l { left: 0; }
-  .star-zone--r { right: 0; }
+  .stars.is-preview .star-fill { opacity: .5; }
+  .tile-val.is-preview { opacity: .55; }
   .tile input[type="range"].mini::-webkit-slider-runnable-track { height: 3px; border-radius: 3px; background: rgba(244, 239, 228, .2); }
   .tile input[type="range"].mini::-webkit-slider-thumb {
     -webkit-appearance: none;
@@ -1635,13 +1636,11 @@
           '<button type="button" data-track="text">文本轨</button>' +
           '<button type="button" data-track="act">演技轨</button>' +
         '</div>' : '';
-    var stars = '<div class="stars" id="stars-' + axis.key + '" data-key="' + axis.key + '" data-max="' + starMax + '" role="slider" tabindex="0" aria-label="' + esc(axis.title) + '" aria-valuemin="0" aria-valuemax="' + starMax + '" aria-valuenow="0">';
+    var stars = '<div class="stars" id="stars-' + axis.key + '" data-key="' + axis.key + '" data-max="' + starMax + '" role="slider" tabindex="0" title="点星星打分（支持半星）· 双击清零" aria-label="' + esc(axis.title) + '" aria-valuemin="0" aria-valuemax="' + starMax + '" aria-valuenow="0">';
     for (var i = 1; i <= starMax; i++) {
       stars += '<span class="star" aria-hidden="true">' +
         '<span class="star-ico">★</span>' +
         '<span class="star-fill">★</span>' +
-        '<span class="star-zone star-zone--l" data-v="' + (i - 0.5) + '"></span>' +
-        '<span class="star-zone star-zone--r" data-v="' + i + '"></span>' +
       '</span>';
     }
     stars += '</div>';
@@ -2506,16 +2505,38 @@
     });
     holder.setAttribute('aria-valuenow', String(value));
   }
-  function handleStarValue(key, value, allowToggle) {
+  function valueFromRow(holder, clientX) {
+    var rect = holder.getBoundingClientRect();
+    var max = Number(holder.dataset.max);
+    if (!rect.width) return null;
+    var frac = Math.max(0, Math.min(1, (clientX - rect.left) / rect.width));
+    var v = Math.round(frac * max * 2) / 2;
+    return Math.max(0.5, Math.min(max, v));
+  }
+  function previewStars(holder, v) {
+    var key = holder.dataset.key;
+    holder.classList.add('is-preview');
+    holder.querySelectorAll('.star').forEach(function (starEl, idx) {
+      var i = idx + 1;
+      starEl.querySelector('.star-fill').style.width = v >= i ? '100%' : (v >= i - 0.5 ? '50%' : '0%');
+    });
+    var val = document.getElementById('val-' + key);
+    if (val) { val.classList.add('is-preview'); val.textContent = fmt(v); }
+  }
+  function clearPreview(holder) {
+    var key = holder.dataset.key;
+    holder.classList.remove('is-preview');
+    setStars(key, currentState ? currentState[key] : 0);
+    var val = document.getElementById('val-' + key);
+    if (val && currentState) { val.classList.remove('is-preview'); val.textContent = fmt(currentState[key]); }
+  }
+  function handleStarValue(key, value) {
     if (!currentState || !currentItem) return;
     activeKey = key;
     var max = key === 'wit' ? 3 : 5;
     var v = Math.round(value * 2) / 2;
-    v = Math.max(0.5, Math.min(max, v));
-    if (Number(currentState[key]) === v) {
-      if (!allowToggle) return;
-      v = 0; /* 再点当前分值 = 清零 */
-    }
+    if (v > 0) v = Math.max(0.5, Math.min(max, v));
+    if (Number(currentState[key]) === v) return;
     currentState[key] = v;
     currentState.rated = true;
     persistState();
@@ -2578,12 +2599,33 @@
     if (e.target && e.target.type === 'range') handleInput(e.target);
   });
   controlsEl.addEventListener('click', function (e) {
-    var starZone = e.target.closest('[data-v]');
-    if (starZone && starZone.closest('.stars')) { handleStarValue(starZone.closest('.stars').dataset.key, Number(starZone.dataset.v), true); return; }
+    var starRow = e.target.closest('.stars');
+    if (starRow) {
+      var v = valueFromRow(starRow, e.clientX);
+      if (v !== null) handleStarValue(starRow.dataset.key, v);
+      return;
+    }
     var trackBtn = e.target.closest('[data-track]');
     if (trackBtn) { handleTrack(trackBtn.dataset.track); return; }
     var penBtn = e.target.closest('[data-pen]');
     if (penBtn) togglePenalty(penBtn.dataset.pen);
+  });
+  controlsEl.addEventListener('dblclick', function (e) {
+    var starRow = e.target.closest('.stars');
+    if (!starRow || !currentState) return;
+    handleStarValue(starRow.dataset.key, 0);
+  });
+  controlsEl.addEventListener('pointermove', function (e) {
+    var holder = e.target.closest('.stars');
+    if (!holder || !currentState) return;
+    var v = valueFromRow(holder, e.clientX);
+    if (v !== null && v !== currentState[holder.dataset.key]) previewStars(holder, v);
+    else clearPreview(holder);
+  });
+  controlsEl.addEventListener('pointerout', function (e) {
+    var holder = e.target.closest('.stars');
+    if (!holder || (e.relatedTarget && holder.contains(e.relatedTarget))) return;
+    clearPreview(holder);
   });
   controlsEl.addEventListener('keydown', function (e) {
     var holder = e.target.closest('.stars');
@@ -2598,7 +2640,7 @@
     else if (e.key === 'End') next = max;
     if (next === null) return;
     e.preventDefault();
-    handleStarValue(key, next, false);
+    handleStarValue(key, next);
   });
 
   library.addEventListener('click', function (e) {
