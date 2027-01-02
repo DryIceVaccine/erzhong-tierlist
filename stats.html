@@ -318,7 +318,7 @@
           <option value="axis:writing">按文笔/演出（归一化）</option>
           <option value="axis:wit">按巧思性（归一化）</option>
           <option value="axis:character">按人设塑造（归一化）</option>
-          <option value="axis:philosophy">按哲学与内涵（归一化）</option>
+          <option value="axis:philosophy">按深度（归一化）</option>
         </select>
       </div>
       <div class="field">
@@ -356,7 +356,7 @@
 <footer class="footer">
   <div class="wrap foot-row">
     <div>
-      数据来源：<code>votes.json</code>（由 GitHub Actions 校验收录）· <code>data.js</code> · 评分公式 <code>S = 大纲×K + 文笔/演出 + 巧思 + 人设 + 哲学与内涵 + B − P</code>
+      数据来源：<code>votes.json</code>（由 GitHub Actions 校验收录）· <code>data.js</code> · 评分公式 <code>S = 大纲×K + 文笔/演出 + 巧思 + 人设 + 深度 + B − P</code>
     </div>
     <div>喜欢这个项目？<a href="https://ifdian.net/a/BBird" target="_blank" rel="noopener">在爱发电支持作者</a></div>
   </div>
@@ -413,7 +413,7 @@
     { key: 'writing', label: '文笔/演出', max: 5 },
     { key: 'wit', label: '巧思性', max: 3 },
     { key: 'character', label: '人设塑造', max: 5 },
-    { key: 'philosophy', label: '哲学与内涵', max: 5 }
+    { key: 'philosophy', label: '深度', max: 5 }
   ];
 
   var DATA = window.TIER_DATA || { groups: [] };
