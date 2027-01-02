@@ -818,6 +818,14 @@
   .tile-track { display: flex; gap: 3px; margin: 0 0 5px; }
   .tile-track button { flex: 1; padding: 3px 0; border: 1px solid var(--line); border-radius: 5px; background: rgba(8, 9, 12, .3); color: var(--muted); font-size: 9.5px; line-height: 1.2; }
   .tile-track button.is-active { border-color: rgba(243, 166, 59, .65); background: var(--accent); color: #1a1204; font-weight: 700; }
+  .tile-track-note { margin: 0 0 5px; color: var(--muted-2); font-size: 8.5px; line-height: 1.35; }
+  .tile.tile--full .tile-track button.is-active { border-color: #ff6b7a; background: #ff6b7a; color: #fff6f7; }
+  #controls.is-allfull .tile .tile-track button.is-active {
+    border-color: transparent;
+    background: linear-gradient(90deg, #ff5c7a, #ffb347, #ffe94d, #7ee787, #5cc8ff, #c792ff, #ff5c7a);
+    color: #14100a;
+    animation: hueflow 3.2s linear infinite;
+  }
   .tile-pen-list { display: grid; grid-template-columns: 1fr 1fr; gap: 4px; margin-top: auto; }
   .tile-pen-list .pen-chip:first-child { grid-column: 1 / -1; }
   .pen-chip {
@@ -973,10 +981,10 @@
     <div class="hero-side">
       <div class="formula-box">
         <span class="cap">Scoring Formula</span>
-        <code>Q = 大纲 × K + 文笔/演出 + 巧思 + 人设 + 哲学与内涵<br>S = Q + B − P　（最高 26）</code>
+        <code>Q = 大纲 × K + 文笔/演出 + 巧思 + 人设 + 深度<br>S = Q + B − P　（最高 26）</code>
       </div>
       <div class="rule-grid">
-        <div class="rule-cell"><span class="k">AXES</span><span class="v">五轴 0–5 / 巧思 0–3，可填 4.5<br>文本轨 / 演技轨二选一</span></div>
+        <div class="rule-cell"><span class="k">AXES</span><span class="v">五轴 0–5 / 巧思 0–3，可填 4.5<br>文本轨/演技轨、思辨轨/意蕴轨二选一</span></div>
         <div class="rule-cell"><span class="k">K</span><span class="v">0.1–1.0 十个档位<br>只乘大纲结构</span></div>
         <div class="rule-cell"><span class="k">B / P</span><span class="v">壮举 +0–3<br>扣分项每项 −1，最多 −3</span></div>
         <div class="rule-cell"><span class="k">T0</span><span class="v">S ≥ 23.0 即为神作<br>没有其他硬门槛</span></div>
@@ -1300,25 +1308,46 @@
       '优秀+：重要角色几乎人人有高光，关系网复杂而可信，角色能「活」出来。',
       '殿堂级：人物获得超越剧本的生命——动机、选择与代价构成完整的成长 / 挽歌弧光，可被一代代读者引用与共情。'
     ],
-    philosophy: [
-      '空洞 / 有害：没有思考，甚至价值观扭曲或纯喊口号。',
-      '接近空洞：只剩一个宏大名词，正文完全没接住，毫无冲击。',
-      '差：主题靠角色念论文，取消反方，口号化，既不自洽也无冲击。',
-      '差+：有想讨论的问题，但思考浅、只给单边答案。',
-      '及格：有明确命题，正反都提及但都不深入；内涵单薄。',
-      '及格+：命题基本自洽、思辨有苗头，反方仍偏弱或用台词代替代价。',
-      '良好：真问题成立，正反立场都能落进人物选择，开始有冲击性的场面或表达。',
-      '良好+：不同立场都有最强论证，主题自洽，结局用选择与代价作答。',
-      '优秀：思考与世界观 / 人物弧光有机融合，象征系统自洽，冲击性可感知，见解不依附原作也能成立。',
-      '优秀+：命题、论证、代价、余味接近闭环——思考的深度与瞬间的冲击俱在，可引发长期讨论与现实互文。',
-      '殿堂级：思考深度、系统自洽、思想冲击、独立见解四者俱全——命题具有超越文本的普遍性，提供真正的思想增量，可被一代代读者反复重释。'
-    ]
+    philosophy: {
+      spec: [
+        '没有提出任何可被讨论的问题，也没有立场。',
+        '只剩一个宏大名词，正文没接住。',
+        '主题靠角色念论文，取消反方，口号化；既不自洽也没冲击。',
+        '有想讨论的问题，但思考浅，只给单边答案。',
+        '有明确命题，正反都提到但都不深；思辨薄。',
+        '命题基本自洽，有思辨苗头；但反方弱，或用台词代替代价。',
+        '真问题成立，正反立场都能落到人物选择；开始有冲击性场面或表达。',
+        '不同立场都有最强论证，主题自洽；结局用选择和代价回答。',
+        '命题与人物选择、情节后果融合，象征系统自洽；冲击可感，见解不靠原作也成立。',
+        '命题、论证、代价、余味接近闭环；有严肃文学式讨论空间，能引发长期讨论与现实联想。',
+        '命题深度、论证、代价、余味达到严肃文学水准；提供思想增量，具有超越文本的普遍性。'
+      ],
+      imagery: [
+        '没有传达出任何可被感受的价值或情感。',
+        '只剩一个空泛口号或情绪标签，正文没接住。',
+        '想传达的价值或情感靠台词直说，前后打架。',
+        '有想传达的价值或情感，但浅，只停在单边。',
+        '有明确的价值表达或情感主题，但薄，读过就忘。',
+        '价值表达基本自洽，有情感冲击的苗头；但靠台词代替代价。',
+        '价值或情感主题成立，能落到人物选择；有冲击性场面或表达。',
+        '价值表达自洽，情感体验完整；结局有选择和代价，有余味。',
+        '价值/情感与人物、情节融合，象征系统自洽；冲击可感，能引发共鸣。',
+        '价值表达、情感体验、代价、余味接近闭环；能引发长期讨论与广泛共鸣。',
+        '作品传达的价值与情感体验完整成立，有冲击力与余味，能引发广泛共鸣与长期回味，达到优秀文学作品意蕴水准。'
+      ]
+    }
   };
 
   var AXES = [
     { key: 'outline', title: '大纲结构', short: '大纲', descs: DESC.outline },
-    { key: 'writing', title: '文笔 / 演出', short: '文笔 / 演出', descs: DESC.writing, track: true },
-    { key: 'philosophy', title: '哲学与内涵', short: '哲学与内涵', descs: DESC.philosophy },
+    { key: 'writing', title: '文笔 / 演出', short: '文笔 / 演出', descs: DESC.writing, track: true, trackKey: 'track', tracks: [
+        { id: 'text', label: '文本轨', dockLabel: '文本轨（只看文笔）' },
+        { id: 'act', label: '演技轨', dockLabel: '演技轨（只看演出）' }
+      ] },
+    { key: 'philosophy', title: '深度', short: '深度', descs: DESC.philosophy, track: true, trackKey: 'depthTrack', tracks: [
+        { id: 'spec', label: '思辨轨' },
+        { id: 'imagery', label: '意蕴轨' }
+      ], trackNote: '最优秀作品不必二轨都是最佳的，但至少有一样最佳，可自选一轨参战' },
     { key: 'character', title: '人设塑造', short: '人设', descs: DESC.character },
     { key: 'wit', title: '巧思性', short: '巧思', descs: DESC.wit, max: 3, levelLabels: WIT_LEVELS }
   ];
@@ -1491,7 +1520,7 @@
   function defaultRating(item) {
     return {
       outline: 3, writing: 3, wit: 3, character: 3, philosophy: 3,
-      k: 1.0, b: 0, pFlags: [], track: detectTrack(item.game), rated: false, updatedAt: 0
+      k: 1.0, b: 0, pFlags: [], track: detectTrack(item.game), depthTrack: 'spec', rated: false, updatedAt: 0
     };
   }
   function normalizeState(item, saved) {
@@ -1507,6 +1536,7 @@
     if (typeof saved.b === 'number') st.b = Math.max(0, Math.min(3, saved.b));
     if (Array.isArray(saved.pFlags)) st.pFlags = saved.pFlags.filter(function (k) { return PENALTIES.some(function (p) { return p.key === k; }); });
     if (saved.track === 'text' || saved.track === 'act') st.track = saved.track;
+    if (saved.depthTrack === 'spec' || saved.depthTrack === 'imagery') st.depthTrack = saved.depthTrack;
     st.rated = !!saved.rated;
     st.updatedAt = saved.updatedAt || 0;
     return st;
@@ -1602,7 +1632,7 @@
         '<p>没评分的章节不会出现在这里。打开章节库挑一章，拖动滑条或点亮扣分项，它就会自动出现在对应档位；23.0 分以上即为 T0 神作。</p>' +
         '<div class="empty-steps">' +
           '<div class="empty-step"><b>01</b><span>打开章节库，搜索或浏览章节</span></div>' +
-          '<div class="empty-step"><b>02</b><span>五轴 0–5 / 巧思 0–3 打分，选文本轨或演技轨</span></div>' +
+          '<div class="empty-step"><b>02</b><span>五轴 0–5 / 巧思 0–3 打分，选文本轨/演技轨、思辨轨/意蕴轨</span></div>' +
           '<div class="empty-step"><b>03</b><span>加分 / 扣分后自动落入对应档位</span></div>' +
         '</div>' +
         '<button type="button" class="btn btn-primary" id="emptyOpenLib">打开章节库</button>' +
@@ -1688,11 +1718,15 @@
     var max = axis.max || 5;
     var starMax = axis.key === 'wit' ? 3 : 5;
     var ends = axis.key === 'wit' ? ['0 无', '3 神级'] : ['0 崩坏', '5 神级'];
-    var track = axis.track
-      ? '<div class="tile-track" role="group" aria-label="演出轨道">' +
-          '<button type="button" data-track="text">文本轨</button>' +
-          '<button type="button" data-track="act">演技轨</button>' +
-        '</div>' : '';
+    var track = '';
+    if (axis.track) {
+      track = '<div class="tile-track" role="group" aria-label="' + esc(axis.title) + ' 双轨">' +
+        axis.tracks.map(function (t) {
+          return '<button type="button" data-track="' + t.id + '" data-track-key="' + axis.trackKey + '">' + esc(t.label) + '</button>';
+        }).join('') +
+      '</div>' +
+      (axis.trackNote ? '<div class="tile-track-note">' + esc(axis.trackNote) + '</div>' : '');
+    }
     var body;
     if (axis.key === 'wit') {
       /* 巧思用回滑条 */
@@ -1768,7 +1802,8 @@
       Number(currentState.b) === 3 &&
       (!Array.isArray(currentState.pFlags) || currentState.pFlags.length === 0));
     document.querySelectorAll('#controls [data-track]').forEach(function (btn) {
-      btn.classList.toggle('is-active', btn.dataset.track === currentState.track);
+      var tk = btn.dataset.trackKey || 'track';
+      btn.classList.toggle('is-active', btn.dataset.track === currentState[tk]);
     });
     setText('val-k', '×' + currentState.k.toFixed(1));
     setText('val-b', currentState.b > 0 ? '+' + currentState.b : '+0');
@@ -1791,9 +1826,17 @@
     if (axis) {
       var v = (previewOverride && previewOverride.key === key) ? previewOverride.value : currentState[key];
       var idx = Math.round(v * 2);
-      var text = axis.track ? axis.descs[currentState.track][idx] : axis.descs[idx];
+      var text, trackName = null;
+      if (axis.track) {
+        var tk = currentState[axis.trackKey];
+        var tr = axis.tracks.filter(function (t) { return t.id === tk; })[0] || axis.tracks[0];
+        text = axis.descs[tr.id][idx];
+        trackName = tr.dockLabel || tr.label;
+      } else {
+        text = axis.descs[idx];
+      }
       var labels = axis.levelLabels;
-      name = axis.title + (axis.track ? ' · ' + (currentState.track === 'text' ? '文本轨（只看文笔）' : '演技轨（只看演出）') : '');
+      name = axis.title + (trackName ? ' · ' + trackName : '');
       val = fmt(v);
       body = '<b>' + fmt(v) + ' · ' + esc(levelTag(v, labels)) + '</b>　' + esc(text || '');
     } else if (key === 'k') {
@@ -2296,7 +2339,7 @@
     ctx.fillText('SCORING FORMULA', EXPORT_W - PAD, 34);
     ctx.font = '12.5px ' + FONT_MONO;
     ctx.fillStyle = 'rgba(233,223,204,0.92)';
-    ctx.fillText('Q = 大纲×K + 文笔/演出 + 巧思 + 人设 + 哲学与内涵', EXPORT_W - PAD, 58);
+    ctx.fillText('Q = 大纲×K + 文笔/演出 + 巧思 + 人设 + 深度', EXPORT_W - PAD, 58);
     ctx.fillText('S = Q + B − P　（最高 26）', EXPORT_W - PAD, 80);
     ctx.textAlign = 'left';
 
@@ -2661,10 +2704,12 @@
     syncControls();
   }
 
-  function handleTrack(track) {
-    if (!currentState) return;
-    activeKey = 'writing';
-    currentState.track = track;
+  function handleTrack(axisKey, track) {
+    if (!currentState || !currentItem) return;
+    var axis = AXES.filter(function (a) { return a.key === axisKey; })[0];
+    if (!axis || !axis.trackKey) return;
+    activeKey = axisKey;
+    currentState[axis.trackKey] = track;
     if (currentState.rated) persistState();
     syncControls();
   }
@@ -2701,7 +2746,7 @@
       return;
     }
     var trackBtn = e.target.closest('[data-track]');
-    if (trackBtn) { handleTrack(trackBtn.dataset.track); return; }
+    if (trackBtn) { handleTrack(trackBtn.closest('.tile').dataset.key, trackBtn.dataset.track); return; }
     var penBtn = e.target.closest('[data-pen]');
     if (penBtn) togglePenalty(penBtn.dataset.pen);
   });
