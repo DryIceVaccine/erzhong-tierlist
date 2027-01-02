@@ -18,6 +18,8 @@
     --muted-2: #6f6c65;
     --accent: #f3a63b;
     --accent-soft: rgba(243, 166, 59, .14);
+    --regular: #c39bff;   /* T2 常规色 */
+    --full: #ff9d5c;      /* T0 满分色 */
     --danger: #ff6b7a;
     --sans: "Inter", "PingFang SC", "Microsoft YaHei", "Noto Sans SC", system-ui, -apple-system, sans-serif;
     --serif: "Noto Serif SC", "Source Han Serif SC", "Songti SC", "STSong", "SimSun", serif;
@@ -701,30 +703,29 @@
   }
   .tile:hover { border-color: rgba(244, 239, 228, .22); }
   .tile.is-active {
-    border-color: rgba(243, 166, 59, .62);
-    box-shadow: 0 0 0 2px rgba(243, 166, 59, .12) inset;
+    border-color: rgba(195, 155, 255, .62);
+    box-shadow: 0 0 0 2px rgba(195, 155, 255, .12) inset;
   }
   .tile-score {
     display: flex;
-    align-items: baseline;
+    align-items: center;
     justify-content: center;
     min-width: 0;
-    background: var(--accent);
+    background: var(--regular);
     color: #fff;
-    text-shadow: 0 1px 4px rgba(0, 0, 0, .35);
     font: 800 28px/1 var(--mono);
     letter-spacing: -.05em;
     text-align: center;
   }
-  .tile-score .score-dec { font-size: 15px; font-weight: 700; letter-spacing: -.02em; }
+  .tile-score .score-dec { position: relative; top: 4px; font-size: 15px; font-weight: 700; letter-spacing: -.02em; }
   .tile-main { display: flex; flex-direction: column; min-width: 0; padding: 7px 9px 6px; }
   .tile-head { display: flex; align-items: center; gap: 5px; min-width: 0; flex-wrap: wrap; margin-bottom: 4px; }
   .tile-no { flex: 0 0 auto; font-family: var(--mono); font-size: 8.5px; color: var(--muted-2); letter-spacing: .04em; }
   .tile-name { flex: 1 1 auto; min-width: 0; overflow: hidden; text-overflow: ellipsis; white-space: nowrap; color: #eae4d7; font-size: 14px; font-weight: 700; letter-spacing: .01em; }
   .tile--special .tile-score { background: #9e9a90; }
   .tile--penalty .tile-score { background: rgba(244, 239, 228, .16); color: rgba(255, 255, 255, .8); }
-  .tile--penalty.pen-color-lore { border-color: #f3a63b; box-shadow: 0 0 0 2px rgba(243, 166, 59, .45), 0 0 14px rgba(243, 166, 59, .2); }
-  .tile--penalty.pen-color-lore .tile-score { background: #f3a63b; color: #fff; }
+  .tile--penalty.pen-color-lore { border-color: #9e9a90; box-shadow: 0 0 0 2px rgba(158, 154, 144, .45), 0 0 14px rgba(158, 154, 144, .2); }
+  .tile--penalty.pen-color-lore .tile-score { background: #9e9a90; color: #fff; }
   .tile--penalty.pen-color-consume { border-color: #ff7a9c; box-shadow: 0 0 0 2px rgba(255, 122, 156, .5), 0 0 14px rgba(255, 122, 156, .22); }
   .tile--penalty.pen-color-consume .tile-score { background: #ff7a9c; color: #fff; }
   .tile--penalty.pen-color-harm { border-color: #7ee787; box-shadow: 0 0 0 2px rgba(126, 231, 135, .5), 0 0 14px rgba(126, 231, 135, .22); }
@@ -741,10 +742,10 @@
     cursor: pointer;
   }
   .tile.tile--full {
-    border-color: #5cc8ff;
-    box-shadow: 0 0 0 2px rgba(92, 200, 255, .38), 0 0 14px rgba(92, 200, 255, .2);
+    border-color: var(--full);
+    box-shadow: 0 0 0 2px rgba(255, 157, 92, .38), 0 0 14px rgba(255, 157, 92, .2);
   }
-  .tile.tile--full .tile-score { background: #5cc8ff; color: #fff; }
+  .tile.tile--full .tile-score { background: var(--full); color: #fff; }
   /* 所有评分项全满分：全部磁贴（含 K/B/P）与星星变成和满昏卡片一样的流动彩虹 */
   #controls.is-allfull .tile {
     border-color: transparent;
@@ -753,7 +754,6 @@
   #controls.is-allfull .tile .tile-score {
     background: linear-gradient(90deg, #ff5c7a, #ffb347, #ffe94d, #7ee787, #5cc8ff, #c792ff, #ff5c7a);
     color: #fff;
-    text-shadow: 0 1px 4px rgba(0, 0, 0, .4);
     animation: hueflow 3.2s linear infinite;
   }
   #controls.is-allfull .tile::after {
@@ -779,15 +779,15 @@
     margin-top: -5px;
     border: 2px solid #0e0f15;
     border-radius: 50%;
-    background: var(--accent);
-    box-shadow: 0 0 0 1px rgba(243, 166, 59, .65);
+    background: var(--regular);
+    box-shadow: 0 0 0 1px rgba(195, 155, 255, .65);
   }
   .tile input[type="range"].mini::-moz-range-track { height: 3px; border-radius: 3px; background: rgba(244, 239, 228, .2); }
-  .tile input[type="range"].mini::-moz-range-thumb { width: 14px; height: 14px; border: 2px solid #0e0f15; border-radius: 50%; background: var(--accent); }
-  .tile.tile--full input[type="range"].mini::-webkit-slider-runnable-track { background: linear-gradient(90deg, rgba(92, 200, 255, .45), #5cc8ff); }
-  .tile.tile--full input[type="range"].mini::-webkit-slider-thumb { background: #5cc8ff; box-shadow: 0 0 0 1px rgba(92, 200, 255, .7), 0 0 8px rgba(92, 200, 255, .45); }
-  .tile.tile--full input[type="range"].mini::-moz-range-track { background: linear-gradient(90deg, rgba(92, 200, 255, .45), #5cc8ff); }
-  .tile.tile--full input[type="range"].mini::-moz-range-thumb { background: #5cc8ff; box-shadow: 0 0 0 1px rgba(92, 200, 255, .7), 0 0 8px rgba(92, 200, 255, .45); }
+  .tile input[type="range"].mini::-moz-range-thumb { width: 14px; height: 14px; border: 2px solid #0e0f15; border-radius: 50%; background: var(--regular); }
+  .tile.tile--full input[type="range"].mini::-webkit-slider-runnable-track { background: linear-gradient(90deg, rgba(255, 157, 92, .45), #ff9d5c); }
+  .tile.tile--full input[type="range"].mini::-webkit-slider-thumb { background: #ff9d5c; box-shadow: 0 0 0 1px rgba(255, 157, 92, .7), 0 0 8px rgba(255, 157, 92, .45); }
+  .tile.tile--full input[type="range"].mini::-moz-range-track { background: linear-gradient(90deg, rgba(255, 157, 92, .45), #ff9d5c); }
+  .tile.tile--full input[type="range"].mini::-moz-range-thumb { background: #ff9d5c; box-shadow: 0 0 0 1px rgba(255, 157, 92, .7), 0 0 8px rgba(255, 157, 92, .45); }
   #controls.is-allfull .tile input[type="range"].mini::-webkit-slider-runnable-track { background: linear-gradient(90deg, #ff5c7a, #ffb347, #ffe94d, #7ee787, #5cc8ff, #c792ff, #ff5c7a); }
   #controls.is-allfull .tile input[type="range"].mini::-webkit-slider-thumb {
     background: linear-gradient(90deg, #ff5c7a, #ffb347, #ffe94d, #7ee787, #5cc8ff, #c792ff);
@@ -809,17 +809,16 @@
     border-radius: 999px;
     background: rgba(8, 9, 12, .45);
   }
-  .tile-track button { flex: 0 0 auto; padding: 2px 6px; border: 0; border-radius: 999px; background: transparent; color: var(--muted); font-size: 8.5px; line-height: 1.2; }
-  .tile-track button.is-active { background: var(--accent); color: #1a1204; font-weight: 700; }
-  .tile.tile--full .tile-track button.is-active { border-color: #5cc8ff; background: #5cc8ff; color: #061924; }
+  .tile-track button { flex: 0 0 auto; width: 16px; height: 14px; padding: 0; border: 0; border-radius: 999px; background: rgba(244, 239, 228, .18); }
+  .tile-track button.is-active { background: var(--regular); }
+  .tile.tile--full .tile-track button.is-active { background: var(--full); }
   #controls.is-allfull .tile .tile-track button.is-active {
     border-color: transparent;
     background: linear-gradient(90deg, #ff5c7a, #ffb347, #ffe94d, #7ee787, #5cc8ff, #c792ff, #ff5c7a);
     color: #14100a;
     animation: hueflow 3.2s linear infinite;
   }
-  .tile-pen-list { display: grid; grid-template-columns: 1fr 1fr; gap: 3px; margin-top: auto; }
-  .tile-pen-list .pen-chip:first-child { grid-column: 1 / -1; }
+  .tile-pen-list { display: grid; grid-template-columns: 1fr; gap: 3px; margin-top: auto; }
   .pen-chip {
     display: flex;
     align-items: center;
@@ -840,10 +839,10 @@
   .pen-chip.is-on { border-color: rgba(255, 139, 151, .65); background: rgba(255, 139, 151, .1); color: #ffe9ec; }
   .pen-chip.is-on .check { border-color: #ff8b97; background: #ff8b97; }
   .pen-chip.is-on .check::after { content: ""; position: absolute; left: 3px; top: 0; width: 3px; height: 6px; border: solid #20070b; border-width: 0 2px 2px 0; transform: rotate(45deg); }
-  .pen-chip--lore:hover { border-color: rgba(243, 166, 59, .55); }
-  .pen-chip--lore.is-on { border-color: #f3a63b; background: rgba(243, 166, 59, .12); color: #ffe3b8; }
-  .pen-chip--lore.is-on .check { border-color: #f3a63b; background: #f3a63b; }
-  .pen-chip--lore.is-on .check::after { border-color: #1a1204; }
+  .pen-chip--lore:hover { border-color: rgba(158, 154, 144, .6); }
+  .pen-chip--lore.is-on { border-color: #9e9a90; background: rgba(158, 154, 144, .14); color: #e2ded5; }
+  .pen-chip--lore.is-on .check { border-color: #9e9a90; background: #9e9a90; }
+  .pen-chip--lore.is-on .check::after { border-color: #14100a; }
   .pen-chip--consume:hover { border-color: rgba(255, 122, 156, .55); }
   .pen-chip--consume.is-on { border-color: #ff7a9c; background: rgba(255, 122, 156, .12); color: #ffd3de; }
   .pen-chip--consume.is-on .check { border-color: #ff7a9c; background: #ff7a9c; }
@@ -858,21 +857,21 @@
     margin-bottom: 12px;
     padding: 9px 12px 10px;
     border: 1px solid var(--line);
-    border-left: 2px solid var(--accent);
+    border-left: 2px solid var(--regular);
     border-radius: 0 10px 10px 0;
     background: rgba(255, 255, 255, .035);
   }
   .dock-head { display: flex; align-items: center; justify-content: space-between; gap: 10px; margin-bottom: 4px; color: var(--muted); font-size: 10.5px; }
-  .dock-head b { color: var(--accent); font-family: var(--mono); font-weight: 700; }
+  .dock-head b { color: var(--regular); font-family: var(--mono); font-weight: 700; }
   .desc-dock p { margin: 0; color: #d6d0c3; font-size: 12px; line-height: 1.65; }
-  .desc-dock p b { color: var(--accent); font-family: var(--mono); font-weight: 600; }
+  .desc-dock p b { color: var(--regular); font-family: var(--mono); font-weight: 600; }
   .desc-dock.is-max {
-    border-color: rgba(92, 200, 255, .45);
-    border-left-color: #5cc8ff;
-    background: rgba(92, 200, 255, .06);
+    border-color: rgba(255, 157, 92, .45);
+    border-left-color: var(--full);
+    background: rgba(255, 157, 92, .06);
   }
   .desc-dock.is-max .dock-head b,
-  .desc-dock.is-max p b { color: #5cc8ff; }
+  .desc-dock.is-max p b { color: var(--full); }
   .modal-foot { display: flex; align-items: center; justify-content: space-between; gap: 12px; padding: 13px 24px 16px; border-top: 1px solid var(--line); }
   .modal-foot .foot-hint { color: var(--muted-2); font-size: 11px; }
   .text-btn { border: 0; background: transparent; padding: 8px 4px; color: var(--muted); font-size: 12px; }
@@ -1341,12 +1340,12 @@
   var AXES = [
     { key: 'outline', title: '大纲结构', short: '大纲', descs: DESC.outline },
     { key: 'writing', title: '文笔 / 演出', short: '文笔 / 演出', descs: DESC.writing, track: true, trackKey: 'track', tracks: [
-        { id: 'text', label: '文本轨', dockLabel: '文本轨（只看文笔）' },
-        { id: 'act', label: '演技轨', dockLabel: '演技轨（只看演出）' }
+        { id: 'text', label: '文本轨', title: '文笔' },
+        { id: 'act', label: '演技轨', title: '演出' }
       ] },
     { key: 'philosophy', title: '深度', short: '深度', descs: DESC.philosophy, track: true, trackKey: 'depthTrack', tracks: [
-        { id: 'spec', label: '思辨轨' },
-        { id: 'imagery', label: '意蕴轨' }
+        { id: 'spec', label: '思辨轨', title: '思辨深度' },
+        { id: 'imagery', label: '意蕴轨', title: '意蕴深度' }
       ] },
     { key: 'character', title: '人设塑造', short: '人设', descs: DESC.character },
     { key: 'wit', title: '巧思性', short: '巧思', descs: DESC.wit, max: 3, levelLabels: WIT_LEVELS }
@@ -1721,15 +1720,16 @@
     if (axis.track) {
       trackPill = '<div class="tile-track" role="group" aria-label="' + esc(axis.title) + ' 双轨">' +
         axis.tracks.map(function (t) {
-          return '<button type="button" data-track="' + t.id + '" data-track-key="' + axis.trackKey + '">' + esc(t.label) + '</button>';
+          return '<button type="button" data-track="' + t.id + '" data-track-key="' + axis.trackKey + '" data-title="' + esc(t.title) + '" title="' + esc(t.label) + '" aria-label="' + esc(t.label) + '"></button>';
         }).join('') +
       '</div>';
     }
+    var headTitle = axis.track ? axis.tracks[0].title : axis.short;
     var body = '<input class="mini" id="slider-' + axis.key + '" data-key="' + axis.key + '" type="range" min="0" max="' + max + '" step="0.5" value="3" aria-label="' + esc(axis.title) + '">';
     return '<div class="tile" data-key="' + axis.key + '" tabindex="0">' +
       '<div class="tile-score" id="val-' + axis.key + '">3</div>' +
       '<div class="tile-main">' +
-        '<div class="tile-head"><span class="tile-no">0' + idx + '</span><span class="tile-name">' + esc(axis.short) + '</span>' + trackPill + '</div>' +
+        '<div class="tile-head"><span class="tile-no">0' + idx + '</span><span class="tile-name">' + esc(headTitle) + '</span>' + trackPill + '</div>' +
         body +
         '<div class="tile-ends"><span>' + ends[0] + '</span><span>' + ends[1] + '</span></div>' +
       '</div>' +
@@ -1758,8 +1758,8 @@
 
   function buildControls() {
     controlsEl.innerHTML = AXES.map(function (a, i) { return axisTileHtml(a, i + 1); }).join('') +
-      specialTileHtml({ key: 'k', index: '06', short: '完成度 K', title: '完成度系数 K（只乘大纲）', min: 0.1, max: 1.0, step: 0.1, value: 1.0, badge: '×1.0', ends: ['0.1', '1.0'], sub: '只乘大纲结构' }) +
-      specialTileHtml({ key: 'b', index: '07', short: '壮举 B', title: '壮举加分 B', min: 0, max: 3, step: 1, value: 0, badge: '+0', ends: ['0', '+3'], sub: '加分项 · 非门槛' }) +
+      specialTileHtml({ key: 'k', index: '06', short: '完成度 K', title: '完成度系数 K', min: 0.1, max: 1.0, step: 0.1, value: 1.0, badge: '1.0', ends: ['0.1', '1.0'] }) +
+      specialTileHtml({ key: 'b', index: '07', short: '壮举 B', title: '壮举加分 B', min: 0, max: 3, step: 1, value: 0, badge: '+0', ends: ['0', '+3'] }) +
       specialTileHtml({ key: 'p', index: '08', short: '扣分 P', title: '扣分项 P', badge: '0', chips: true });
   }
 
@@ -1812,9 +1812,14 @@
       (!Array.isArray(currentState.pFlags) || currentState.pFlags.length === 0));
     document.querySelectorAll('#controls [data-track]').forEach(function (btn) {
       var tk = btn.dataset.trackKey || 'track';
-      btn.classList.toggle('is-active', btn.dataset.track === currentState[tk]);
+      var on = btn.dataset.track === currentState[tk];
+      btn.classList.toggle('is-active', on);
+      if (on && btn.dataset.title) {
+        var nameEl = btn.closest('.tile') ? btn.closest('.tile').querySelector('.tile-name') : null;
+        if (nameEl) nameEl.textContent = btn.dataset.title;
+      }
     });
-    setScore('val-k', '×' + currentState.k.toFixed(1));
+    setScore('val-k', currentState.k.toFixed(1));
     setScore('val-b', currentState.b > 0 ? '+' + currentState.b : '+0');
     var p = currentState.pFlags.length;
     setScore('val-p', p > 0 ? '−' + p : '0');
@@ -1835,26 +1840,26 @@
     if (axis) {
       var v = currentState[key];
       var idx = Math.round(v * 2);
-      var text, trackName = null;
+      var text;
       if (axis.track) {
         var tk = currentState[axis.trackKey];
         var tr = axis.tracks.filter(function (t) { return t.id === tk; })[0] || axis.tracks[0];
         text = axis.descs[tr.id][idx];
-        trackName = tr.dockLabel || tr.label;
+        name = tr.title;
       } else {
         text = axis.descs[idx];
+        name = axis.title;
       }
       var labels = axis.levelLabels;
-      name = axis.title + (trackName ? ' · ' + trackName : '');
       val = fmt(v);
       body = '<b>' + fmt(v) + ' · ' + esc(levelTag(v, labels)) + '</b>　' + esc(text || '');
     } else if (key === 'k') {
       var kIdx = Math.max(0, Math.min(9, Math.round((currentState.k - 0.1) * 10)));
-      name = '完成度系数 K · 只乘大纲结构';
-      val = '×' + currentState.k.toFixed(1);
+      name = '完成度系数 K';
+      val = currentState.k.toFixed(1);
       body = '<b>K = ' + currentState.k.toFixed(1) + '</b>　' + esc(K_DESC[kIdx]);
     } else if (key === 'b') {
-      name = '壮举加分 B · 加分项，非门槛';
+      name = '壮举加分 B';
       val = currentState.b > 0 ? '+' + currentState.b : '+0';
       body = '<b>B = ' + (currentState.b > 0 ? '+' : '') + currentState.b + '</b>　' + esc(B_DESC[currentState.b]);
     } else if (key === 'p') {
