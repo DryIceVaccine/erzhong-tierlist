@@ -93,31 +93,28 @@ window.TIER_DATA = {
           "image": "assets/c_e7cabf2932.jpg"
         },
         {
-          "id": "c_ceadab07bb",
+          "id": "c_2953304f8e",
           "game": "战双",
-          "chapter": "主线「湮灭残昼」",
+          "chapter": "主线 17「湮灭残昼」",
           "note": "系列经典神章，末世群像与牺牲叙事；前置较长",
           "tier": "T1",
-          "image": "assets/c_ceadab07bb.jpg",
-          "alias": "战双帕弥什"
+          "image": "assets/c_2953304f8e.jpg"
         },
         {
-          "id": "c_593698bd95",
+          "id": "c_83f2ef3c42",
           "game": "战双",
-          "chapter": "主线「长路归航」",
+          "chapter": "主线 41「长路归航」",
           "note": "2026 年口碑新高峰，时空/法奥斯线；前置二周目内容",
           "tier": "T1",
-          "image": "assets/c_593698bd95.jpg",
-          "alias": "战双帕弥什"
+          "image": "assets/c_83f2ef3c42.jpg"
         },
         {
-          "id": "c_cab1b108c4",
+          "id": "c_44f60ce5a5",
           "game": "战双",
-          "chapter": "主线「歧海循光」",
+          "chapter": "主线 42「歧海循光」",
           "note": "2026 年再度刷新上限，卡列尼娜/雨夜群像，「在歧路的海里活成光」",
           "tier": "T1",
-          "image": "assets/c_cab1b108c4.jpg",
-          "alias": "战双帕弥什"
+          "image": "assets/c_44f60ce5a5.jpg"
         },
         {
           "id": "c_184f86b430",
@@ -4791,30 +4788,6 @@ window.TIER_DATA = {
           "image": "assets/c_4f55c68946.jpg"
         },
         {
-          "id": "c_b92fb5b103",
-          "game": "终末地",
-          "chapter": "支线「刀剑无名·其一」",
-          "note": "向渊行支线，言的委托",
-          "tier": "待定档",
-          "image": "assets/c_b92fb5b103.jpg"
-        },
-        {
-          "id": "c_a87ac9c7ad",
-          "game": "终末地",
-          "chapter": "支线「刀剑无名·其二」",
-          "note": "向渊行支线，彦宁的调查",
-          "tier": "待定档",
-          "image": "assets/c_a87ac9c7ad.jpg"
-        },
-        {
-          "id": "c_6dba6b273e",
-          "game": "终末地",
-          "chapter": "支线「刀剑无名·其三」",
-          "note": "向渊行支线，言与彦宁线的收束",
-          "tier": "待定档",
-          "image": "assets/c_6dba6b273e.jpg"
-        },
-        {
           "id": "c_88cdf1ade8",
           "game": "终末地",
           "chapter": "支线「有家难奔」",
@@ -5045,6 +5018,14 @@ window.TIER_DATA = {
           "note": "支线（3 节），碾骨氏族印记与谷地通道藏宝地",
           "tier": "待定档",
           "image": "assets/c_a6ec11bfb4.jpg"
+        },
+        {
+          "id": "c_ed8748019e",
+          "game": "终末地",
+          "chapter": "支线「刀剑无名」（其一～其三）",
+          "note": "向渊行支线（3 节），言与彦宁的刀与调查",
+          "tier": "待定档",
+          "image": "assets/c_ed8748019e.jpg"
         }
       ]
     },
