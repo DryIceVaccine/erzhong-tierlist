@@ -4,19 +4,14 @@ window.TIER_DATA = {
   "groups": [
     {
       "code": "T0",
-      "title": "T0 传奇（暂空）",
-      "items": []
-    },
-    {
-      "code": "T0.5",
-      "title": "T0.5 神作",
+      "title": "T0 神作",
       "items": [
         {
           "id": "c_3e270a2737",
           "game": "FGO",
           "chapter": "第2部 第6章「阿瓦隆·勒·菲」（2.6）",
           "note": "妖精圆桌群像，摩根/奥伯龙/巴格斯特；二游「现象级」标杆，至今被反复对标。前置 2 部序～2.5.2，可先看解说",
-          "tier": "T0.5",
+          "tier": "T0",
           "image": "assets/c_3e270a2737.jpg"
         },
         {
@@ -24,7 +19,7 @@ window.TIER_DATA = {
           "game": "鸣潮",
           "chapter": "3.1「远航星」（潮汐任务第三章第三幕）",
           "note": "爱弥斯/漂泊者，莫比乌斯环 + 开服语音回收；2026 年流水与口碑双爆，「库洛神了」出圈。前置 3.0，最好补完 2.x",
-          "tier": "T0.5",
+          "tier": "T0",
           "image": "assets/c_a686b643b2.jpg"
         },
         {
@@ -32,7 +27,7 @@ window.TIER_DATA = {
           "game": "原神",
           "chapter": "4.2「罪人舞步旋」（枫丹）",
           "note": "芙宁娜 500 年独角戏，全球破圈级演出；枫丹篇收束。前置 4.0–4.1",
-          "tier": "T0.5",
+          "tier": "T0",
           "image": "assets/c_7d189aa31e.jpg"
         },
         {
@@ -40,7 +35,7 @@ window.TIER_DATA = {
           "game": "崩坏3",
           "chapter": "第25章「点燃明日的火焰」（薪炎永燃）",
           "note": "主线情绪总爆发 + 破圈短片，老玩家时代记忆。前置极长，建议先看短片/解说再补",
-          "tier": "T0.5",
+          "tier": "T0",
           "image": "assets/c_3a66c7371b.jpg"
         }
       ]
